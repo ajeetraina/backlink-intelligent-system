@@ -1,11 +1,12 @@
 {
  "kind": "daily",
  "period": "2026-12-20",
- "generated_at": "2026-12-20T03:09:55Z",
+ "generated_at": "2026-12-20T03:10:53Z",
  "data_mode": "live",
  "headline": "6 new / 0 lost backlinks across 4 websites",
  "highlights": [
-  "Collabnix: 6 newly discovered backlink(s) [Observed]"
+  "Collabnix: 6 newly discovered backlink(s) [Observed]",
+  "Collabnix: 1 validated high-priority opportunit(ies) [Inferred]"
  ],
  "websites": [
   {
@@ -80,7 +81,15 @@
     "ahrefs_dr": null,
     "semrush_as": null
    },
-   "top_opportunities": [],
+   "top_opportunities": [
+    {
+     "site": "GitHub - veggiemonk/awesome-docker: :whale: A curated list of Docker resources and projects \u00b7 GitHub",
+     "url": "https://github.com/veggiemonk/awesome-docker",
+     "category": "resource_page",
+     "relevance": 89.7,
+     "next_action": "Check the page's inclusion criteria and suggest the single most relevant resource."
+    }
+   ],
    "suspicious_links": [],
    "competitor_gap_domains": 0,
    "suggested_competitors": [],
@@ -226,6 +235,7 @@
  ],
  "authority_alerts": [],
  "recommended_actions": [
+  "Collabnix: Check the page's inclusion criteria and suggest the single most relevant resource. (https://github.com/veggiemonk/awesome-docker) [Inferred]",
   "HealthAnswerHub: import a Search Console links export or vendor CSV to establish a baseline (`bis import gsc FILE --website healthanswerhub`).",
   "IndiaHealthInfo: import a Search Console links export or vendor CSV to establish a baseline (`bis import gsc FILE --website indiahealthinfo`).",
   "WayHours: import a Search Console links export or vendor CSV to establish a baseline (`bis import gsc FILE --website wayhours`)."
@@ -373,6 +383,41 @@
    "status": "success",
    "duration_s": 0.0,
    "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 1,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_opportunity",
+   "status": "success",
+   "duration_s": 32.03,
+   "findings": 2,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 0.08,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "outreach",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 2,
    "errors": "[]"
   },
   {

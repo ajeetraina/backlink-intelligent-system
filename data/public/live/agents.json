@@ -68,7 +68,7 @@
   "agent": "domain_authority",
   "label": "Domain Authority Intelligence Agent",
   "status": "success",
-  "last_run": "2026-12-20T03:09:55Z",
+  "last_run": "2026-12-20T03:10:53Z",
   "duration_s": 0.0,
   "data_sources": [],
   "findings": 0,
@@ -77,6 +77,12 @@
   "tokens": null,
   "estimated_cost_usd": null,
   "history": [
+   {
+    "started_at": "2026-12-20T03:10:53Z",
+    "status": "success",
+    "duration_s": 0.0,
+    "findings": 0
+   },
    {
     "started_at": "2026-12-20T03:09:55Z",
     "status": "success",
@@ -166,16 +172,25 @@
  {
   "agent": "backlink_opportunity",
   "label": "Backlink Opportunity Agent",
-  "status": "idle",
-  "last_run": null,
-  "duration_s": null,
-  "data_sources": [],
-  "findings": 0,
+  "status": "success",
+  "last_run": "2026-12-20T03:10:21Z",
+  "duration_s": 32.03,
+  "data_sources": [
+   "html"
+  ],
+  "findings": 2,
   "errors": [],
   "model": null,
   "tokens": null,
   "estimated_cost_usd": null,
-  "history": []
+  "history": [
+   {
+    "started_at": "2026-12-20T03:10:21Z",
+    "status": "success",
+    "duration_s": 32.03,
+    "findings": 2
+   }
+  ]
  },
  {
   "agent": "content_gap",
@@ -194,30 +209,51 @@
  {
   "agent": "outreach",
   "label": "Outreach Agent",
-  "status": "idle",
-  "last_run": null,
-  "duration_s": null,
-  "data_sources": [],
-  "findings": 0,
-  "errors": [],
-  "model": null,
-  "tokens": null,
-  "estimated_cost_usd": null,
-  "history": []
- },
- {
-  "agent": "reporting_validation",
-  "label": "Reporting & Validation Agent",
   "status": "success",
-  "last_run": "2026-12-20T03:09:55Z",
+  "last_run": "2026-12-20T03:10:53Z",
   "duration_s": 0.0,
   "data_sources": [],
-  "findings": 1,
+  "findings": 2,
   "errors": [],
   "model": null,
   "tokens": null,
   "estimated_cost_usd": null,
   "history": [
+   {
+    "started_at": "2026-12-20T03:10:53Z",
+    "status": "success",
+    "duration_s": 0.0,
+    "findings": 2
+   }
+  ]
+ },
+ {
+  "agent": "reporting_validation",
+  "label": "Reporting & Validation Agent",
+  "status": "success",
+  "last_run": "2026-12-20T03:10:53Z",
+  "duration_s": 0.08,
+  "data_sources": [
+   "html"
+  ],
+  "findings": 0,
+  "errors": [],
+  "model": null,
+  "tokens": null,
+  "estimated_cost_usd": null,
+  "history": [
+   {
+    "started_at": "2026-12-20T03:10:53Z",
+    "status": "success",
+    "duration_s": 0.08,
+    "findings": 0
+   },
+   {
+    "started_at": "2026-12-20T03:10:53Z",
+    "status": "success",
+    "duration_s": 0.0,
+    "findings": 1
+   },
    {
     "started_at": "2026-12-20T03:09:55Z",
     "status": "success",
