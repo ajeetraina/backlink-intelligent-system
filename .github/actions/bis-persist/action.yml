@@ -23,8 +23,10 @@ runs:
       run: |
         git config user.name "backlink-intelligence-bot"
         git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-        git add data/public/live reports/daily reports/weekly reports/monthly
-        [ -d reports/ai ] && git add reports/ai
+        # Only add paths that exist: a first daily run has no weekly/monthly/ai reports yet.
+        for p in data/public/live reports/daily reports/weekly reports/monthly reports/ai; do
+          if [ -e "$p" ]; then git add "$p"; fi
+        done
         if git diff --cached --quiet; then echo "No snapshot changes"; exit 0; fi
         git commit -m "${{ inputs.message }}"
         for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep $((i*5)); done
