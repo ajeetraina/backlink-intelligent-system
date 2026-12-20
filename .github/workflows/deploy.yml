@@ -41,6 +41,8 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           workingDirectory: frontend
+          # Creates the Pages project on first deploy; a no-op (ignored error) once it exists.
+          preCommands: npx wrangler pages project create ${{ vars.CF_PAGES_PROJECT || 'backlink-intelligence' }} --production-branch=main || true
           command: pages deploy out --project-name=${{ vars.CF_PAGES_PROJECT || 'backlink-intelligence' }} --branch=main
       - name: Explain skipped deploy
         if: ${{ env.CF_TOKEN == '' }}
