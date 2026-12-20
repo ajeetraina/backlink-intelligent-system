@@ -31,8 +31,8 @@
    "ugc": 0
   },
   "bis": {
-   "score": 83.6,
-   "confidence": 49,
+   "score": 80.7,
+   "confidence": 42,
    "components": {
     "topical_relevance": {
      "score": 86.7,
@@ -53,10 +53,10 @@
      "note": "1 unique referring domains across 6 links."
     },
     "placement_attributes": {
-     "score": 100.0,
+     "score": null,
      "weight": 0.15,
-     "observed": true,
-     "note": "Placement/attributes observed on 6 links."
+     "observed": false,
+     "note": "No verified link placements yet."
     },
     "domain_history": {
      "score": 100.0,
@@ -87,8 +87,8 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-19T06:39:45Z",
-   "last_verification": "2026-12-19T06:39:45Z",
+   "last_discovery": "2026-12-20T03:09:55Z",
+   "last_verification": "2026-12-20T03:08:30Z",
    "stale": false
   },
   "is_demo": false
@@ -180,7 +180,7 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-19T06:39:45Z",
+   "last_discovery": "2026-12-20T03:09:55Z",
    "last_verification": null,
    "stale": false
   },
@@ -271,7 +271,7 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-19T06:39:45Z",
+   "last_discovery": "2026-12-20T03:09:55Z",
    "last_verification": null,
    "stale": false
   },
@@ -363,7 +363,7 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-19T06:39:45Z",
+   "last_discovery": "2026-12-20T03:09:55Z",
    "last_verification": null,
    "stale": false
   },

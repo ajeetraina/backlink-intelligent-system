@@ -35,9 +35,6 @@
     "spacelift.io",
     "devopscube.com",
     "thenewstack.io"
-   ],
-   "notes": [
-    "No competitor backlink data yet. Import competitor exports, e.g. `bis import backlinks FILE --vendor ahrefs --website collabnix --competitor kodekloud.com`."
    ]
   },
   "healthanswerhub": {
@@ -75,9 +72,6 @@
     "healthline.com",
     "webmd.com",
     "mayoclinic.org"
-   ],
-   "notes": [
-    "No competitor backlink data yet. Import competitor exports, e.g. `bis import backlinks FILE --vendor ahrefs --website healthanswerhub --competitor medlineplus.gov`."
    ]
   },
   "indiahealthinfo": {
@@ -108,9 +102,6 @@
     "medicaltourism.com",
     "placidway.com",
     "medigence.com"
-   ],
-   "notes": [
-    "No competitor backlink data yet. Import competitor exports, e.g. `bis import backlinks FILE --vendor ahrefs --website indiahealthinfo --competitor medicaltourism.com`."
    ]
   },
   "wayhours": {
@@ -141,9 +132,6 @@
     "wikivoyage.org",
     "atlasobscura.com",
     "lonelyplanet.com"
-   ],
-   "notes": [
-    "No competitor backlink data yet. Import competitor exports, e.g. `bis import backlinks FILE --vendor ahrefs --website wayhours --competitor wikivoyage.org`."
    ]
   }
  }

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "data_mode": "live",
- "generated_at": "2026-12-19T06:49:38Z",
+ "generated_at": "2026-12-20T03:09:55Z",
  "app_version": "0.1.0",
  "disclaimer": "Backlink data comes from imported exports and public sources and is not a complete index of the web. Moz DA, Ahrefs DR and Semrush AS are shown only when legitimately imported; otherwise 'Not available'. The Backlink Intelligence Score (BIS) is an internal metric, not a Google, Moz or Ahrefs score.",
  "coverage": {
@@ -22,7 +22,7 @@
   {
    "name": "common_crawl",
    "label": "Common Crawl Index + WARC records",
-   "last_run": "2026-12-19T06:39:45Z",
+   "last_run": "2026-12-20T03:09:55Z",
    "status": "ok",
    "records": 0,
    "limitations": "Common Crawl samples a fraction of the web per crawl and has no reverse-link index; the engine can only check pages it already knows about (candidate URLs, referring domains, competitor pages). Absence from Common Crawl is not evidence that a link does not exist."
@@ -54,7 +54,7 @@
   {
    "name": "html",
    "label": "Public website HTML (robots.txt respected)",
-   "last_run": "2026-12-19T06:39:45Z",
+   "last_run": "2026-12-20T03:09:55Z",
    "status": "never_run",
    "records": 0,
    "limitations": "Only publicly accessible pages are fetched; pages blocked by robots.txt, logins, CAPTCHAs or bot challenges are skipped, never bypassed. JavaScript-injected links are not seen."
@@ -62,9 +62,9 @@
   {
    "name": "sitemap",
    "label": "Public XML sitemaps",
-   "last_run": "2026-12-19T06:39:45Z",
+   "last_run": "2026-12-20T03:09:55Z",
    "status": "ok",
-   "records": 7870,
+   "records": 11811,
    "limitations": "Sitemaps may be missing, partial or stale."
   },
   {
@@ -78,9 +78,9 @@
   {
    "name": "github",
    "label": "GitHub REST API",
-   "last_run": "2026-12-19T06:39:45Z",
+   "last_run": "2026-12-20T03:08:30Z",
    "status": "ok",
-   "records": 12,
+   "records": 18,
    "limitations": "Unauthenticated search is limited to 10 requests/min; code search requires a token. Only public repositories are visible."
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "url_list",
    "label": "Candidate URL list (manual import)",
-   "last_run": "2026-12-19T06:39:45Z",
+   "last_run": "2026-12-20T03:09:55Z",
    "status": "never_run",
    "records": 0,
    "limitations": "Only as complete as the list supplied (e.g. from Google Alerts, manual research)."

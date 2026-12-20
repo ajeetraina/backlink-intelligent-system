@@ -1,0 +1,393 @@
+{
+ "kind": "daily",
+ "period": "2026-12-20",
+ "generated_at": "2026-12-20T03:09:55Z",
+ "data_mode": "live",
+ "headline": "6 new / 0 lost backlinks across 4 websites",
+ "highlights": [
+  "Collabnix: 6 newly discovered backlink(s) [Observed]"
+ ],
+ "websites": [
+  {
+   "website": "collabnix",
+   "domain": "collabnix.com",
+   "new_backlinks": 6,
+   "new_backlinks_public": [
+    {
+     "source_url": "https://github.com/arthurspk/guiadevbrasil",
+     "target_url": "https://dockerlabs.collabnix.com/",
+     "anchor": "Collabnix, The #1 Docker Tutorials, Docker Labs",
+     "rel": "follow",
+     "evidence_source": "github"
+    },
+    {
+     "source_url": "https://github.com/nextcloud/all-in-one",
+     "target_url": "https://dockerlabs.collabnix.com/intermediate/networking/Configuring_DNS.html",
+     "anchor": "https://dockerlabs.collabnix.com/intermediate/networking/Configuring_DNS.html",
+     "rel": "follow",
+     "evidence_source": "github"
+    },
+    {
+     "source_url": "https://github.com/arthurspk/guiadecybersecurity",
+     "target_url": "https://dockerlabs.collabnix.com/",
+     "anchor": "Collabnix, The #1 Docker Tutorials, Docker Labs",
+     "rel": "follow",
+     "evidence_source": "github"
+    },
+    {
+     "source_url": "https://github.com/omerbsezer/Fast-Docker",
+     "target_url": "https://dockerlabs.collabnix.com/workshop/docker",
+     "anchor": "https://dockerlabs.collabnix.com/workshop/docker/",
+     "rel": "follow",
+     "evidence_source": "github"
+    },
+    {
+     "source_url": "https://github.com/ramanagali/Interview_Guide",
+     "target_url": "https://dockerlabs.collabnix.com/docker/cheatsheet",
+     "anchor": "https://dockerlabs.collabnix.com/docker/cheatsheet/",
+     "rel": "follow",
+     "evidence_source": "github"
+    },
+    {
+     "source_url": "https://github.com/csantanapr/awesome-learn",
+     "target_url": "http://dockerlabs.collabnix.com/kubernetes/kubetools",
+     "anchor": "Kubetools by Collabnix",
+     "rel": "follow",
+     "evidence_source": "github"
+    }
+   ],
+   "lost_backlinks": 0,
+   "lost_backlinks_public": [],
+   "potentially_lost": 0,
+   "new_referring_domains": 1,
+   "stats": {
+    "backlinks": 6,
+    "referring_domains": 1,
+    "new_7d": 6,
+    "lost_7d": 0,
+    "potentially_lost": 0,
+    "follow": 6,
+    "nofollow": 0,
+    "sponsored": 0,
+    "ugc": 0
+   },
+   "bis": {
+    "score": 80.7,
+    "confidence": 42
+   },
+   "authority": {
+    "moz_da": null,
+    "ahrefs_dr": null,
+    "semrush_as": null
+   },
+   "top_opportunities": [],
+   "suspicious_links": [],
+   "competitor_gap_domains": 0,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "backlinks_change": 0,
+    "referring_domains_change": 0,
+    "bis_change": -2.8999999999999915
+   },
+   "organic": null
+  },
+  {
+   "website": "healthanswerhub",
+   "domain": "healthanswerhub.com",
+   "new_backlinks": 0,
+   "new_backlinks_public": [],
+   "lost_backlinks": 0,
+   "lost_backlinks_public": [],
+   "potentially_lost": 0,
+   "new_referring_domains": 0,
+   "stats": {
+    "backlinks": 0,
+    "referring_domains": 0,
+    "new_7d": 0,
+    "lost_7d": 0,
+    "potentially_lost": 0,
+    "follow": 0,
+    "nofollow": 0,
+    "sponsored": 0,
+    "ugc": 0
+   },
+   "bis": {
+    "score": null,
+    "confidence": 0
+   },
+   "authority": {
+    "moz_da": null,
+    "ahrefs_dr": null,
+    "semrush_as": null
+   },
+   "top_opportunities": [],
+   "suspicious_links": [],
+   "competitor_gap_domains": 0,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "backlinks_change": 0,
+    "referring_domains_change": 0,
+    "bis_change": null
+   },
+   "organic": null
+  },
+  {
+   "website": "indiahealthinfo",
+   "domain": "indiahealthinfo.com",
+   "new_backlinks": 0,
+   "new_backlinks_public": [],
+   "lost_backlinks": 0,
+   "lost_backlinks_public": [],
+   "potentially_lost": 0,
+   "new_referring_domains": 0,
+   "stats": {
+    "backlinks": 0,
+    "referring_domains": 0,
+    "new_7d": 0,
+    "lost_7d": 0,
+    "potentially_lost": 0,
+    "follow": 0,
+    "nofollow": 0,
+    "sponsored": 0,
+    "ugc": 0
+   },
+   "bis": {
+    "score": null,
+    "confidence": 0
+   },
+   "authority": {
+    "moz_da": null,
+    "ahrefs_dr": null,
+    "semrush_as": null
+   },
+   "top_opportunities": [],
+   "suspicious_links": [],
+   "competitor_gap_domains": 0,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "backlinks_change": 0,
+    "referring_domains_change": 0,
+    "bis_change": null
+   },
+   "organic": null
+  },
+  {
+   "website": "wayhours",
+   "domain": "wayhours.com",
+   "new_backlinks": 0,
+   "new_backlinks_public": [],
+   "lost_backlinks": 0,
+   "lost_backlinks_public": [],
+   "potentially_lost": 0,
+   "new_referring_domains": 0,
+   "stats": {
+    "backlinks": 0,
+    "referring_domains": 0,
+    "new_7d": 0,
+    "lost_7d": 0,
+    "potentially_lost": 0,
+    "follow": 0,
+    "nofollow": 0,
+    "sponsored": 0,
+    "ugc": 0
+   },
+   "bis": {
+    "score": null,
+    "confidence": 0
+   },
+   "authority": {
+    "moz_da": null,
+    "ahrefs_dr": null,
+    "semrush_as": null
+   },
+   "top_opportunities": [],
+   "suspicious_links": [],
+   "competitor_gap_domains": 0,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "backlinks_change": 0,
+    "referring_domains_change": 0,
+    "bis_change": null
+   },
+   "organic": null
+  }
+ ],
+ "authority_alerts": [],
+ "recommended_actions": [
+  "HealthAnswerHub: import a Search Console links export or vendor CSV to establish a baseline (`bis import gsc FILE --website healthanswerhub`).",
+  "IndiaHealthInfo: import a Search Console links export or vendor CSV to establish a baseline (`bis import gsc FILE --website indiahealthinfo`).",
+  "WayHours: import a Search Console links export or vendor CSV to establish a baseline (`bis import gsc FILE --website wayhours`)."
+ ],
+ "coverage_limitations": [
+  {
+   "source": "sitemap",
+   "status": "ok",
+   "last_run": "2026-12-20T03:09:55Z",
+   "limitation": "Sitemaps may be missing, partial or stale."
+  },
+  {
+   "source": "github",
+   "status": "ok",
+   "last_run": "2026-12-20T03:08:30Z",
+   "limitation": "Unauthenticated search is limited to 10 requests/min; code search requires a token. Only public repositories are visible."
+  },
+  {
+   "source": "url_list",
+   "status": "never_run",
+   "last_run": "2026-12-20T03:09:55Z",
+   "limitation": "Only as complete as the list supplied (e.g. from Google Alerts, manual research)."
+  },
+  {
+   "source": "common_crawl",
+   "status": "ok",
+   "last_run": "2026-12-20T03:09:55Z",
+   "limitation": "Common Crawl samples a fraction of the web per crawl and has no reverse-link index; the engine can only check pages it already knows about (candidate URLs, referring domains, competitor pages). Absence from Common Crawl is not evidence that a link does not exist."
+  },
+  {
+   "source": "html",
+   "status": "never_run",
+   "last_run": "2026-12-20T03:09:55Z",
+   "limitation": "Only publicly accessible pages are fetched; pages blocked by robots.txt, logins, CAPTCHAs or bot challenges are skipped, never bypassed. JavaScript-injected links are not seen."
+  }
+ ],
+ "agent_summary": [
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 120.18,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "success",
+   "duration_s": 63.82,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 0.08,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 1,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 99.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 1,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 105.31,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "running",
+   "duration_s": null,
+   "findings": 0,
+   "errors": "[]"
+  }
+ ]
+}
