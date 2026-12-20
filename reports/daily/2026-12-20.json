@@ -1,7 +1,7 @@
 {
  "kind": "daily",
  "period": "2026-12-20",
- "generated_at": "2026-12-20T03:10:53Z",
+ "generated_at": "2026-12-20T09:41:29Z",
  "data_mode": "live",
  "headline": "6 new / 0 lost backlinks across 4 websites",
  "highlights": [
@@ -244,31 +244,31 @@
   {
    "source": "sitemap",
    "status": "ok",
-   "last_run": "2026-12-20T03:09:55Z",
+   "last_run": "2026-12-20T09:41:29Z",
    "limitation": "Sitemaps may be missing, partial or stale."
   },
   {
    "source": "github",
    "status": "ok",
-   "last_run": "2026-12-20T03:08:30Z",
+   "last_run": "2026-12-20T09:41:28Z",
    "limitation": "Unauthenticated search is limited to 10 requests/min; code search requires a token. Only public repositories are visible."
   },
   {
    "source": "url_list",
    "status": "never_run",
-   "last_run": "2026-12-20T03:09:55Z",
+   "last_run": "2026-12-20T09:41:29Z",
    "limitation": "Only as complete as the list supplied (e.g. from Google Alerts, manual research)."
   },
   {
    "source": "common_crawl",
    "status": "ok",
-   "last_run": "2026-12-20T03:09:55Z",
+   "last_run": "2026-12-20T09:41:29Z",
    "limitation": "Common Crawl samples a fraction of the web per crawl and has no reverse-link index; the engine can only check pages it already knows about (candidate URLs, referring domains, competitor pages). Absence from Common Crawl is not evidence that a link does not exist."
   },
   {
    "source": "html",
    "status": "never_run",
-   "last_run": "2026-12-20T03:09:55Z",
+   "last_run": "2026-12-20T09:41:29Z",
    "limitation": "Only publicly accessible pages are fetched; pages blocked by robots.txt, logins, CAPTCHAs or bot challenges are skipped, never bypassed. JavaScript-injected links are not seen."
   }
  ],
@@ -418,6 +418,48 @@
    "status": "success",
    "duration_s": 0.0,
    "findings": 2,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 1,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 21.05,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "success",
+   "duration_s": 0.01,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
    "errors": "[]"
   },
   {
