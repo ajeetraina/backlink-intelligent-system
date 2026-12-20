@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "data_mode": "live",
+  "generated_at": "2026-12-19T00:00:00.000Z",
+  "app_version": "0.1.0",
+  "disclaimer": "Backlink counts are a lower bound from available public and imported data.",
+  "coverage": {
+    "note": "Public datasets are incomplete; counts are a lower bound.",
+    "sources_used": []
+  },
+  "sources": [
+    {
+      "name": "gsc_import",
+      "label": "Google Search Console export",
+      "last_run": null,
+      "status": "never_run",
+      "records": 0,
+      "limitations": "Only the sample of links GSC chooses to export."
+    },
+    {
+      "name": "common_crawl",
+      "label": "Common Crawl Index",
+      "last_run": null,
+      "status": "never_run",
+      "records": 0,
+      "limitations": "Monthly crawl samples a fraction of the web."
+    },
+    {
+      "name": "moz_csv",
+      "label": "Moz CSV import",
+      "last_run": null,
+      "status": "not_configured",
+      "records": 0,
+      "limitations": "Manual export required."
+    }
+  ]
+}

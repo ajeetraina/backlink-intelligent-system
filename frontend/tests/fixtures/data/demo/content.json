@@ -1,0 +1,126 @@
+{
+  "healthanswerhub": [
+    {
+      "id": "healthanswerhub-c1",
+      "title": "HealthAnswerHub annual statistics report",
+      "asset_type": "statistical_report",
+      "rationale": "Competitor reports attract editorial citations.",
+      "evidence": [
+        {
+          "description": "Competitor report with 40 referring domains (demo)",
+          "url": "https://healthline.com/report"
+        }
+      ],
+      "priority": "high",
+      "effort": "high",
+      "safeguards": [
+        "Cite peer-reviewed sources only",
+        "Review by a named, credentialed clinician before publishing",
+        "Do not fabricate studies or endorsements"
+      ],
+      "provenance": "ai_generated"
+    },
+    {
+      "id": "healthanswerhub-c2",
+      "title": "Interactive symptoms calculator",
+      "asset_type": "calculator",
+      "rationale": "Tools are linked from resource pages.",
+      "evidence": [],
+      "priority": "medium",
+      "effort": "medium",
+      "safeguards": [],
+      "provenance": "inferred"
+    }
+  ],
+  "indiahealthinfo": [
+    {
+      "id": "indiahealthinfo-c1",
+      "title": "IndiaHealthInfo annual statistics report",
+      "asset_type": "statistical_report",
+      "rationale": "Competitor reports attract editorial citations.",
+      "evidence": [
+        {
+          "description": "Competitor report with 40 referring domains (demo)",
+          "url": "https://medicaltourism.com/report"
+        }
+      ],
+      "priority": "high",
+      "effort": "high",
+      "safeguards": [
+        "Cite peer-reviewed sources only",
+        "Review by a named, credentialed clinician before publishing",
+        "Do not fabricate studies or endorsements"
+      ],
+      "provenance": "ai_generated"
+    },
+    {
+      "id": "indiahealthinfo-c2",
+      "title": "Interactive medical tourism india calculator",
+      "asset_type": "calculator",
+      "rationale": "Tools are linked from resource pages.",
+      "evidence": [],
+      "priority": "medium",
+      "effort": "medium",
+      "safeguards": [],
+      "provenance": "inferred"
+    }
+  ],
+  "wayhours": [
+    {
+      "id": "wayhours-c1",
+      "title": "WayHours annual statistics report",
+      "asset_type": "statistical_report",
+      "rationale": "Competitor reports attract editorial citations.",
+      "evidence": [
+        {
+          "description": "Competitor report with 40 referring domains (demo)",
+          "url": "https://atlasobscura.com/report"
+        }
+      ],
+      "priority": "high",
+      "effort": "high",
+      "safeguards": [],
+      "provenance": "ai_generated"
+    },
+    {
+      "id": "wayhours-c2",
+      "title": "Interactive opening hours calculator",
+      "asset_type": "calculator",
+      "rationale": "Tools are linked from resource pages.",
+      "evidence": [],
+      "priority": "medium",
+      "effort": "medium",
+      "safeguards": [],
+      "provenance": "inferred"
+    }
+  ],
+  "collabnix": [
+    {
+      "id": "collabnix-c1",
+      "title": "Collabnix annual statistics report",
+      "asset_type": "statistical_report",
+      "rationale": "Competitor reports attract editorial citations.",
+      "evidence": [
+        {
+          "description": "Competitor report with 40 referring domains (demo)",
+          "url": "https://kodekloud.com/report"
+        }
+      ],
+      "priority": "high",
+      "effort": "high",
+      "safeguards": [],
+      "provenance": "ai_generated"
+    },
+    {
+      "id": "collabnix-c2",
+      "title": "Interactive docker calculator",
+      "asset_type": "calculator",
+      "rationale": "Tools are linked from resource pages.",
+      "evidence": [],
+      "priority": "medium",
+      "effort": "medium",
+      "safeguards": [],
+      "provenance": "inferred"
+    }
+  ]
+}

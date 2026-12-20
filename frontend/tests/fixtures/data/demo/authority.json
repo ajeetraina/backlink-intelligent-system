@@ -1,0 +1,257 @@
+{
+  "snapshots": [
+    {
+      "domain": "collabnix.com",
+      "website_id": "collabnix",
+      "metric": "moz_da",
+      "value": 38,
+      "as_of": "2026-09-20",
+      "source": "Moz CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "collabnix.com",
+      "website_id": "collabnix",
+      "metric": "moz_da",
+      "value": 39,
+      "as_of": "2026-10-20",
+      "source": "Moz CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "collabnix.com",
+      "website_id": "collabnix",
+      "metric": "moz_da",
+      "value": 40,
+      "as_of": "2026-11-19",
+      "source": "Moz CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "collabnix.com",
+      "website_id": "collabnix",
+      "metric": "moz_da",
+      "value": 41,
+      "as_of": "2026-12-19",
+      "source": "Moz CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "collabnix.com",
+      "website_id": "collabnix",
+      "metric": "ahrefs_dr",
+      "value": 49,
+      "as_of": "2026-09-18",
+      "source": "Ahrefs CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "collabnix.com",
+      "website_id": "collabnix",
+      "metric": "ahrefs_dr",
+      "value": 50,
+      "as_of": "2026-10-18",
+      "source": "Ahrefs CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "collabnix.com",
+      "website_id": "collabnix",
+      "metric": "ahrefs_dr",
+      "value": 51,
+      "as_of": "2026-11-17",
+      "source": "Ahrefs CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "collabnix.com",
+      "website_id": "collabnix",
+      "metric": "ahrefs_dr",
+      "value": 52,
+      "as_of": "2026-12-17",
+      "source": "Ahrefs CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "suspicious-growth.example",
+      "website_id": null,
+      "metric": "ahrefs_dr",
+      "value": 8,
+      "as_of": "2026-09-20",
+      "source": "Ahrefs CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "suspicious-growth.example",
+      "website_id": null,
+      "metric": "ahrefs_dr",
+      "value": 12,
+      "as_of": "2026-10-20",
+      "source": "Ahrefs CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "suspicious-growth.example",
+      "website_id": null,
+      "metric": "ahrefs_dr",
+      "value": 45,
+      "as_of": "2026-11-19",
+      "source": "Ahrefs CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "suspicious-growth.example",
+      "website_id": null,
+      "metric": "ahrefs_dr",
+      "value": 61,
+      "as_of": "2026-12-19",
+      "source": "Ahrefs CSV import (demo)",
+      "provenance": "imported",
+      "is_demo": true
+    },
+    {
+      "domain": "healthanswerhub.com",
+      "website_id": "healthanswerhub",
+      "metric": "bis",
+      "value": 40,
+      "as_of": "2026-11-20",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    },
+    {
+      "domain": "healthanswerhub.com",
+      "website_id": "healthanswerhub",
+      "metric": "bis",
+      "value": 45,
+      "as_of": "2026-12-05",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    },
+    {
+      "domain": "healthanswerhub.com",
+      "website_id": "healthanswerhub",
+      "metric": "bis",
+      "value": 49.666666666666664,
+      "as_of": "2026-12-19",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    },
+    {
+      "domain": "indiahealthinfo.com",
+      "website_id": "indiahealthinfo",
+      "metric": "bis",
+      "value": 45,
+      "as_of": "2026-11-20",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    },
+    {
+      "domain": "indiahealthinfo.com",
+      "website_id": "indiahealthinfo",
+      "metric": "bis",
+      "value": 50,
+      "as_of": "2026-12-05",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    },
+    {
+      "domain": "indiahealthinfo.com",
+      "website_id": "indiahealthinfo",
+      "metric": "bis",
+      "value": 54.666666666666664,
+      "as_of": "2026-12-19",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    },
+    {
+      "domain": "wayhours.com",
+      "website_id": "wayhours",
+      "metric": "bis",
+      "value": 50,
+      "as_of": "2026-11-20",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    },
+    {
+      "domain": "wayhours.com",
+      "website_id": "wayhours",
+      "metric": "bis",
+      "value": 55,
+      "as_of": "2026-12-05",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    },
+    {
+      "domain": "wayhours.com",
+      "website_id": "wayhours",
+      "metric": "bis",
+      "value": 59.666666666666664,
+      "as_of": "2026-12-19",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    },
+    {
+      "domain": "collabnix.com",
+      "website_id": "collabnix",
+      "metric": "bis",
+      "value": 55,
+      "as_of": "2026-11-20",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    },
+    {
+      "domain": "collabnix.com",
+      "website_id": "collabnix",
+      "metric": "bis",
+      "value": 60,
+      "as_of": "2026-12-05",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    },
+    {
+      "domain": "collabnix.com",
+      "website_id": "collabnix",
+      "metric": "bis",
+      "value": 64.66666666666667,
+      "as_of": "2026-12-19",
+      "source": "BIS engine",
+      "provenance": "inferred",
+      "is_demo": true
+    }
+  ],
+  "alerts": [
+    {
+      "domain": "suspicious-growth.example",
+      "metric": "ahrefs_dr",
+      "from_value": 12,
+      "to_value": 45,
+      "from_date": "2026-10-20",
+      "to_date": "2026-11-19",
+      "referring_domain_change": 4,
+      "explanation": "DR rose 33 points while only 4 new referring domains were observed in available data.",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+ "collabnix": [
+  {
+   "title": "Create a guide that serves Collabnix's audience",
+   "asset_type": "guide",
+   "rationale": "Competitor guide pages attract links from 17 known referring domains; no comparable page found in collabnix.com's sitemap.",
+   "evidence": [
+    {
+     "description": "thenewstack.io: 8 referring domains",
+     "url": "https://thenewstack.io/guide/complete-guide"
+    },
+    {
+     "description": "spacelift.io: 5 referring domains",
+     "url": "https://spacelift.io/guide/complete-guide"
+    },
+    {
+     "description": "devopscube.com: 3 referring domains",
+     "url": "https://devopscube.com/guide/complete-guide"
+    },
+    {
+     "description": "kodekloud.com: 1 referring domains",
+     "url": "https://kodekloud.com/guide/complete-guide"
+    }
+   ],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "42b9192a0e2b5a24",
+   "safeguards": []
+  },
+  {
+   "title": "Create a statistics that serves Collabnix's audience",
+   "asset_type": "statistical_report",
+   "rationale": "Competitor statistics pages attract links from 30 known referring domains; no comparable page found in collabnix.com's sitemap.",
+   "evidence": [
+    {
+     "description": "devopscube.com: 6 referring domains",
+     "url": "https://devopscube.com/research/annual-study"
+    },
+    {
+     "description": "kodekloud.com: 5 referring domains",
+     "url": "https://kodekloud.com/statistics-report"
+    },
+    {
+     "description": "kodekloud.com: 5 referring domains",
+     "url": "https://kodekloud.com/research/annual-study"
+    },
+    {
+     "description": "devopscube.com: 4 referring domains",
+     "url": "https://devopscube.com/statistics-report"
+    },
+    {
+     "description": "spacelift.io: 4 referring domains",
+     "url": "https://spacelift.io/research/annual-study"
+    }
+   ],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "32b2ee662c1f66c8",
+   "safeguards": []
+  },
+  {
+   "title": "Create a calculator that serves Collabnix's audience",
+   "asset_type": "calculator",
+   "rationale": "Competitor calculator pages attract links from 12 known referring domains; no comparable page found in collabnix.com's sitemap.",
+   "evidence": [
+    {
+     "description": "spacelift.io: 5 referring domains",
+     "url": "https://spacelift.io/tools/calculator"
+    },
+    {
+     "description": "devopscube.com: 3 referring domains",
+     "url": "https://devopscube.com/tools/calculator"
+    },
+    {
+     "description": "thenewstack.io: 3 referring domains",
+     "url": "https://thenewstack.io/tools/calculator"
+    },
+    {
+     "description": "kodekloud.com: 1 referring domains",
+     "url": "https://kodekloud.com/tools/calculator"
+    }
+   ],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "e154ed78dd9781e6",
+   "safeguards": []
+  },
+  {
+   "title": "Replacement resources for dead pages that relevant sites still link to",
+   "asset_type": "educational_resource",
+   "rationale": "1 relevant pages link to resources that now return 404/410.",
+   "evidence": [],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "0f8e78f1a6e6d8e8",
+   "safeguards": []
+  },
+  {
+   "title": "Open-source CLI / sample repos for tutorials",
+   "asset_type": "open_source_utility",
+   "rationale": "Well-documented GitHub repos earn links from READMEs, awesome-lists and docs. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "inferred",
+   "id": "9857ea13f9ccd8cb",
+   "safeguards": []
+  },
+  {
+   "title": "Annual container & AI-agent ecosystem survey",
+   "asset_type": "original_research",
+   "rationale": "Community survey with open data (publish methodology and raw anonymized results). (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "high",
+   "effort": "high",
+   "provenance": "inferred",
+   "id": "df1bbe8bbe73ff88",
+   "safeguards": []
+  },
+  {
+   "title": "Docker/Kubernetes cheat sheets",
+   "asset_type": "infographic",
+   "rationale": "Embeddable cheat sheets are widely referenced by learning-resource pages. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "medium",
+   "effort": "low",
+   "provenance": "inferred",
+   "id": "1a9b6c98d908e01a",
+   "safeguards": []
+  },
+  {
+   "title": "Compose/K8s manifest validator playground",
+   "asset_type": "comparison_tool",
+   "rationale": "Interactive tools get cited by docs, forums and university courses. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "medium",
+   "effort": "high",
+   "provenance": "inferred",
+   "id": "a4cfc90a42700dfa",
+   "safeguards": []
+  }
+ ],
+ "healthanswerhub": [
+  {
+   "title": "Create a guide that serves HealthAnswerHub's audience",
+   "asset_type": "guide",
+   "rationale": "Competitor guide pages attract links from 13 known referring domains; no comparable page found in healthanswerhub.com's sitemap.",
+   "evidence": [
+    {
+     "description": "healthline.com: 7 referring domains",
+     "url": "https://healthline.com/guide/complete-guide"
+    },
+    {
+     "description": "webmd.com: 3 referring domains",
+     "url": "https://webmd.com/guide/complete-guide"
+    },
+    {
+     "description": "medlineplus.gov: 2 referring domains",
+     "url": "https://medlineplus.gov/guide/complete-guide"
+    },
+    {
+     "description": "mayoclinic.org: 1 referring domains",
+     "url": "https://mayoclinic.org/guide/complete-guide"
+    }
+   ],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "a26af0785887b40e",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice."
+   ]
+  },
+  {
+   "title": "Create a statistics that serves HealthAnswerHub's audience",
+   "asset_type": "statistical_report",
+   "rationale": "Competitor statistics pages attract links from 32 known referring domains; no comparable page found in healthanswerhub.com's sitemap.",
+   "evidence": [
+    {
+     "description": "healthline.com: 6 referring domains",
+     "url": "https://healthline.com/statistics-report"
+    },
+    {
+     "description": "medlineplus.gov: 6 referring domains",
+     "url": "https://medlineplus.gov/statistics-report"
+    },
+    {
+     "description": "mayoclinic.org: 4 referring domains",
+     "url": "https://mayoclinic.org/research/annual-study"
+    },
+    {
+     "description": "medlineplus.gov: 4 referring domains",
+     "url": "https://medlineplus.gov/research/annual-study"
+    },
+    {
+     "description": "webmd.com: 4 referring domains",
+     "url": "https://webmd.com/statistics-report"
+    }
+   ],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "752c7830627e996a",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice."
+   ]
+  },
+  {
+   "title": "Create a calculator that serves HealthAnswerHub's audience",
+   "asset_type": "calculator",
+   "rationale": "Competitor calculator pages attract links from 12 known referring domains; no comparable page found in healthanswerhub.com's sitemap.",
+   "evidence": [
+    {
+     "description": "mayoclinic.org: 5 referring domains",
+     "url": "https://mayoclinic.org/tools/calculator"
+    },
+    {
+     "description": "medlineplus.gov: 4 referring domains",
+     "url": "https://medlineplus.gov/tools/calculator"
+    },
+    {
+     "description": "webmd.com: 2 referring domains",
+     "url": "https://webmd.com/tools/calculator"
+    },
+    {
+     "description": "healthline.com: 1 referring domains",
+     "url": "https://healthline.com/tools/calculator"
+    }
+   ],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "89aaef6fc7402852",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice."
+   ]
+  },
+  {
+   "title": "Replacement resources for dead pages that relevant sites still link to",
+   "asset_type": "educational_resource",
+   "rationale": "1 relevant pages link to resources that now return 404/410.",
+   "evidence": [],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "28ceb88b08290250",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice."
+   ]
+  },
+  {
+   "title": "Symptom-to-specialist navigator",
+   "asset_type": "comparison_tool",
+   "rationale": "Interactive tool mapping common symptoms to the type of specialist to consult, linking authoritative references. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "inferred",
+   "id": "ee49cc49fab775ef",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice."
+   ]
+  },
+  {
+   "title": "Annual consumer health questions report",
+   "asset_type": "statistical_report",
+   "rationale": "Aggregate, anonymized analysis of the questions your own readers ask (first-party data journalists and educators cite). (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "high",
+   "effort": "high",
+   "provenance": "inferred",
+   "id": "5f7c2fefb231438f",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice."
+   ]
+  },
+  {
+   "title": "Medically reviewed condition explainers hub",
+   "asset_type": "guide",
+   "rationale": "Comprehensive, reviewed explainers that resource pages and educators can reference. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "medium",
+   "effort": "high",
+   "provenance": "inferred",
+   "id": "3d2701d6697e6da6",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice."
+   ]
+  },
+  {
+   "title": "Health calculators (BMI, BMR, hydration)",
+   "asset_type": "calculator",
+   "rationale": "Calculators earn links from fitness/education pages when methodology and sources are transparent. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "medium",
+   "effort": "medium",
+   "provenance": "inferred",
+   "id": "62eedf246f6f3885",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice."
+   ]
+  }
+ ],
+ "indiahealthinfo": [
+  {
+   "title": "Create a statistics that serves IndiaHealthInfo's audience",
+   "asset_type": "statistical_report",
+   "rationale": "Competitor statistics pages attract links from 26 known referring domains; no comparable page found in indiahealthinfo.com's sitemap.",
+   "evidence": [
+    {
+     "description": "placidway.com: 7 referring domains",
+     "url": "https://placidway.com/research/annual-study"
+    },
+    {
+     "description": "medigence.com: 5 referring domains",
+     "url": "https://medigence.com/research/annual-study"
+    },
+    {
+     "description": "medicaltourism.com: 4 referring domains",
+     "url": "https://medicaltourism.com/research/annual-study"
+    },
+    {
+     "description": "medicaltourism.com: 4 referring domains",
+     "url": "https://medicaltourism.com/statistics-report"
+    },
+    {
+     "description": "medigence.com: 4 referring domains",
+     "url": "https://medigence.com/statistics-report"
+    }
+   ],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "d611cfabcd1937f1",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice.",
+    "Verify hospital accreditations (e.g. JCI, NABH) against the accrediting bodies' official registries.",
+    "Present costs as dated ranges with sources and methodology; never as guarantees.",
+    "Disclose any commercial relationships with facilities or facilitators."
+   ]
+  },
+  {
+   "title": "Replacement resources for dead pages that relevant sites still link to",
+   "asset_type": "educational_resource",
+   "rationale": "1 relevant pages link to resources that now return 404/410.",
+   "evidence": [],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "a361484bb45c28dc",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice.",
+    "Verify hospital accreditations (e.g. JCI, NABH) against the accrediting bodies' official registries.",
+    "Present costs as dated ranges with sources and methodology; never as guarantees.",
+    "Disclose any commercial relationships with facilities or facilitators."
+   ]
+  },
+  {
+   "title": "Procedure cost comparison dataset (India vs other countries)",
+   "asset_type": "dataset",
+   "rationale": "Dated, sourced cost ranges with methodology; journalists and forums cite comparative data. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "high",
+   "effort": "high",
+   "provenance": "inferred",
+   "id": "988219845f36415e",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice.",
+    "Verify hospital accreditations (e.g. JCI, NABH) against the accrediting bodies' official registries.",
+    "Present costs as dated ranges with sources and methodology; never as guarantees.",
+    "Disclose any commercial relationships with facilities or facilitators."
+   ]
+  },
+  {
+   "title": "Medical visa & travel checklist",
+   "asset_type": "guide",
+   "rationale": "Step-by-step, sourced guide referencing official government visa pages. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "inferred",
+   "id": "a4a020aa026ba70f",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice.",
+    "Verify hospital accreditations (e.g. JCI, NABH) against the accrediting bodies' official registries.",
+    "Present costs as dated ranges with sources and methodology; never as guarantees.",
+    "Disclose any commercial relationships with facilities or facilitators."
+   ]
+  },
+  {
+   "title": "Create a calculator that serves IndiaHealthInfo's audience",
+   "asset_type": "calculator",
+   "rationale": "Competitor calculator pages attract links from 8 known referring domains; no comparable page found in indiahealthinfo.com's sitemap.",
+   "evidence": [
+    {
+     "description": "placidway.com: 5 referring domains",
+     "url": "https://placidway.com/tools/calculator"
+    },
+    {
+     "description": "medigence.com: 2 referring domains",
+     "url": "https://medigence.com/tools/calculator"
+    },
+    {
+     "description": "medicaltourism.com: 1 referring domains",
+     "url": "https://medicaltourism.com/tools/calculator"
+    }
+   ],
+   "priority": "medium",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "e5e2151d459bea1d",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice.",
+    "Verify hospital accreditations (e.g. JCI, NABH) against the accrediting bodies' official registries.",
+    "Present costs as dated ranges with sources and methodology; never as guarantees.",
+    "Disclose any commercial relationships with facilities or facilitators."
+   ]
+  },
+  {
+   "title": "Create a guide that serves IndiaHealthInfo's audience",
+   "asset_type": "guide",
+   "rationale": "Competitor guide pages attract links from 9 known referring domains; no comparable page found in indiahealthinfo.com's sitemap.",
+   "evidence": [
+    {
+     "description": "medicaltourism.com: 4 referring domains",
+     "url": "https://medicaltourism.com/guide/complete-guide"
+    },
+    {
+     "description": "medigence.com: 4 referring domains",
+     "url": "https://medigence.com/guide/complete-guide"
+    },
+    {
+     "description": "placidway.com: 1 referring domains",
+     "url": "https://placidway.com/guide/complete-guide"
+    }
+   ],
+   "priority": "medium",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "6dcbd36fb540e050",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice.",
+    "Verify hospital accreditations (e.g. JCI, NABH) against the accrediting bodies' official registries.",
+    "Present costs as dated ranges with sources and methodology; never as guarantees.",
+    "Disclose any commercial relationships with facilities or facilitators."
+   ]
+  },
+  {
+   "title": "Accredited hospital directory with verification links",
+   "asset_type": "educational_resource",
+   "rationale": "Directory that links each accreditation claim to the official registry entry. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "medium",
+   "effort": "high",
+   "provenance": "inferred",
+   "id": "ee25cc73982ac17b",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice.",
+    "Verify hospital accreditations (e.g. JCI, NABH) against the accrediting bodies' official registries.",
+    "Present costs as dated ranges with sources and methodology; never as guarantees.",
+    "Disclose any commercial relationships with facilities or facilitators."
+   ]
+  },
+  {
+   "title": "Treatment cost estimator",
+   "asset_type": "calculator",
+   "rationale": "Transparent estimator with sourced inputs and clear limits. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "medium",
+   "effort": "high",
+   "provenance": "inferred",
+   "id": "44770287acdf7273",
+   "safeguards": [
+    "Cite primary, authoritative sources (peer-reviewed literature, WHO, NIH/MedlinePlus, ICMR, national guidelines).",
+    "Have content reviewed by a real, named, appropriately qualified clinician; never invent reviewers or credentials.",
+    "Show 'last medically reviewed' dates and a public editorial & corrections policy.",
+    "Never fabricate studies, statistics, quotes, endorsements or patient testimonials.",
+    "Include a clear medical disclaimer; the content does not replace professional advice.",
+    "Verify hospital accreditations (e.g. JCI, NABH) against the accrediting bodies' official registries.",
+    "Present costs as dated ranges with sources and methodology; never as guarantees.",
+    "Disclose any commercial relationships with facilities or facilitators."
+   ]
+  }
+ ],
+ "wayhours": [
+  {
+   "title": "Create a statistics that serves WayHours's audience",
+   "asset_type": "statistical_report",
+   "rationale": "Competitor statistics pages attract links from 24 known referring domains; no comparable page found in wayhours.com's sitemap.",
+   "evidence": [
+    {
+     "description": "atlasobscura.com: 5 referring domains",
+     "url": "https://atlasobscura.com/research/annual-study"
+    },
+    {
+     "description": "atlasobscura.com: 4 referring domains",
+     "url": "https://atlasobscura.com/statistics-report"
+    },
+    {
+     "description": "lonelyplanet.com: 4 referring domains",
+     "url": "https://lonelyplanet.com/statistics-report"
+    },
+    {
+     "description": "wikivoyage.org: 4 referring domains",
+     "url": "https://wikivoyage.org/statistics-report"
+    },
+    {
+     "description": "wikivoyage.org: 4 referring domains",
+     "url": "https://wikivoyage.org/research/annual-study"
+    }
+   ],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "59444d9e8f453584",
+   "safeguards": []
+  },
+  {
+   "title": "Replacement resources for dead pages that relevant sites still link to",
+   "asset_type": "educational_resource",
+   "rationale": "1 relevant pages link to resources that now return 404/410.",
+   "evidence": [],
+   "priority": "high",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "ac20c22ba4b29165",
+   "safeguards": []
+  },
+  {
+   "title": "Opening-hours & best-time-to-visit dataset",
+   "asset_type": "dataset",
+   "rationale": "Structured, regularly verified data on attractions that travel bloggers and tools cite. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "high",
+   "effort": "high",
+   "provenance": "inferred",
+   "id": "bb66265a295b28a0",
+   "safeguards": []
+  },
+  {
+   "title": "Create a calculator that serves WayHours's audience",
+   "asset_type": "calculator",
+   "rationale": "Competitor calculator pages attract links from 9 known referring domains; no comparable page found in wayhours.com's sitemap.",
+   "evidence": [
+    {
+     "description": "atlasobscura.com: 3 referring domains",
+     "url": "https://atlasobscura.com/tools/calculator"
+    },
+    {
+     "description": "lonelyplanet.com: 3 referring domains",
+     "url": "https://lonelyplanet.com/tools/calculator"
+    },
+    {
+     "description": "wikivoyage.org: 3 referring domains",
+     "url": "https://wikivoyage.org/tools/calculator"
+    }
+   ],
+   "priority": "medium",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "171492e98918b5ed",
+   "safeguards": []
+  },
+  {
+   "title": "Create a guide that serves WayHours's audience",
+   "asset_type": "guide",
+   "rationale": "Competitor guide pages attract links from 5 known referring domains; no comparable page found in wayhours.com's sitemap.",
+   "evidence": [
+    {
+     "description": "wikivoyage.org: 3 referring domains",
+     "url": "https://wikivoyage.org/guide/complete-guide"
+    },
+    {
+     "description": "atlasobscura.com: 2 referring domains",
+     "url": "https://atlasobscura.com/guide/complete-guide"
+    }
+   ],
+   "priority": "medium",
+   "effort": "medium",
+   "provenance": "observed",
+   "id": "d4358f9b72b1bdda",
+   "safeguards": []
+  },
+  {
+   "title": "Interactive itinerary planner",
+   "asset_type": "comparison_tool",
+   "rationale": "Planner that resource pages link to. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "medium",
+   "effort": "high",
+   "provenance": "inferred",
+   "id": "a3252ad04830b0f3",
+   "safeguards": []
+  },
+  {
+   "title": "Destination statistics report",
+   "asset_type": "statistical_report",
+   "rationale": "Original analysis of seasonal travel patterns from public tourism statistics (cite every source). (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "medium",
+   "effort": "medium",
+   "provenance": "inferred",
+   "id": "255a17cf32bdfd56",
+   "safeguards": []
+  },
+  {
+   "title": "Printable travel checklists",
+   "asset_type": "infographic",
+   "rationale": "Shareable, embeddable checklists with attribution. (Playbook suggestion: asset types that commonly earn editorial links in this vertical; validate demand before building.)",
+   "evidence": [],
+   "priority": "low",
+   "effort": "low",
+   "provenance": "inferred",
+   "id": "fcfd5250aa4c6b2a",
+   "safeguards": []
+  }
+ ]
+}

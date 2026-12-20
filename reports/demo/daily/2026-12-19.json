@@ -1,0 +1,509 @@
+{
+ "kind": "daily",
+ "period": "2026-12-19",
+ "generated_at": "2026-12-19T06:47:08Z",
+ "data_mode": "demo",
+ "headline": "3 new / 2 lost backlinks across 4 websites",
+ "highlights": [
+  "Collabnix: 1 newly discovered backlink(s) [Observed]",
+  "Collabnix: 1 backlink(s) confirmed lost after repeated checks [Observed]",
+  "Collabnix: 5 validated high-priority opportunit(ies) [Inferred]",
+  "HealthAnswerHub: 1 newly discovered backlink(s) [Observed]",
+  "HealthAnswerHub: 1 backlink(s) confirmed lost after repeated checks [Observed]",
+  "HealthAnswerHub: 5 validated high-priority opportunit(ies) [Inferred]",
+  "IndiaHealthInfo: 3 validated high-priority opportunit(ies) [Inferred]",
+  "WayHours: 1 newly discovered backlink(s) [Observed]",
+  "WayHours: 4 validated high-priority opportunit(ies) [Inferred]"
+ ],
+ "websites": [
+  {
+   "website": "collabnix",
+   "domain": "collabnix.com",
+   "new_backlinks": 1,
+   "new_backlinks_public": [
+    {
+     "source_url": "https://container-review-21.example/review-503",
+     "target_url": "https://collabnix.com/guides",
+     "anchor": "collabnix.com",
+     "rel": "ugc",
+     "evidence_source": "demo"
+    }
+   ],
+   "lost_backlinks": 1,
+   "lost_backlinks_public": [
+    {
+     "source_url": "https://devops-hub-35.example/tutorial-632",
+     "target_url": "https://collabnix.com/blog"
+    }
+   ],
+   "potentially_lost": 4,
+   "new_referring_domains": 0,
+   "stats": {
+    "backlinks": 96,
+    "referring_domains": 41,
+    "new_7d": 9,
+    "lost_7d": 7,
+    "potentially_lost": 4,
+    "follow": 67,
+    "nofollow": 13,
+    "sponsored": 0,
+    "ugc": 16
+   },
+   "bis": {
+    "score": 77.0,
+    "confidence": 89
+   },
+   "authority": {
+    "moz_da": null,
+    "ahrefs_dr": null,
+    "semrush_as": null
+   },
+   "top_opportunities": [
+    {
+     "site": "devops-partner-6.example (demo)",
+     "url": "https://devops-partner-6.example/resources",
+     "category": "education",
+     "relevance": 93.5,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "platform-eng-partner-0.example (demo)",
+     "url": "https://platform-eng-partner-0.example/resources",
+     "category": "broken_link",
+     "relevance": 91.1,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "k8s-notes-partner-2.example (demo)",
+     "url": "https://k8s-notes-partner-2.example/resources",
+     "category": "resource_page",
+     "relevance": 85.0,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "code-review-partner-3.example (demo)",
+     "url": "https://code-review-partner-3.example/resources",
+     "category": "research_citation",
+     "relevance": 82.6,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "code-review-partner-4.example (demo)",
+     "url": "https://code-review-partner-4.example/resources",
+     "category": "guest_article",
+     "relevance": 72.2,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    }
+   ],
+   "suspicious_links": [],
+   "competitor_gap_domains": 32,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-18",
+    "to": "2026-12-19",
+    "backlinks_change": 1,
+    "referring_domains_change": 1,
+    "bis_change": -1.0
+   },
+   "organic": null
+  },
+  {
+   "website": "healthanswerhub",
+   "domain": "healthanswerhub.com",
+   "new_backlinks": 1,
+   "new_backlinks_public": [
+    {
+     "source_url": "https://fitness-notes-28.example/resources-480",
+     "target_url": "https://healthanswerhub.com/guides",
+     "anchor": "this guide",
+     "rel": "follow",
+     "evidence_source": "demo"
+    }
+   ],
+   "lost_backlinks": 1,
+   "lost_backlinks_public": [
+    {
+     "source_url": "https://nutrition-journal-37.example/news-936",
+     "target_url": "https://healthanswerhub.com/blog"
+    }
+   ],
+   "potentially_lost": 6,
+   "new_referring_domains": 0,
+   "stats": {
+    "backlinks": 97,
+    "referring_domains": 44,
+    "new_7d": 6,
+    "lost_7d": 7,
+    "potentially_lost": 6,
+    "follow": 61,
+    "nofollow": 24,
+    "sponsored": 0,
+    "ugc": 12
+   },
+   "bis": {
+    "score": 75.1,
+    "confidence": 90
+   },
+   "authority": {
+    "moz_da": {
+     "value": 39.0,
+     "as_of": "2026-12-19",
+     "source": "Demo dataset (synthetic)",
+     "provenance": "imported"
+    },
+    "ahrefs_dr": {
+     "value": 43.0,
+     "as_of": "2026-12-19",
+     "source": "Demo dataset (synthetic)",
+     "provenance": "imported"
+    },
+    "semrush_as": null
+   },
+   "top_opportunities": [
+    {
+     "site": "clinic-partner-1.example (demo)",
+     "url": "https://clinic-partner-1.example/resources",
+     "category": "podcast_interview",
+     "relevance": 85.8,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "nutrition-partner-5.example (demo)",
+     "url": "https://nutrition-partner-5.example/resources",
+     "category": "broken_link",
+     "relevance": 83.3,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "family-health-partner-2.example (demo)",
+     "url": "https://family-health-partner-2.example/resources",
+     "category": "open_source_docs",
+     "relevance": 78.5,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "fitness-partner-6.example (demo)",
+     "url": "https://fitness-partner-6.example/resources",
+     "category": "research_citation",
+     "relevance": 75.3,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "family-health-partner-4.example (demo)",
+     "url": "https://family-health-partner-4.example/resources",
+     "category": "guest_article",
+     "relevance": 71.2,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    }
+   ],
+   "suspicious_links": [],
+   "competitor_gap_domains": 33,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-18",
+    "to": "2026-12-19",
+    "backlinks_change": 1,
+    "referring_domains_change": 1,
+    "bis_change": 0.19999999999999574
+   },
+   "organic": null
+  },
+  {
+   "website": "indiahealthinfo",
+   "domain": "indiahealthinfo.com",
+   "new_backlinks": 0,
+   "new_backlinks_public": [],
+   "lost_backlinks": 0,
+   "lost_backlinks_public": [],
+   "potentially_lost": 6,
+   "new_referring_domains": 0,
+   "stats": {
+    "backlinks": 95,
+    "referring_domains": 38,
+    "new_7d": 4,
+    "lost_7d": 4,
+    "potentially_lost": 6,
+    "follow": 60,
+    "nofollow": 20,
+    "sponsored": 0,
+    "ugc": 15
+   },
+   "bis": {
+    "score": 77.0,
+    "confidence": 88
+   },
+   "authority": {
+    "moz_da": {
+     "value": 26.0,
+     "as_of": "2026-12-19",
+     "source": "Demo dataset (synthetic)",
+     "provenance": "imported"
+    },
+    "ahrefs_dr": {
+     "value": 30.0,
+     "as_of": "2026-12-19",
+     "source": "Demo dataset (synthetic)",
+     "provenance": "imported"
+    },
+    "semrush_as": null
+   },
+   "top_opportunities": [
+    {
+     "site": "care-abroad-partner-6.example (demo)",
+     "url": "https://care-abroad-partner-6.example/resources",
+     "category": "education",
+     "relevance": 93.2,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "hospital-guide-partner-0.example (demo)",
+     "url": "https://hospital-guide-partner-0.example/resources",
+     "category": "community",
+     "relevance": 73.8,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "care-abroad-partner-2.example (demo)",
+     "url": "https://care-abroad-partner-2.example/resources",
+     "category": "research_citation",
+     "relevance": 70.5,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    }
+   ],
+   "suspicious_links": [],
+   "competitor_gap_domains": 24,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-18",
+    "to": "2026-12-19",
+    "backlinks_change": 1,
+    "referring_domains_change": 1,
+    "bis_change": 0.19999999999999574
+   },
+   "organic": null
+  },
+  {
+   "website": "wayhours",
+   "domain": "wayhours.com",
+   "new_backlinks": 1,
+   "new_backlinks_public": [
+    {
+     "source_url": "https://backpack-review-24.example/review-443",
+     "target_url": "https://wayhours.com/blog",
+     "anchor": "this guide",
+     "rel": "follow",
+     "evidence_source": "demo"
+    }
+   ],
+   "lost_backlinks": 0,
+   "lost_backlinks_public": [],
+   "potentially_lost": 5,
+   "new_referring_domains": 1,
+   "stats": {
+    "backlinks": 64,
+    "referring_domains": 25,
+    "new_7d": 4,
+    "lost_7d": 5,
+    "potentially_lost": 5,
+    "follow": 35,
+    "nofollow": 15,
+    "sponsored": 0,
+    "ugc": 14
+   },
+   "bis": {
+    "score": 77.1,
+    "confidence": 82
+   },
+   "authority": {
+    "moz_da": null,
+    "ahrefs_dr": null,
+    "semrush_as": null
+   },
+   "top_opportunities": [
+    {
+     "site": "city-guide-partner-0.example (demo)",
+     "url": "https://city-guide-partner-0.example/resources",
+     "category": "directory",
+     "relevance": 80.2,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "backpack-partner-3.example (demo)",
+     "url": "https://backpack-partner-3.example/resources",
+     "category": "broken_link",
+     "relevance": 79.1,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "wander-partner-4.example (demo)",
+     "url": "https://wander-partner-4.example/resources",
+     "category": "research_citation",
+     "relevance": 73.5,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "explore-partner-2.example (demo)",
+     "url": "https://explore-partner-2.example/resources",
+     "category": "community",
+     "relevance": 73.3,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    }
+   ],
+   "suspicious_links": [],
+   "competitor_gap_domains": 25,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-18",
+    "to": "2026-12-19",
+    "backlinks_change": 1,
+    "referring_domains_change": 1,
+    "bis_change": -1.0
+   },
+   "organic": null
+  }
+ ],
+ "authority_alerts": [],
+ "recommended_actions": [
+  "Collabnix: 4 link(s) missing on last check - will be re-verified before being marked lost.",
+  "Collabnix: Demo: review the page and decide whether a genuine contribution fits. (https://devops-partner-6.example/resources) [Inferred]",
+  "Collabnix: Demo: review the page and decide whether a genuine contribution fits. (https://platform-eng-partner-0.example/resources) [Inferred]",
+  "Collabnix: Demo: review the page and decide whether a genuine contribution fits. (https://k8s-notes-partner-2.example/resources) [Inferred]",
+  "HealthAnswerHub: 6 link(s) missing on last check - will be re-verified before being marked lost.",
+  "HealthAnswerHub: Demo: review the page and decide whether a genuine contribution fits. (https://clinic-partner-1.example/resources) [Inferred]",
+  "HealthAnswerHub: Demo: review the page and decide whether a genuine contribution fits. (https://nutrition-partner-5.example/resources) [Inferred]",
+  "HealthAnswerHub: Demo: review the page and decide whether a genuine contribution fits. (https://family-health-partner-2.example/resources) [Inferred]",
+  "IndiaHealthInfo: 6 link(s) missing on last check - will be re-verified before being marked lost.",
+  "IndiaHealthInfo: Demo: review the page and decide whether a genuine contribution fits. (https://care-abroad-partner-6.example/resources) [Inferred]",
+  "IndiaHealthInfo: Demo: review the page and decide whether a genuine contribution fits. (https://hospital-guide-partner-0.example/resources) [Inferred]",
+  "IndiaHealthInfo: Demo: review the page and decide whether a genuine contribution fits. (https://care-abroad-partner-2.example/resources) [Inferred]",
+  "WayHours: 5 link(s) missing on last check - will be re-verified before being marked lost.",
+  "WayHours: Demo: review the page and decide whether a genuine contribution fits. (https://city-guide-partner-0.example/resources) [Inferred]",
+  "WayHours: Demo: review the page and decide whether a genuine contribution fits. (https://backpack-partner-3.example/resources) [Inferred]",
+  "WayHours: Demo: review the page and decide whether a genuine contribution fits. (https://wander-partner-4.example/resources) [Inferred]"
+ ],
+ "coverage_limitations": [
+  {
+   "source": "html",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Only publicly accessible pages are fetched; pages blocked by robots.txt, logins, CAPTCHAs or bot challenges are skipped, never bypassed. JavaScript-injected links are not seen."
+  },
+  {
+   "source": "common_crawl",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Common Crawl samples a fraction of the web per crawl and has no reverse-link index; the engine can only check pages it already knows about (candidate URLs, referring domains, competitor pages). Absence from Common Crawl is not evidence that a link does not exist."
+  },
+  {
+   "source": "wayback",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Capture frequency depends on popularity and archive requests; gaps may reflect archive coverage rather than real domain downtime."
+  },
+  {
+   "source": "rdap",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Many registries redact registrant data; creation date reflects the current registration and may be reset or preserved across ownership changes depending on the registry."
+  },
+  {
+   "source": "dns",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Shared hosting/CDNs (Cloudflare, Vercel, etc.) place thousands of unrelated sites on the same IPs, so shared IPs or nameservers are weak signals on their own."
+  },
+  {
+   "source": "sitemap",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Sitemaps may be missing, partial or stale."
+  },
+  {
+   "source": "github",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Unauthenticated search is limited to 10 requests/min; code search requires a token. Only public repositories are visible."
+  },
+  {
+   "source": "ahrefs_csv",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Reflects the vendor's crawl at export time; values are imported as-is with their export date. No Ahrefs API access is assumed."
+  },
+  {
+   "source": "moz_csv",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Reflects Moz's index at export time; imported as-is with export date."
+  }
+ ],
+ "agent_summary": [
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 161.0,
+   "findings": 29,
+   "errors": "[]"
+  },
+  {
+   "agent": "competitor_intelligence",
+   "status": "success",
+   "duration_s": 43.9,
+   "findings": 16,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 114.0,
+   "findings": 39,
+   "errors": "[\"demo: simulated timeout\"]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "success",
+   "duration_s": 93.0,
+   "findings": 11,
+   "errors": "[]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 189.1,
+   "findings": 29,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_opportunity",
+   "status": "success",
+   "duration_s": 115.0,
+   "findings": 21,
+   "errors": "[]"
+  },
+  {
+   "agent": "content_gap",
+   "status": "success",
+   "duration_s": 139.1,
+   "findings": 5,
+   "errors": "[]"
+  },
+  {
+   "agent": "outreach",
+   "status": "success",
+   "duration_s": 34.5,
+   "findings": 29,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 12.5,
+   "findings": 32,
+   "errors": "[\"demo: simulated timeout\"]"
+  }
+ ]
+}

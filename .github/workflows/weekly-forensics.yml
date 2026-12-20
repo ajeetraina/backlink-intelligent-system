@@ -1,0 +1,35 @@
+name: Weekly backlink forensics
+on:
+  schedule:
+    - cron: "0 5 * * 1"   # Monday 10:30 IST
+  workflow_dispatch:
+    inputs:
+      domain:
+        description: "Optional extra domain to investigate (public data only)"
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: bis-data
+  cancel-in-progress: false
+jobs:
+  forensics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    env:
+      TELEMETRY_ENABLED: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/bis-setup
+      - run: bis --json run weekly --only forensics quality snapshot export --budget 600 | tee run-summary.json
+      - name: Investigate requested domain
+        if: ${{ inputs.domain != '' }}
+        env:
+          DOMAIN: ${{ inputs.domain }}
+        run: bis forensics investigate "$DOMAIN"
+      - run: bis --json report weekly
+      - uses: ./.github/actions/bis-persist
+        with:
+          message: "data: weekly forensics ${{ github.run_id }}"

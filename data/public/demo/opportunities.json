@@ -1,0 +1,758 @@
+[
+ {
+  "id": "10d75601aa9004d6",
+  "website_id": "collabnix",
+  "site_name": "devops-partner-6.example (demo)",
+  "source_url": "https://devops-partner-6.example/resources",
+  "contact_url": "https://devops-partner-6.example/contact",
+  "category": "education",
+  "destination_url": "https://collabnix.com/",
+  "relevance": 93.5,
+  "effort": "low",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://devops-partner-6.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "1f2ae60b59565250",
+  "website_id": "indiahealthinfo",
+  "site_name": "care-abroad-partner-6.example (demo)",
+  "source_url": "https://care-abroad-partner-6.example/resources",
+  "contact_url": "https://care-abroad-partner-6.example/contact",
+  "category": "education",
+  "destination_url": "https://indiahealthinfo.com/",
+  "relevance": 93.2,
+  "effort": "high",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://care-abroad-partner-6.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "038e7e3a6748658b",
+  "website_id": "collabnix",
+  "site_name": "platform-eng-partner-0.example (demo)",
+  "source_url": "https://platform-eng-partner-0.example/resources",
+  "contact_url": "https://platform-eng-partner-0.example/contact",
+  "category": "broken_link",
+  "destination_url": "https://collabnix.com/",
+  "relevance": 91.1,
+  "effort": "medium",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://platform-eng-partner-0.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "b735a8fe92dc405b",
+  "website_id": "healthanswerhub",
+  "site_name": "clinic-partner-1.example (demo)",
+  "source_url": "https://clinic-partner-1.example/resources",
+  "contact_url": "https://clinic-partner-1.example/contact",
+  "category": "podcast_interview",
+  "destination_url": "https://healthanswerhub.com/",
+  "relevance": 85.8,
+  "effort": "low",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://clinic-partner-1.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "49374943ffbdc286",
+  "website_id": "collabnix",
+  "site_name": "k8s-notes-partner-2.example (demo)",
+  "source_url": "https://k8s-notes-partner-2.example/resources",
+  "contact_url": "https://k8s-notes-partner-2.example/contact",
+  "category": "resource_page",
+  "destination_url": "https://collabnix.com/",
+  "relevance": 85.0,
+  "effort": "medium",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://k8s-notes-partner-2.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "5765ae75262ac63c",
+  "website_id": "healthanswerhub",
+  "site_name": "nutrition-partner-5.example (demo)",
+  "source_url": "https://nutrition-partner-5.example/resources",
+  "contact_url": "https://nutrition-partner-5.example/contact",
+  "category": "broken_link",
+  "destination_url": "https://healthanswerhub.com/",
+  "relevance": 83.3,
+  "effort": "high",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://nutrition-partner-5.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "522f0eab82d95af0",
+  "website_id": "collabnix",
+  "site_name": "code-review-partner-3.example (demo)",
+  "source_url": "https://code-review-partner-3.example/resources",
+  "contact_url": "https://code-review-partner-3.example/contact",
+  "category": "research_citation",
+  "destination_url": "https://collabnix.com/",
+  "relevance": 82.6,
+  "effort": "low",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://code-review-partner-3.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "442b34f5dde8a987",
+  "website_id": "wayhours",
+  "site_name": "city-guide-partner-0.example (demo)",
+  "source_url": "https://city-guide-partner-0.example/resources",
+  "contact_url": "https://city-guide-partner-0.example/contact",
+  "category": "directory",
+  "destination_url": "https://wayhours.com/",
+  "relevance": 80.2,
+  "effort": "medium",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://city-guide-partner-0.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "29738092709b38c0",
+  "website_id": "wayhours",
+  "site_name": "backpack-partner-3.example (demo)",
+  "source_url": "https://backpack-partner-3.example/resources",
+  "contact_url": "https://backpack-partner-3.example/contact",
+  "category": "broken_link",
+  "destination_url": "https://wayhours.com/",
+  "relevance": 79.1,
+  "effort": "medium",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://backpack-partner-3.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "c452aec929a4876b",
+  "website_id": "healthanswerhub",
+  "site_name": "family-health-partner-2.example (demo)",
+  "source_url": "https://family-health-partner-2.example/resources",
+  "contact_url": "https://family-health-partner-2.example/contact",
+  "category": "open_source_docs",
+  "destination_url": "https://healthanswerhub.com/",
+  "relevance": 78.5,
+  "effort": "low",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://family-health-partner-2.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "08781ab07faa27c8",
+  "website_id": "healthanswerhub",
+  "site_name": "fitness-partner-6.example (demo)",
+  "source_url": "https://fitness-partner-6.example/resources",
+  "contact_url": "https://fitness-partner-6.example/contact",
+  "category": "research_citation",
+  "destination_url": "https://healthanswerhub.com/",
+  "relevance": 75.3,
+  "effort": "low",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://fitness-partner-6.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "c9ba066fc5e244bb",
+  "website_id": "indiahealthinfo",
+  "site_name": "hospital-guide-partner-0.example (demo)",
+  "source_url": "https://hospital-guide-partner-0.example/resources",
+  "contact_url": "https://hospital-guide-partner-0.example/contact",
+  "category": "community",
+  "destination_url": "https://indiahealthinfo.com/",
+  "relevance": 73.8,
+  "effort": "medium",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://hospital-guide-partner-0.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "ffe0e1c74004a33f",
+  "website_id": "wayhours",
+  "site_name": "wander-partner-4.example (demo)",
+  "source_url": "https://wander-partner-4.example/resources",
+  "contact_url": "https://wander-partner-4.example/contact",
+  "category": "research_citation",
+  "destination_url": "https://wayhours.com/",
+  "relevance": 73.5,
+  "effort": "low",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://wander-partner-4.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "59acaf296352352f",
+  "website_id": "wayhours",
+  "site_name": "explore-partner-2.example (demo)",
+  "source_url": "https://explore-partner-2.example/resources",
+  "contact_url": "https://explore-partner-2.example/contact",
+  "category": "community",
+  "destination_url": "https://wayhours.com/",
+  "relevance": 73.3,
+  "effort": "low",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://explore-partner-2.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "2e1cf8a5709db0e8",
+  "website_id": "collabnix",
+  "site_name": "code-review-partner-4.example (demo)",
+  "source_url": "https://code-review-partner-4.example/resources",
+  "contact_url": "https://code-review-partner-4.example/contact",
+  "category": "guest_article",
+  "destination_url": "https://collabnix.com/",
+  "relevance": 72.2,
+  "effort": "low",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://code-review-partner-4.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "0a14bf344bee19e6",
+  "website_id": "healthanswerhub",
+  "site_name": "family-health-partner-4.example (demo)",
+  "source_url": "https://family-health-partner-4.example/resources",
+  "contact_url": "https://family-health-partner-4.example/contact",
+  "category": "guest_article",
+  "destination_url": "https://healthanswerhub.com/",
+  "relevance": 71.2,
+  "effort": "low",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://family-health-partner-4.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "693ab293fd40703b",
+  "website_id": "indiahealthinfo",
+  "site_name": "care-abroad-partner-2.example (demo)",
+  "source_url": "https://care-abroad-partner-2.example/resources",
+  "contact_url": "https://care-abroad-partner-2.example/contact",
+  "category": "research_citation",
+  "destination_url": "https://indiahealthinfo.com/",
+  "relevance": 70.5,
+  "effort": "low",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://care-abroad-partner-2.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "8cd4180215b0b41f",
+  "website_id": "indiahealthinfo",
+  "site_name": "hospital-guide-partner-5.example (demo)",
+  "source_url": "https://hospital-guide-partner-5.example/resources",
+  "contact_url": "https://hospital-guide-partner-5.example/contact",
+  "category": "open_source_docs",
+  "destination_url": "https://indiahealthinfo.com/",
+  "relevance": 66.0,
+  "effort": "medium",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://hospital-guide-partner-5.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "ea2689053be1b69f",
+  "website_id": "indiahealthinfo",
+  "site_name": "surgery-info-partner-3.example (demo)",
+  "source_url": "https://surgery-info-partner-3.example/resources",
+  "contact_url": "https://surgery-info-partner-3.example/contact",
+  "category": "directory",
+  "destination_url": "https://indiahealthinfo.com/",
+  "relevance": 65.8,
+  "effort": "high",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://surgery-info-partner-3.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "102f67d650149cdb",
+  "website_id": "collabnix",
+  "site_name": "platform-eng-partner-5.example (demo)",
+  "source_url": "https://platform-eng-partner-5.example/resources",
+  "contact_url": "https://platform-eng-partner-5.example/contact",
+  "category": "directory",
+  "destination_url": "https://collabnix.com/",
+  "relevance": 61.8,
+  "effort": "low",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://platform-eng-partner-5.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "2eb60ece7ef3b923",
+  "website_id": "healthanswerhub",
+  "site_name": "nutrition-partner-0.example (demo)",
+  "source_url": "https://nutrition-partner-0.example/resources",
+  "contact_url": "https://nutrition-partner-0.example/contact",
+  "category": "directory",
+  "destination_url": "https://healthanswerhub.com/",
+  "relevance": 54.8,
+  "effort": "low",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://nutrition-partner-0.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "eda63dc7a92efa96",
+  "website_id": "wayhours",
+  "site_name": "city-guide-partner-6.example (demo)",
+  "source_url": "https://city-guide-partner-6.example/resources",
+  "contact_url": "https://city-guide-partner-6.example/contact",
+  "category": "podcast_interview",
+  "destination_url": "https://wayhours.com/",
+  "relevance": 53.1,
+  "effort": "high",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://city-guide-partner-6.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "68e49ffaa8ce01b3",
+  "website_id": "healthanswerhub",
+  "site_name": "wellness-partner-3.example (demo)",
+  "source_url": "https://wellness-partner-3.example/resources",
+  "contact_url": "https://wellness-partner-3.example/contact",
+  "category": "unlinked_mention",
+  "destination_url": "https://healthanswerhub.com/",
+  "relevance": 51.1,
+  "effort": "high",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://wellness-partner-3.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": true,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "16d48c576052bbb2",
+  "website_id": "indiahealthinfo",
+  "site_name": "medtravel-partner-1.example (demo)",
+  "source_url": "https://medtravel-partner-1.example/resources",
+  "contact_url": "https://medtravel-partner-1.example/contact",
+  "category": "broken_link",
+  "destination_url": "https://indiahealthinfo.com/",
+  "relevance": 49.6,
+  "effort": "low",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://medtravel-partner-1.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": false,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "63584564eb7b84de",
+  "website_id": "wayhours",
+  "site_name": "city-guide-partner-1.example (demo)",
+  "source_url": "https://city-guide-partner-1.example/resources",
+  "contact_url": "https://city-guide-partner-1.example/contact",
+  "category": "resource_page",
+  "destination_url": "https://wayhours.com/",
+  "relevance": 49.3,
+  "effort": "medium",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://city-guide-partner-1.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": false,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "3e4a237af1add60c",
+  "website_id": "wayhours",
+  "site_name": "wander-partner-5.example (demo)",
+  "source_url": "https://wander-partner-5.example/resources",
+  "contact_url": "https://wander-partner-5.example/contact",
+  "category": "education",
+  "destination_url": "https://wayhours.com/",
+  "relevance": 45.1,
+  "effort": "medium",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://wander-partner-5.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": false,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "ad54cdb0dcdeb818",
+  "website_id": "collabnix",
+  "site_name": "container-partner-1.example (demo)",
+  "source_url": "https://container-partner-1.example/resources",
+  "contact_url": "https://container-partner-1.example/contact",
+  "category": "digital_pr",
+  "destination_url": "https://collabnix.com/",
+  "relevance": 41.5,
+  "effort": "low",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://container-partner-1.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": false,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ },
+ {
+  "id": "5c2cf559e8617597",
+  "website_id": "indiahealthinfo",
+  "site_name": "hospital-guide-partner-4.example (demo)",
+  "source_url": "https://hospital-guide-partner-4.example/resources",
+  "contact_url": "https://hospital-guide-partner-4.example/contact",
+  "category": "guest_article",
+  "destination_url": "https://indiahealthinfo.com/",
+  "relevance": 38.4,
+  "effort": "medium",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Synthetic demo evidence: page is relevant and does not link to the site.",
+    "url": "https://hospital-guide-partner-4.example/resources"
+   }
+  ],
+  "next_action": "Demo: review the page and decide whether a genuine contribution fits.",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:47:07Z",
+  "provenance": "observed",
+  "validated": false,
+  "validation_notes": [
+   "Demo validation"
+  ],
+  "is_demo": true
+ }
+]

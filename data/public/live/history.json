@@ -1,0 +1,42 @@
+{
+ "collabnix": [
+  {
+   "date": "2026-12-19",
+   "backlinks": 6,
+   "referring_domains": 1,
+   "new": 6,
+   "lost": 0,
+   "bis": 83.6
+  }
+ ],
+ "healthanswerhub": [
+  {
+   "date": "2026-12-19",
+   "backlinks": 0,
+   "referring_domains": 0,
+   "new": 0,
+   "lost": 0,
+   "bis": null
+  }
+ ],
+ "indiahealthinfo": [
+  {
+   "date": "2026-12-19",
+   "backlinks": 0,
+   "referring_domains": 0,
+   "new": 0,
+   "lost": 0,
+   "bis": null
+  }
+ ],
+ "wayhours": [
+  {
+   "date": "2026-12-19",
+   "backlinks": 0,
+   "referring_domains": 0,
+   "new": 0,
+   "lost": 0,
+   "bis": null
+  }
+ ]
+}

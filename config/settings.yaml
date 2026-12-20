@@ -1,0 +1,61 @@
+# Engine settings. Environment variables (see .env.example) override secrets only.
+database_path: data/bis.sqlite3
+user_agent: "BacklinkIntelligenceAgent/0.1 (+https://github.com/; respectful-crawler)"
+
+crawl:
+  respect_robots_txt: true
+  per_host_min_interval_s: 2.0      # throttle: at most one request per host every N seconds
+  max_retries: 4                    # exponential backoff with jitter on 429/5xx/timeouts
+  backoff_base_s: 1.5
+  timeout_s: 20
+  max_response_bytes: 2000000
+  cache_ttl_hours: 24               # HTTP cache in SQLite; incremental runs reuse it
+  budget:
+    max_requests_per_run: 400       # hard ceiling across all providers per pipeline run
+    max_pages_per_domain: 25
+    max_verifications_per_run: 200
+
+verification:
+  # A backlink is only marked "lost" after N consecutive *successful* fetches
+  # of the source page in which the link is absent. Network errors never count.
+  lost_after_consecutive_misses: 2
+  reverify_after_days: 7
+
+freshness:
+  stale_after_days: 10
+
+retention:
+  http_cache_days: 14
+  audit_log_days: 365
+  agent_run_days: 180
+  lost_backlink_days: 365
+
+bis_weights:                        # must sum to 1.0 - documented in docs/scoring.md
+  topical_relevance: 0.25
+  editorial_quality: 0.25
+  domain_diversity: 0.15
+  placement_attributes: 0.15
+  domain_history: 0.10
+  link_stability: 0.10
+
+authority_alerts:
+  # Flag a change when a proprietary metric moves by >= this many points between snapshots
+  min_point_change: 8
+  # ...and referring domains grew by less than this ratio over the same window
+  rd_growth_ratio_threshold: 0.15
+
+forensics:
+  min_independent_signal_families: 2   # never classify on a single signal
+  sudden_growth_ratio: 1.0             # >100% referring-domain growth in 30 days
+  outbound_links_excessive: 100
+  max_domains_per_investigation: 60
+
+llm:
+  # Optional. The deterministic engine never requires a model. Docker Agent uses these
+  # through agents/team.yaml; costs below are USD per 1M tokens for estimates only.
+  default_model: openai/gpt-5-mini
+  cost_per_mtok:
+    openai/gpt-5-mini: { input: 0.25, output: 2.0 }
+    openai/gpt-5: { input: 1.25, output: 10.0 }
+    dmr/ai/qwen3: { input: 0.0, output: 0.0 }
+    ollama/qwen3: { input: 0.0, output: 0.0 }

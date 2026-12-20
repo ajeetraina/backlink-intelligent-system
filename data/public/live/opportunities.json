@@ -1,0 +1,64 @@
+[
+ {
+  "site_name": "GitHub - veggiemonk/awesome-docker: :whale: A curated list of Docker resources and projects · GitHub",
+  "source_url": "https://github.com/veggiemonk/awesome-docker",
+  "contact_url": "https://github.com/team",
+  "relevance": 89.7,
+  "category": "resource_page",
+  "destination_url": "https://collabnix.com/understanding-docker-container-image/",
+  "effort": "low",
+  "priority": "high",
+  "evidence": [
+   {
+    "description": "Page is publicly accessible, topical relevance 90/100, 152 external links, does not currently link to collabnix.com.",
+    "url": "https://github.com/veggiemonk/awesome-docker"
+   },
+   {
+    "description": "Contact/guidelines page found",
+    "url": "https://github.com/team"
+   }
+  ],
+  "next_action": "Check the page's inclusion criteria and suggest the single most relevant resource.",
+  "id": "29d4fd92ae6922d7",
+  "website_id": "collabnix",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:38:52Z",
+  "validated": true,
+  "validation_notes": [
+   "Source URL verified reachable on 2026-12-19."
+  ],
+  "is_demo": false,
+  "provenance": "observed"
+ },
+ {
+  "site_name": "GitHub - ramitsurana/awesome-kubernetes: A curated list for awesome kubernetes sources :ship::tada: · GitHub",
+  "source_url": "https://github.com/ramitsurana/awesome-kubernetes",
+  "contact_url": "https://github.com/team",
+  "relevance": 46.8,
+  "category": "resource_page",
+  "destination_url": "https://collabnix.com/multi-node-redis-cluster-running-on-google-cloud-kubernetes-engine-using-docker-desktop-for-windows/",
+  "effort": "low",
+  "priority": "medium",
+  "evidence": [
+   {
+    "description": "Page is publicly accessible, topical relevance 47/100, 85 external links, does not currently link to collabnix.com.",
+    "url": "https://github.com/ramitsurana/awesome-kubernetes"
+   },
+   {
+    "description": "Contact/guidelines page found",
+    "url": "https://github.com/team"
+   }
+  ],
+  "next_action": "Check the page's inclusion criteria and suggest the single most relevant resource.",
+  "id": "8f5b173fe23f9fc7",
+  "website_id": "collabnix",
+  "status": "new",
+  "discovered_at": "2026-12-19T06:39:08Z",
+  "validated": true,
+  "validation_notes": [
+   "Source URL verified reachable on 2026-12-19."
+  ],
+  "is_demo": false,
+  "provenance": "observed"
+ }
+]

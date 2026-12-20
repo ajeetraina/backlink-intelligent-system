@@ -1,0 +1,4 @@
+# Copy to .dev.vars for `npx wrangler pages dev out` (never commit .dev.vars)
+SESSION_SECRET=replace-with-64-hex-chars-from-openssl-rand-hex-32
+# Generate with: bis hash-password   (format pbkdf2_sha256$100000$<salt>$<hash>)
+ADMIN_PASSWORD_HASH=pbkdf2_sha256$100000$replace$me

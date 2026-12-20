@@ -1,0 +1,372 @@
+[
+ {
+  "id": "collabnix",
+  "domain": "collabnix.com",
+  "name": "Collabnix",
+  "category": "developer_education",
+  "description": "Docker, Kubernetes, AI and cloud-native developer community and tutorials.",
+  "competitors": [
+   "kodekloud.com",
+   "spacelift.io",
+   "devopscube.com",
+   "thenewstack.io"
+  ],
+  "keywords": [
+   "docker tutorial",
+   "kubernetes",
+   "docker compose",
+   "cloud native",
+   "ai agents",
+   "mcp"
+  ],
+  "stats": {
+   "backlinks": 6,
+   "referring_domains": 1,
+   "new_7d": 6,
+   "lost_7d": 0,
+   "potentially_lost": 0,
+   "follow": 6,
+   "nofollow": 0,
+   "sponsored": 0,
+   "ugc": 0
+  },
+  "bis": {
+   "score": 83.6,
+   "confidence": 49,
+   "components": {
+    "topical_relevance": {
+     "score": 86.7,
+     "weight": 0.25,
+     "observed": true,
+     "note": "Mean topical relevance across 1 referring domains with fetched pages."
+    },
+    "editorial_quality": {
+     "score": 100.0,
+     "weight": 0.25,
+     "observed": true,
+     "note": "6/6 scored links high/moderate quality, 0 suspicious."
+    },
+    "domain_diversity": {
+     "score": 12.7,
+     "weight": 0.15,
+     "observed": true,
+     "note": "1 unique referring domains across 6 links."
+    },
+    "placement_attributes": {
+     "score": 100.0,
+     "weight": 0.15,
+     "observed": true,
+     "note": "Placement/attributes observed on 6 links."
+    },
+    "domain_history": {
+     "score": 100.0,
+     "weight": 0.1,
+     "observed": true,
+     "note": "History collected for 1/1 referring domains."
+    },
+    "link_stability": {
+     "score": 100.0,
+     "weight": 0.1,
+     "observed": true,
+     "note": "6/6 verified links still present."
+    }
+   },
+   "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+  },
+  "authority": {
+   "moz_da": null,
+   "ahrefs_dr": null,
+   "semrush_as": null
+  },
+  "quality_distribution": {
+   "high": 5,
+   "moderate": 1,
+   "low": 0,
+   "suspicious": 0,
+   "insufficient_evidence": 0
+  },
+  "suspicious_indicators": 0,
+  "freshness": {
+   "last_discovery": "2026-12-19T06:39:45Z",
+   "last_verification": "2026-12-19T06:39:45Z",
+   "stale": false
+  },
+  "is_demo": false
+ },
+ {
+  "id": "healthanswerhub",
+  "domain": "healthanswerhub.com",
+  "name": "HealthAnswerHub",
+  "category": "health_information",
+  "description": "Consumer health questions and answers.",
+  "competitors": [
+   "medlineplus.gov",
+   "healthline.com",
+   "webmd.com",
+   "mayoclinic.org"
+  ],
+  "keywords": [
+   "symptoms",
+   "health questions",
+   "medical conditions",
+   "wellness",
+   "nutrition"
+  ],
+  "stats": {
+   "backlinks": 0,
+   "referring_domains": 0,
+   "new_7d": 0,
+   "lost_7d": 0,
+   "potentially_lost": 0,
+   "follow": 0,
+   "nofollow": 0,
+   "sponsored": 0,
+   "ugc": 0
+  },
+  "bis": {
+   "score": null,
+   "confidence": 0,
+   "components": {
+    "topical_relevance": {
+     "score": null,
+     "weight": 0.25,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "editorial_quality": {
+     "score": null,
+     "weight": 0.25,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "domain_diversity": {
+     "score": null,
+     "weight": 0.15,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "placement_attributes": {
+     "score": null,
+     "weight": 0.15,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "domain_history": {
+     "score": null,
+     "weight": 0.1,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "link_stability": {
+     "score": null,
+     "weight": 0.1,
+     "observed": false,
+     "note": "No known backlinks yet."
+    }
+   },
+   "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+  },
+  "authority": {
+   "moz_da": null,
+   "ahrefs_dr": null,
+   "semrush_as": null
+  },
+  "quality_distribution": {
+   "high": 0,
+   "moderate": 0,
+   "low": 0,
+   "suspicious": 0,
+   "insufficient_evidence": 0
+  },
+  "suspicious_indicators": 0,
+  "freshness": {
+   "last_discovery": "2026-12-19T06:39:45Z",
+   "last_verification": null,
+   "stale": false
+  },
+  "is_demo": false
+ },
+ {
+  "id": "indiahealthinfo",
+  "domain": "indiahealthinfo.com",
+  "name": "IndiaHealthInfo",
+  "category": "medical_travel",
+  "description": "Medical travel and healthcare information for India.",
+  "competitors": [
+   "medicaltourism.com",
+   "placidway.com",
+   "medigence.com"
+  ],
+  "keywords": [
+   "medical tourism india",
+   "hospitals in india",
+   "treatment cost india",
+   "medical visa"
+  ],
+  "stats": {
+   "backlinks": 0,
+   "referring_domains": 0,
+   "new_7d": 0,
+   "lost_7d": 0,
+   "potentially_lost": 0,
+   "follow": 0,
+   "nofollow": 0,
+   "sponsored": 0,
+   "ugc": 0
+  },
+  "bis": {
+   "score": null,
+   "confidence": 0,
+   "components": {
+    "topical_relevance": {
+     "score": null,
+     "weight": 0.25,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "editorial_quality": {
+     "score": null,
+     "weight": 0.25,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "domain_diversity": {
+     "score": null,
+     "weight": 0.15,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "placement_attributes": {
+     "score": null,
+     "weight": 0.15,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "domain_history": {
+     "score": null,
+     "weight": 0.1,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "link_stability": {
+     "score": null,
+     "weight": 0.1,
+     "observed": false,
+     "note": "No known backlinks yet."
+    }
+   },
+   "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+  },
+  "authority": {
+   "moz_da": null,
+   "ahrefs_dr": null,
+   "semrush_as": null
+  },
+  "quality_distribution": {
+   "high": 0,
+   "moderate": 0,
+   "low": 0,
+   "suspicious": 0,
+   "insufficient_evidence": 0
+  },
+  "suspicious_indicators": 0,
+  "freshness": {
+   "last_discovery": "2026-12-19T06:39:45Z",
+   "last_verification": null,
+   "stale": false
+  },
+  "is_demo": false
+ },
+ {
+  "id": "wayhours",
+  "domain": "wayhours.com",
+  "name": "WayHours",
+  "category": "travel_discovery",
+  "description": "Travel discovery and destination guides.",
+  "competitors": [
+   "wikivoyage.org",
+   "atlasobscura.com",
+   "lonelyplanet.com"
+  ],
+  "keywords": [
+   "travel guide",
+   "destinations",
+   "itinerary",
+   "things to do",
+   "opening hours"
+  ],
+  "stats": {
+   "backlinks": 0,
+   "referring_domains": 0,
+   "new_7d": 0,
+   "lost_7d": 0,
+   "potentially_lost": 0,
+   "follow": 0,
+   "nofollow": 0,
+   "sponsored": 0,
+   "ugc": 0
+  },
+  "bis": {
+   "score": null,
+   "confidence": 0,
+   "components": {
+    "topical_relevance": {
+     "score": null,
+     "weight": 0.25,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "editorial_quality": {
+     "score": null,
+     "weight": 0.25,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "domain_diversity": {
+     "score": null,
+     "weight": 0.15,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "placement_attributes": {
+     "score": null,
+     "weight": 0.15,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "domain_history": {
+     "score": null,
+     "weight": 0.1,
+     "observed": false,
+     "note": "No known backlinks yet."
+    },
+    "link_stability": {
+     "score": null,
+     "weight": 0.1,
+     "observed": false,
+     "note": "No known backlinks yet."
+    }
+   },
+   "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+  },
+  "authority": {
+   "moz_da": null,
+   "ahrefs_dr": null,
+   "semrush_as": null
+  },
+  "quality_distribution": {
+   "high": 0,
+   "moderate": 0,
+   "low": 0,
+   "suspicious": 0,
+   "insufficient_evidence": 0
+  },
+  "suspicious_indicators": 0,
+  "freshness": {
+   "last_discovery": "2026-12-19T06:39:45Z",
+   "last_verification": null,
+   "stale": false
+  },
+  "is_demo": false
+ }
+]

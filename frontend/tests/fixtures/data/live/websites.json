@@ -1,0 +1,355 @@
+[
+  {
+    "id": "healthanswerhub",
+    "domain": "healthanswerhub.com",
+    "name": "HealthAnswerHub",
+    "category": "Health information",
+    "competitors": [
+      "healthline.com",
+      "webmd.com",
+      "medicalnewstoday.com"
+    ],
+    "keywords": [
+      "symptoms",
+      "health answers"
+    ],
+    "description": "HealthAnswerHub (demo)",
+    "stats": {
+      "backlinks": 0,
+      "referring_domains": 0,
+      "new_7d": 0,
+      "lost_7d": 0,
+      "potentially_lost": 0,
+      "follow": 0,
+      "nofollow": 0,
+      "sponsored": 0,
+      "ugc": 0
+    },
+    "bis": {
+      "score": null,
+      "confidence": 0,
+      "components": {
+        "topical_relevance": {
+          "score": 61,
+          "weight": 0.25,
+          "observed": true,
+          "note": "Keyword/category overlap of source pages"
+        },
+        "editorial_quality": {
+          "score": 55,
+          "weight": 0.25,
+          "observed": true,
+          "note": "In-content, editorial placements"
+        },
+        "domain_diversity": {
+          "score": 70,
+          "weight": 0.15,
+          "observed": true,
+          "note": "Unique referring domains vs links"
+        },
+        "placement_attributes": {
+          "score": 52,
+          "weight": 0.15,
+          "observed": true,
+          "note": "Follow ratio and placement"
+        },
+        "domain_history": {
+          "score": null,
+          "weight": 0.1,
+          "observed": false,
+          "note": "RDAP/Wayback not yet collected"
+        },
+        "link_stability": {
+          "score": 66,
+          "weight": 0.1,
+          "observed": true,
+          "note": "Share of links verified over time"
+        }
+      },
+      "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+    },
+    "authority": {
+      "moz_da": null,
+      "ahrefs_dr": null,
+      "semrush_as": null
+    },
+    "quality_distribution": {
+      "high": 0,
+      "moderate": 0,
+      "low": 0,
+      "suspicious": 0,
+      "insufficient_evidence": 0
+    },
+    "suspicious_indicators": 0,
+    "freshness": {
+      "last_discovery": null,
+      "last_verification": null,
+      "stale": true
+    },
+    "is_demo": false
+  },
+  {
+    "id": "indiahealthinfo",
+    "domain": "indiahealthinfo.com",
+    "name": "IndiaHealthInfo",
+    "category": "Medical travel",
+    "competitors": [
+      "medicaltourism.com",
+      "placidway.com"
+    ],
+    "keywords": [
+      "medical tourism india"
+    ],
+    "description": "IndiaHealthInfo (demo)",
+    "stats": {
+      "backlinks": 0,
+      "referring_domains": 0,
+      "new_7d": 0,
+      "lost_7d": 0,
+      "potentially_lost": 0,
+      "follow": 0,
+      "nofollow": 0,
+      "sponsored": 0,
+      "ugc": 0
+    },
+    "bis": {
+      "score": null,
+      "confidence": 0,
+      "components": {
+        "topical_relevance": {
+          "score": 61,
+          "weight": 0.25,
+          "observed": true,
+          "note": "Keyword/category overlap of source pages"
+        },
+        "editorial_quality": {
+          "score": 55,
+          "weight": 0.25,
+          "observed": true,
+          "note": "In-content, editorial placements"
+        },
+        "domain_diversity": {
+          "score": 70,
+          "weight": 0.15,
+          "observed": true,
+          "note": "Unique referring domains vs links"
+        },
+        "placement_attributes": {
+          "score": 52,
+          "weight": 0.15,
+          "observed": true,
+          "note": "Follow ratio and placement"
+        },
+        "domain_history": {
+          "score": null,
+          "weight": 0.1,
+          "observed": false,
+          "note": "RDAP/Wayback not yet collected"
+        },
+        "link_stability": {
+          "score": 66,
+          "weight": 0.1,
+          "observed": true,
+          "note": "Share of links verified over time"
+        }
+      },
+      "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+    },
+    "authority": {
+      "moz_da": null,
+      "ahrefs_dr": null,
+      "semrush_as": null
+    },
+    "quality_distribution": {
+      "high": 0,
+      "moderate": 0,
+      "low": 0,
+      "suspicious": 0,
+      "insufficient_evidence": 0
+    },
+    "suspicious_indicators": 0,
+    "freshness": {
+      "last_discovery": null,
+      "last_verification": null,
+      "stale": true
+    },
+    "is_demo": false
+  },
+  {
+    "id": "wayhours",
+    "domain": "wayhours.com",
+    "name": "WayHours",
+    "category": "Travel discovery",
+    "competitors": [
+      "atlasobscura.com",
+      "lonelyplanet.com"
+    ],
+    "keywords": [
+      "opening hours",
+      "travel guide"
+    ],
+    "description": "WayHours (demo)",
+    "stats": {
+      "backlinks": 0,
+      "referring_domains": 0,
+      "new_7d": 0,
+      "lost_7d": 0,
+      "potentially_lost": 0,
+      "follow": 0,
+      "nofollow": 0,
+      "sponsored": 0,
+      "ugc": 0
+    },
+    "bis": {
+      "score": null,
+      "confidence": 0,
+      "components": {
+        "topical_relevance": {
+          "score": 61,
+          "weight": 0.25,
+          "observed": true,
+          "note": "Keyword/category overlap of source pages"
+        },
+        "editorial_quality": {
+          "score": 55,
+          "weight": 0.25,
+          "observed": true,
+          "note": "In-content, editorial placements"
+        },
+        "domain_diversity": {
+          "score": 70,
+          "weight": 0.15,
+          "observed": true,
+          "note": "Unique referring domains vs links"
+        },
+        "placement_attributes": {
+          "score": 52,
+          "weight": 0.15,
+          "observed": true,
+          "note": "Follow ratio and placement"
+        },
+        "domain_history": {
+          "score": null,
+          "weight": 0.1,
+          "observed": false,
+          "note": "RDAP/Wayback not yet collected"
+        },
+        "link_stability": {
+          "score": 66,
+          "weight": 0.1,
+          "observed": true,
+          "note": "Share of links verified over time"
+        }
+      },
+      "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+    },
+    "authority": {
+      "moz_da": null,
+      "ahrefs_dr": null,
+      "semrush_as": null
+    },
+    "quality_distribution": {
+      "high": 0,
+      "moderate": 0,
+      "low": 0,
+      "suspicious": 0,
+      "insufficient_evidence": 0
+    },
+    "suspicious_indicators": 0,
+    "freshness": {
+      "last_discovery": null,
+      "last_verification": null,
+      "stale": true
+    },
+    "is_demo": false
+  },
+  {
+    "id": "collabnix",
+    "domain": "collabnix.com",
+    "name": "Collabnix",
+    "category": "Developer education",
+    "competitors": [
+      "kodekloud.com",
+      "devopscube.com",
+      "thenewstack.io"
+    ],
+    "keywords": [
+      "docker",
+      "kubernetes"
+    ],
+    "description": "Collabnix (demo)",
+    "stats": {
+      "backlinks": 0,
+      "referring_domains": 0,
+      "new_7d": 0,
+      "lost_7d": 0,
+      "potentially_lost": 0,
+      "follow": 0,
+      "nofollow": 0,
+      "sponsored": 0,
+      "ugc": 0
+    },
+    "bis": {
+      "score": null,
+      "confidence": 0,
+      "components": {
+        "topical_relevance": {
+          "score": 61,
+          "weight": 0.25,
+          "observed": true,
+          "note": "Keyword/category overlap of source pages"
+        },
+        "editorial_quality": {
+          "score": 55,
+          "weight": 0.25,
+          "observed": true,
+          "note": "In-content, editorial placements"
+        },
+        "domain_diversity": {
+          "score": 70,
+          "weight": 0.15,
+          "observed": true,
+          "note": "Unique referring domains vs links"
+        },
+        "placement_attributes": {
+          "score": 52,
+          "weight": 0.15,
+          "observed": true,
+          "note": "Follow ratio and placement"
+        },
+        "domain_history": {
+          "score": null,
+          "weight": 0.1,
+          "observed": false,
+          "note": "RDAP/Wayback not yet collected"
+        },
+        "link_stability": {
+          "score": 66,
+          "weight": 0.1,
+          "observed": true,
+          "note": "Share of links verified over time"
+        }
+      },
+      "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+    },
+    "authority": {
+      "moz_da": null,
+      "ahrefs_dr": null,
+      "semrush_as": null
+    },
+    "quality_distribution": {
+      "high": 0,
+      "moderate": 0,
+      "low": 0,
+      "suspicious": 0,
+      "insufficient_evidence": 0
+    },
+    "suspicious_indicators": 0,
+    "freshness": {
+      "last_discovery": null,
+      "last_verification": null,
+      "stale": true
+    },
+    "is_demo": false
+  }
+]

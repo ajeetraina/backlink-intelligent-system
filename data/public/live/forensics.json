@@ -1,0 +1,322 @@
+{
+ "investigations": [
+  {
+   "id": "e08ae8f803ca872c",
+   "subject_domain": "collabnix.com",
+   "website_id": "collabnix",
+   "generated_at": "2026-12-19T06:48:47Z",
+   "assessment": "no_significant_indicators",
+   "overall_confidence": "low",
+   "summary": "No manipulation indicators found across 1 known referring domains.",
+   "findings": [],
+   "graph": {
+    "nodes": [
+     {
+      "id": "collabnix.com",
+      "label": "collabnix.com",
+      "kind": "subject",
+      "flagged": false
+     },
+     {
+      "id": "github.com",
+      "label": "github.com",
+      "kind": "referring_domain",
+      "flagged": false
+     }
+    ],
+    "edges": [
+     {
+      "source": "github.com",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     }
+    ]
+   },
+   "timelines": {
+    "authority": [
+     {
+      "date": "2026-12-19",
+      "metric": "bis",
+      "value": 83.6
+     }
+    ],
+    "referring_domains": [
+     {
+      "date": "2026-12-01",
+      "value": 1
+     }
+    ]
+   },
+   "anchor_distribution": [
+    {
+     "category": "branded",
+     "count": 3
+    },
+    {
+     "category": "exact_match",
+     "count": 0
+    },
+    {
+     "category": "partial_match",
+     "count": 0
+    },
+    {
+     "category": "generic",
+     "count": 0
+    },
+    {
+     "category": "url",
+     "count": 3
+    },
+    {
+     "category": "empty",
+     "count": 0
+    }
+   ],
+   "redirects": [],
+   "domain_history": {
+    "registered": "2014-10-11",
+    "registrar": "One.com A/S",
+    "first_archived": "2012-03-06",
+    "archive_captures": 135,
+    "archive_gaps": [
+     {
+      "from": "2012-10-14",
+      "to": "2014-12-16"
+     }
+    ],
+    "notes": []
+   },
+   "common_referring_domains": [],
+   "limitations": [
+    "Backlink coverage is limited to imported exports and public sources; it is not a complete link index.",
+    "Indicators are probabilistic. No finding by itself shows that a site is engaged in manipulation.",
+    "Third-party metrics (DA/DR/AS) are vendor estimates and are only shown when legitimately imported."
+   ],
+   "is_demo": false,
+   "visibility": "public"
+  },
+  {
+   "id": "9bc34ba7f973b73d",
+   "subject_domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "generated_at": "2026-12-19T06:39:45Z",
+   "assessment": "insufficient_evidence",
+   "overall_confidence": "low",
+   "summary": "Only 0 referring domain(s) known for healthanswerhub.com; import a backlink export (bis import backlinks --vendor ... --subject healthanswerhub.com) for a meaningful analysis.",
+   "findings": [],
+   "graph": {
+    "nodes": [
+     {
+      "id": "healthanswerhub.com",
+      "label": "healthanswerhub.com",
+      "kind": "subject",
+      "flagged": false
+     }
+    ],
+    "edges": []
+   },
+   "timelines": {
+    "authority": [],
+    "referring_domains": []
+   },
+   "anchor_distribution": [
+    {
+     "category": "branded",
+     "count": 0
+    },
+    {
+     "category": "exact_match",
+     "count": 0
+    },
+    {
+     "category": "partial_match",
+     "count": 0
+    },
+    {
+     "category": "generic",
+     "count": 0
+    },
+    {
+     "category": "url",
+     "count": 0
+    },
+    {
+     "category": "empty",
+     "count": 0
+    }
+   ],
+   "redirects": [],
+   "domain_history": {
+    "registered": "2026-11-30",
+    "registrar": "One.com A/S",
+    "first_archived": "2026-12-02",
+    "archive_captures": 1,
+    "archive_gaps": [],
+    "notes": []
+   },
+   "common_referring_domains": [],
+   "limitations": [
+    "Backlink coverage is limited to imported exports and public sources; it is not a complete link index.",
+    "Indicators are probabilistic. No finding by itself shows that a site is engaged in manipulation.",
+    "Third-party metrics (DA/DR/AS) are vendor estimates and are only shown when legitimately imported."
+   ],
+   "is_demo": false,
+   "visibility": "public"
+  },
+  {
+   "id": "ccd9239ccc34b45d",
+   "subject_domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "generated_at": "2026-12-19T06:39:45Z",
+   "assessment": "insufficient_evidence",
+   "overall_confidence": "low",
+   "summary": "Only 0 referring domain(s) known for indiahealthinfo.com; import a backlink export (bis import backlinks --vendor ... --subject indiahealthinfo.com) for a meaningful analysis.",
+   "findings": [],
+   "graph": {
+    "nodes": [
+     {
+      "id": "indiahealthinfo.com",
+      "label": "indiahealthinfo.com",
+      "kind": "subject",
+      "flagged": false
+     }
+    ],
+    "edges": []
+   },
+   "timelines": {
+    "authority": [],
+    "referring_domains": []
+   },
+   "anchor_distribution": [
+    {
+     "category": "branded",
+     "count": 0
+    },
+    {
+     "category": "exact_match",
+     "count": 0
+    },
+    {
+     "category": "partial_match",
+     "count": 0
+    },
+    {
+     "category": "generic",
+     "count": 0
+    },
+    {
+     "category": "url",
+     "count": 0
+    },
+    {
+     "category": "empty",
+     "count": 0
+    }
+   ],
+   "redirects": [],
+   "domain_history": {
+    "registered": "2026-11-20",
+    "registrar": "One.com A/S",
+    "first_archived": "2011-02-01",
+    "archive_captures": 12,
+    "archive_gaps": [
+     {
+      "from": "2011-02-01",
+      "to": "2014-01-03"
+     },
+     {
+      "from": "2016-10-07",
+      "to": "2018-01-09"
+     },
+     {
+      "from": "2018-08-07",
+      "to": "2019-08-16"
+     },
+     {
+      "from": "2019-08-16",
+      "to": "2021-12-04"
+     }
+    ],
+    "notes": []
+   },
+   "common_referring_domains": [],
+   "limitations": [
+    "Backlink coverage is limited to imported exports and public sources; it is not a complete link index.",
+    "Indicators are probabilistic. No finding by itself shows that a site is engaged in manipulation.",
+    "Third-party metrics (DA/DR/AS) are vendor estimates and are only shown when legitimately imported."
+   ],
+   "is_demo": false,
+   "visibility": "public"
+  },
+  {
+   "id": "a98fcf324e074bd5",
+   "subject_domain": "wayhours.com",
+   "website_id": "wayhours",
+   "generated_at": "2026-12-19T06:39:45Z",
+   "assessment": "insufficient_evidence",
+   "overall_confidence": "low",
+   "summary": "Only 0 referring domain(s) known for wayhours.com; import a backlink export (bis import backlinks --vendor ... --subject wayhours.com) for a meaningful analysis.",
+   "findings": [],
+   "graph": {
+    "nodes": [
+     {
+      "id": "wayhours.com",
+      "label": "wayhours.com",
+      "kind": "subject",
+      "flagged": false
+     }
+    ],
+    "edges": []
+   },
+   "timelines": {
+    "authority": [],
+    "referring_domains": []
+   },
+   "anchor_distribution": [
+    {
+     "category": "branded",
+     "count": 0
+    },
+    {
+     "category": "exact_match",
+     "count": 0
+    },
+    {
+     "category": "partial_match",
+     "count": 0
+    },
+    {
+     "category": "generic",
+     "count": 0
+    },
+    {
+     "category": "url",
+     "count": 0
+    },
+    {
+     "category": "empty",
+     "count": 0
+    }
+   ],
+   "redirects": [],
+   "domain_history": {
+    "registered": "2026-10-13",
+    "registrar": "One.com A/S",
+    "first_archived": "2026-10-14",
+    "archive_captures": 1,
+    "archive_gaps": [],
+    "notes": []
+   },
+   "common_referring_domains": [],
+   "limitations": [
+    "Backlink coverage is limited to imported exports and public sources; it is not a complete link index.",
+    "Indicators are probabilistic. No finding by itself shows that a site is engaged in manipulation.",
+    "Third-party metrics (DA/DR/AS) are vendor estimates and are only shown when legitimately imported."
+   ],
+   "is_demo": false,
+   "visibility": "public"
+  }
+ ]
+}

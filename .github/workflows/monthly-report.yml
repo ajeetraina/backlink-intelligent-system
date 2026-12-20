@@ -1,0 +1,26 @@
+name: Monthly SEO intelligence report
+on:
+  schedule:
+    - cron: "30 5 1 * *"  # 1st of the month, 11:00 IST
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bis-data
+  cancel-in-progress: false
+jobs:
+  monthly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      TELEMETRY_ENABLED: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/bis-setup
+      - name: Monthly report + retention policy
+        run: bis --json run monthly --only snapshot report export | tee run-summary.json   # also applies retention
+      - uses: ./.github/actions/bis-persist
+        with:
+          message: "data: monthly report ${{ github.run_id }}"

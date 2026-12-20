@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #f7f9fc;
+  --foreground: #0b1a33;
+  --card: #ffffff;
+  --card-foreground: #0b1a33;
+  --primary: #1d63ed;
+  --primary-foreground: #ffffff;
+  --secondary: #eef2f9;
+  --secondary-foreground: #1e2b45;
+  --muted: #eef2f7;
+  --muted-foreground: #5b6b85;
+  --accent: #e8effd;
+  --accent-foreground: #0b214a;
+  --destructive: #dc2626;
+  --border: #e1e7f0;
+  --input: #d5deea;
+  --ring: #1d63ed;
+  --chart-grid: #e5eaf2;
+}
+
+.dark {
+  --background: #07142b;
+  --foreground: #e6edf8;
+  --card: #0d1d3a;
+  --card-foreground: #e6edf8;
+  --primary: #3b7bff;
+  --primary-foreground: #ffffff;
+  --secondary: #16284a;
+  --secondary-foreground: #d6e0f2;
+  --muted: #13243f;
+  --muted-foreground: #92a3c0;
+  --accent: #17305a;
+  --accent-foreground: #e6edf8;
+  --destructive: #ef4444;
+  --border: #1d3157;
+  --input: #253c66;
+  --ring: #3b7bff;
+  --chart-grid: #1d3157;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.recharts-cartesian-grid line {
+  stroke: var(--chart-grid);
+}
+.recharts-text {
+  fill: var(--muted-foreground);
+  font-size: 11px;
+}
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: var(--card) !important;
+  border-color: var(--border) !important;
+  border-radius: 8px;
+  font-size: 12px;
+}

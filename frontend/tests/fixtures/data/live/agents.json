@@ -1,0 +1,155 @@
+[
+  {
+    "agent": "backlink_discovery",
+    "label": "Backlink Discovery",
+    "status": "idle",
+    "last_run": null,
+    "duration_s": null,
+    "data_sources": [
+      "sitemap"
+    ],
+    "findings": 0,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": []
+  },
+  {
+    "agent": "competitor_intelligence",
+    "label": "Competitor Intelligence",
+    "status": "idle",
+    "last_run": null,
+    "duration_s": null,
+    "data_sources": [
+      "sitemap",
+      "html"
+    ],
+    "findings": 0,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": []
+  },
+  {
+    "agent": "domain_authority",
+    "label": "Domain Authority Intelligence",
+    "status": "idle",
+    "last_run": null,
+    "duration_s": null,
+    "data_sources": [
+      "sitemap",
+      "html",
+      "wayback"
+    ],
+    "findings": 0,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": []
+  },
+  {
+    "agent": "backlink_forensics",
+    "label": "Backlink Forensics",
+    "status": "idle",
+    "last_run": null,
+    "duration_s": null,
+    "data_sources": [
+      "sitemap"
+    ],
+    "findings": 0,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": []
+  },
+  {
+    "agent": "link_quality",
+    "label": "Link Quality & Spam Detection",
+    "status": "idle",
+    "last_run": null,
+    "duration_s": null,
+    "data_sources": [
+      "sitemap",
+      "html"
+    ],
+    "findings": 0,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": []
+  },
+  {
+    "agent": "opportunity",
+    "label": "Backlink Opportunity",
+    "status": "idle",
+    "last_run": null,
+    "duration_s": null,
+    "data_sources": [
+      "sitemap",
+      "html",
+      "wayback"
+    ],
+    "findings": 0,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": []
+  },
+  {
+    "agent": "content_gap",
+    "label": "Content Gap",
+    "status": "idle",
+    "last_run": null,
+    "duration_s": null,
+    "data_sources": [
+      "sitemap"
+    ],
+    "findings": 0,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": []
+  },
+  {
+    "agent": "outreach",
+    "label": "Outreach",
+    "status": "idle",
+    "last_run": null,
+    "duration_s": null,
+    "data_sources": [
+      "sitemap",
+      "html"
+    ],
+    "findings": 0,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": []
+  },
+  {
+    "agent": "reporting_validation",
+    "label": "Reporting & Validation",
+    "status": "idle",
+    "last_run": null,
+    "duration_s": null,
+    "data_sources": [
+      "sitemap",
+      "html",
+      "wayback"
+    ],
+    "findings": 0,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": []
+  }
+]

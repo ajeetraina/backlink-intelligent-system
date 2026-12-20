@@ -1,0 +1,970 @@
+{
+  "healthanswerhub": [
+    {
+      "date": "2026-11-20",
+      "backlinks": 10,
+      "referring_domains": 5,
+      "new": 2,
+      "lost": 1,
+      "bis": 40
+    },
+    {
+      "date": "2026-11-21",
+      "backlinks": 11,
+      "referring_domains": 5,
+      "new": 1,
+      "lost": 0,
+      "bis": 40
+    },
+    {
+      "date": "2026-11-22",
+      "backlinks": 12,
+      "referring_domains": 5,
+      "new": 1,
+      "lost": 0,
+      "bis": 40
+    },
+    {
+      "date": "2026-11-23",
+      "backlinks": 13,
+      "referring_domains": 6,
+      "new": 1,
+      "lost": 0,
+      "bis": 41
+    },
+    {
+      "date": "2026-11-24",
+      "backlinks": 14,
+      "referring_domains": 6,
+      "new": 2,
+      "lost": 0,
+      "bis": 41
+    },
+    {
+      "date": "2026-11-25",
+      "backlinks": 15,
+      "referring_domains": 6,
+      "new": 1,
+      "lost": 0,
+      "bis": 41
+    },
+    {
+      "date": "2026-11-26",
+      "backlinks": 16,
+      "referring_domains": 7,
+      "new": 1,
+      "lost": 0,
+      "bis": 42
+    },
+    {
+      "date": "2026-11-27",
+      "backlinks": 17,
+      "referring_domains": 7,
+      "new": 1,
+      "lost": 1,
+      "bis": 42
+    },
+    {
+      "date": "2026-11-28",
+      "backlinks": 18,
+      "referring_domains": 7,
+      "new": 2,
+      "lost": 0,
+      "bis": 42
+    },
+    {
+      "date": "2026-11-29",
+      "backlinks": 19,
+      "referring_domains": 8,
+      "new": 1,
+      "lost": 0,
+      "bis": 43
+    },
+    {
+      "date": "2026-11-30",
+      "backlinks": 20,
+      "referring_domains": 8,
+      "new": 1,
+      "lost": 0,
+      "bis": 43
+    },
+    {
+      "date": "2026-12-01",
+      "backlinks": 21,
+      "referring_domains": 8,
+      "new": 1,
+      "lost": 0,
+      "bis": 43
+    },
+    {
+      "date": "2026-12-02",
+      "backlinks": 22,
+      "referring_domains": 9,
+      "new": 2,
+      "lost": 0,
+      "bis": 44
+    },
+    {
+      "date": "2026-12-03",
+      "backlinks": 23,
+      "referring_domains": 9,
+      "new": 1,
+      "lost": 0,
+      "bis": 44
+    },
+    {
+      "date": "2026-12-04",
+      "backlinks": 24,
+      "referring_domains": 9,
+      "new": 1,
+      "lost": 1,
+      "bis": 44
+    },
+    {
+      "date": "2026-12-05",
+      "backlinks": 25,
+      "referring_domains": 10,
+      "new": 1,
+      "lost": 0,
+      "bis": 45
+    },
+    {
+      "date": "2026-12-06",
+      "backlinks": 26,
+      "referring_domains": 10,
+      "new": 2,
+      "lost": 0,
+      "bis": 45
+    },
+    {
+      "date": "2026-12-07",
+      "backlinks": 27,
+      "referring_domains": 10,
+      "new": 1,
+      "lost": 0,
+      "bis": 45
+    },
+    {
+      "date": "2026-12-08",
+      "backlinks": 28,
+      "referring_domains": 11,
+      "new": 1,
+      "lost": 0,
+      "bis": 46
+    },
+    {
+      "date": "2026-12-09",
+      "backlinks": 29,
+      "referring_domains": 11,
+      "new": 1,
+      "lost": 0,
+      "bis": 46
+    },
+    {
+      "date": "2026-12-10",
+      "backlinks": 30,
+      "referring_domains": 11,
+      "new": 2,
+      "lost": 0,
+      "bis": 46
+    },
+    {
+      "date": "2026-12-11",
+      "backlinks": 31,
+      "referring_domains": 12,
+      "new": 1,
+      "lost": 1,
+      "bis": 47
+    },
+    {
+      "date": "2026-12-12",
+      "backlinks": 32,
+      "referring_domains": 12,
+      "new": 1,
+      "lost": 0,
+      "bis": 47
+    },
+    {
+      "date": "2026-12-13",
+      "backlinks": 33,
+      "referring_domains": 12,
+      "new": 1,
+      "lost": 0,
+      "bis": 47
+    },
+    {
+      "date": "2026-12-14",
+      "backlinks": 34,
+      "referring_domains": 13,
+      "new": 2,
+      "lost": 0,
+      "bis": 48
+    },
+    {
+      "date": "2026-12-15",
+      "backlinks": 35,
+      "referring_domains": 13,
+      "new": 1,
+      "lost": 0,
+      "bis": 48
+    },
+    {
+      "date": "2026-12-16",
+      "backlinks": 36,
+      "referring_domains": 13,
+      "new": 1,
+      "lost": 0,
+      "bis": 48
+    },
+    {
+      "date": "2026-12-17",
+      "backlinks": 37,
+      "referring_domains": 14,
+      "new": 1,
+      "lost": 0,
+      "bis": 49
+    },
+    {
+      "date": "2026-12-18",
+      "backlinks": 38,
+      "referring_domains": 14,
+      "new": 2,
+      "lost": 1,
+      "bis": 49
+    },
+    {
+      "date": "2026-12-19",
+      "backlinks": 39,
+      "referring_domains": 14,
+      "new": 1,
+      "lost": 0,
+      "bis": 49
+    }
+  ],
+  "indiahealthinfo": [
+    {
+      "date": "2026-11-20",
+      "backlinks": 13,
+      "referring_domains": 6,
+      "new": 2,
+      "lost": 1,
+      "bis": 45
+    },
+    {
+      "date": "2026-11-21",
+      "backlinks": 14,
+      "referring_domains": 6,
+      "new": 1,
+      "lost": 0,
+      "bis": 45
+    },
+    {
+      "date": "2026-11-22",
+      "backlinks": 15,
+      "referring_domains": 6,
+      "new": 1,
+      "lost": 0,
+      "bis": 45
+    },
+    {
+      "date": "2026-11-23",
+      "backlinks": 16,
+      "referring_domains": 7,
+      "new": 1,
+      "lost": 0,
+      "bis": 46
+    },
+    {
+      "date": "2026-11-24",
+      "backlinks": 17,
+      "referring_domains": 7,
+      "new": 2,
+      "lost": 0,
+      "bis": 46
+    },
+    {
+      "date": "2026-11-25",
+      "backlinks": 18,
+      "referring_domains": 7,
+      "new": 1,
+      "lost": 0,
+      "bis": 46
+    },
+    {
+      "date": "2026-11-26",
+      "backlinks": 19,
+      "referring_domains": 8,
+      "new": 1,
+      "lost": 0,
+      "bis": 47
+    },
+    {
+      "date": "2026-11-27",
+      "backlinks": 20,
+      "referring_domains": 8,
+      "new": 1,
+      "lost": 1,
+      "bis": 47
+    },
+    {
+      "date": "2026-11-28",
+      "backlinks": 21,
+      "referring_domains": 8,
+      "new": 2,
+      "lost": 0,
+      "bis": 47
+    },
+    {
+      "date": "2026-11-29",
+      "backlinks": 22,
+      "referring_domains": 9,
+      "new": 1,
+      "lost": 0,
+      "bis": 48
+    },
+    {
+      "date": "2026-11-30",
+      "backlinks": 23,
+      "referring_domains": 9,
+      "new": 1,
+      "lost": 0,
+      "bis": 48
+    },
+    {
+      "date": "2026-12-01",
+      "backlinks": 24,
+      "referring_domains": 9,
+      "new": 1,
+      "lost": 0,
+      "bis": 48
+    },
+    {
+      "date": "2026-12-02",
+      "backlinks": 25,
+      "referring_domains": 10,
+      "new": 2,
+      "lost": 0,
+      "bis": 49
+    },
+    {
+      "date": "2026-12-03",
+      "backlinks": 26,
+      "referring_domains": 10,
+      "new": 1,
+      "lost": 0,
+      "bis": 49
+    },
+    {
+      "date": "2026-12-04",
+      "backlinks": 27,
+      "referring_domains": 10,
+      "new": 1,
+      "lost": 1,
+      "bis": 49
+    },
+    {
+      "date": "2026-12-05",
+      "backlinks": 28,
+      "referring_domains": 11,
+      "new": 1,
+      "lost": 0,
+      "bis": 50
+    },
+    {
+      "date": "2026-12-06",
+      "backlinks": 29,
+      "referring_domains": 11,
+      "new": 2,
+      "lost": 0,
+      "bis": 50
+    },
+    {
+      "date": "2026-12-07",
+      "backlinks": 30,
+      "referring_domains": 11,
+      "new": 1,
+      "lost": 0,
+      "bis": 50
+    },
+    {
+      "date": "2026-12-08",
+      "backlinks": 31,
+      "referring_domains": 12,
+      "new": 1,
+      "lost": 0,
+      "bis": 51
+    },
+    {
+      "date": "2026-12-09",
+      "backlinks": 32,
+      "referring_domains": 12,
+      "new": 1,
+      "lost": 0,
+      "bis": 51
+    },
+    {
+      "date": "2026-12-10",
+      "backlinks": 33,
+      "referring_domains": 12,
+      "new": 2,
+      "lost": 0,
+      "bis": 51
+    },
+    {
+      "date": "2026-12-11",
+      "backlinks": 34,
+      "referring_domains": 13,
+      "new": 1,
+      "lost": 1,
+      "bis": 52
+    },
+    {
+      "date": "2026-12-12",
+      "backlinks": 35,
+      "referring_domains": 13,
+      "new": 1,
+      "lost": 0,
+      "bis": 52
+    },
+    {
+      "date": "2026-12-13",
+      "backlinks": 36,
+      "referring_domains": 13,
+      "new": 1,
+      "lost": 0,
+      "bis": 52
+    },
+    {
+      "date": "2026-12-14",
+      "backlinks": 37,
+      "referring_domains": 14,
+      "new": 2,
+      "lost": 0,
+      "bis": 53
+    },
+    {
+      "date": "2026-12-15",
+      "backlinks": 38,
+      "referring_domains": 14,
+      "new": 1,
+      "lost": 0,
+      "bis": 53
+    },
+    {
+      "date": "2026-12-16",
+      "backlinks": 39,
+      "referring_domains": 14,
+      "new": 1,
+      "lost": 0,
+      "bis": 53
+    },
+    {
+      "date": "2026-12-17",
+      "backlinks": 40,
+      "referring_domains": 15,
+      "new": 1,
+      "lost": 0,
+      "bis": 54
+    },
+    {
+      "date": "2026-12-18",
+      "backlinks": 41,
+      "referring_domains": 15,
+      "new": 2,
+      "lost": 1,
+      "bis": 54
+    },
+    {
+      "date": "2026-12-19",
+      "backlinks": 42,
+      "referring_domains": 15,
+      "new": 1,
+      "lost": 0,
+      "bis": 54
+    }
+  ],
+  "wayhours": [
+    {
+      "date": "2026-11-20",
+      "backlinks": 16,
+      "referring_domains": 7,
+      "new": 2,
+      "lost": 1,
+      "bis": 50
+    },
+    {
+      "date": "2026-11-21",
+      "backlinks": 17,
+      "referring_domains": 7,
+      "new": 1,
+      "lost": 0,
+      "bis": 50
+    },
+    {
+      "date": "2026-11-22",
+      "backlinks": 18,
+      "referring_domains": 7,
+      "new": 1,
+      "lost": 0,
+      "bis": 50
+    },
+    {
+      "date": "2026-11-23",
+      "backlinks": 19,
+      "referring_domains": 8,
+      "new": 1,
+      "lost": 0,
+      "bis": 51
+    },
+    {
+      "date": "2026-11-24",
+      "backlinks": 20,
+      "referring_domains": 8,
+      "new": 2,
+      "lost": 0,
+      "bis": 51
+    },
+    {
+      "date": "2026-11-25",
+      "backlinks": 21,
+      "referring_domains": 8,
+      "new": 1,
+      "lost": 0,
+      "bis": 51
+    },
+    {
+      "date": "2026-11-26",
+      "backlinks": 22,
+      "referring_domains": 9,
+      "new": 1,
+      "lost": 0,
+      "bis": 52
+    },
+    {
+      "date": "2026-11-27",
+      "backlinks": 23,
+      "referring_domains": 9,
+      "new": 1,
+      "lost": 1,
+      "bis": 52
+    },
+    {
+      "date": "2026-11-28",
+      "backlinks": 24,
+      "referring_domains": 9,
+      "new": 2,
+      "lost": 0,
+      "bis": 52
+    },
+    {
+      "date": "2026-11-29",
+      "backlinks": 25,
+      "referring_domains": 10,
+      "new": 1,
+      "lost": 0,
+      "bis": 53
+    },
+    {
+      "date": "2026-11-30",
+      "backlinks": 26,
+      "referring_domains": 10,
+      "new": 1,
+      "lost": 0,
+      "bis": 53
+    },
+    {
+      "date": "2026-12-01",
+      "backlinks": 27,
+      "referring_domains": 10,
+      "new": 1,
+      "lost": 0,
+      "bis": 53
+    },
+    {
+      "date": "2026-12-02",
+      "backlinks": 28,
+      "referring_domains": 11,
+      "new": 2,
+      "lost": 0,
+      "bis": 54
+    },
+    {
+      "date": "2026-12-03",
+      "backlinks": 29,
+      "referring_domains": 11,
+      "new": 1,
+      "lost": 0,
+      "bis": 54
+    },
+    {
+      "date": "2026-12-04",
+      "backlinks": 30,
+      "referring_domains": 11,
+      "new": 1,
+      "lost": 1,
+      "bis": 54
+    },
+    {
+      "date": "2026-12-05",
+      "backlinks": 31,
+      "referring_domains": 12,
+      "new": 1,
+      "lost": 0,
+      "bis": 55
+    },
+    {
+      "date": "2026-12-06",
+      "backlinks": 32,
+      "referring_domains": 12,
+      "new": 2,
+      "lost": 0,
+      "bis": 55
+    },
+    {
+      "date": "2026-12-07",
+      "backlinks": 33,
+      "referring_domains": 12,
+      "new": 1,
+      "lost": 0,
+      "bis": 55
+    },
+    {
+      "date": "2026-12-08",
+      "backlinks": 34,
+      "referring_domains": 13,
+      "new": 1,
+      "lost": 0,
+      "bis": 56
+    },
+    {
+      "date": "2026-12-09",
+      "backlinks": 35,
+      "referring_domains": 13,
+      "new": 1,
+      "lost": 0,
+      "bis": 56
+    },
+    {
+      "date": "2026-12-10",
+      "backlinks": 36,
+      "referring_domains": 13,
+      "new": 2,
+      "lost": 0,
+      "bis": 56
+    },
+    {
+      "date": "2026-12-11",
+      "backlinks": 37,
+      "referring_domains": 14,
+      "new": 1,
+      "lost": 1,
+      "bis": 57
+    },
+    {
+      "date": "2026-12-12",
+      "backlinks": 38,
+      "referring_domains": 14,
+      "new": 1,
+      "lost": 0,
+      "bis": 57
+    },
+    {
+      "date": "2026-12-13",
+      "backlinks": 39,
+      "referring_domains": 14,
+      "new": 1,
+      "lost": 0,
+      "bis": 57
+    },
+    {
+      "date": "2026-12-14",
+      "backlinks": 40,
+      "referring_domains": 15,
+      "new": 2,
+      "lost": 0,
+      "bis": 58
+    },
+    {
+      "date": "2026-12-15",
+      "backlinks": 41,
+      "referring_domains": 15,
+      "new": 1,
+      "lost": 0,
+      "bis": 58
+    },
+    {
+      "date": "2026-12-16",
+      "backlinks": 42,
+      "referring_domains": 15,
+      "new": 1,
+      "lost": 0,
+      "bis": 58
+    },
+    {
+      "date": "2026-12-17",
+      "backlinks": 43,
+      "referring_domains": 16,
+      "new": 1,
+      "lost": 0,
+      "bis": 59
+    },
+    {
+      "date": "2026-12-18",
+      "backlinks": 44,
+      "referring_domains": 16,
+      "new": 2,
+      "lost": 1,
+      "bis": 59
+    },
+    {
+      "date": "2026-12-19",
+      "backlinks": 45,
+      "referring_domains": 16,
+      "new": 1,
+      "lost": 0,
+      "bis": 59
+    }
+  ],
+  "collabnix": [
+    {
+      "date": "2026-11-20",
+      "backlinks": 19,
+      "referring_domains": 8,
+      "new": 2,
+      "lost": 1,
+      "bis": 55
+    },
+    {
+      "date": "2026-11-21",
+      "backlinks": 20,
+      "referring_domains": 8,
+      "new": 1,
+      "lost": 0,
+      "bis": 55
+    },
+    {
+      "date": "2026-11-22",
+      "backlinks": 21,
+      "referring_domains": 8,
+      "new": 1,
+      "lost": 0,
+      "bis": 55
+    },
+    {
+      "date": "2026-11-23",
+      "backlinks": 22,
+      "referring_domains": 9,
+      "new": 1,
+      "lost": 0,
+      "bis": 56
+    },
+    {
+      "date": "2026-11-24",
+      "backlinks": 23,
+      "referring_domains": 9,
+      "new": 2,
+      "lost": 0,
+      "bis": 56
+    },
+    {
+      "date": "2026-11-25",
+      "backlinks": 24,
+      "referring_domains": 9,
+      "new": 1,
+      "lost": 0,
+      "bis": 56
+    },
+    {
+      "date": "2026-11-26",
+      "backlinks": 25,
+      "referring_domains": 10,
+      "new": 1,
+      "lost": 0,
+      "bis": 57
+    },
+    {
+      "date": "2026-11-27",
+      "backlinks": 26,
+      "referring_domains": 10,
+      "new": 1,
+      "lost": 1,
+      "bis": 57
+    },
+    {
+      "date": "2026-11-28",
+      "backlinks": 27,
+      "referring_domains": 10,
+      "new": 2,
+      "lost": 0,
+      "bis": 57
+    },
+    {
+      "date": "2026-11-29",
+      "backlinks": 28,
+      "referring_domains": 11,
+      "new": 1,
+      "lost": 0,
+      "bis": 58
+    },
+    {
+      "date": "2026-11-30",
+      "backlinks": 29,
+      "referring_domains": 11,
+      "new": 1,
+      "lost": 0,
+      "bis": 58
+    },
+    {
+      "date": "2026-12-01",
+      "backlinks": 30,
+      "referring_domains": 11,
+      "new": 1,
+      "lost": 0,
+      "bis": 58
+    },
+    {
+      "date": "2026-12-02",
+      "backlinks": 31,
+      "referring_domains": 12,
+      "new": 2,
+      "lost": 0,
+      "bis": 59
+    },
+    {
+      "date": "2026-12-03",
+      "backlinks": 32,
+      "referring_domains": 12,
+      "new": 1,
+      "lost": 0,
+      "bis": 59
+    },
+    {
+      "date": "2026-12-04",
+      "backlinks": 33,
+      "referring_domains": 12,
+      "new": 1,
+      "lost": 1,
+      "bis": 59
+    },
+    {
+      "date": "2026-12-05",
+      "backlinks": 34,
+      "referring_domains": 13,
+      "new": 1,
+      "lost": 0,
+      "bis": 60
+    },
+    {
+      "date": "2026-12-06",
+      "backlinks": 35,
+      "referring_domains": 13,
+      "new": 2,
+      "lost": 0,
+      "bis": 60
+    },
+    {
+      "date": "2026-12-07",
+      "backlinks": 36,
+      "referring_domains": 13,
+      "new": 1,
+      "lost": 0,
+      "bis": 60
+    },
+    {
+      "date": "2026-12-08",
+      "backlinks": 37,
+      "referring_domains": 14,
+      "new": 1,
+      "lost": 0,
+      "bis": 61
+    },
+    {
+      "date": "2026-12-09",
+      "backlinks": 38,
+      "referring_domains": 14,
+      "new": 1,
+      "lost": 0,
+      "bis": 61
+    },
+    {
+      "date": "2026-12-10",
+      "backlinks": 39,
+      "referring_domains": 14,
+      "new": 2,
+      "lost": 0,
+      "bis": 61
+    },
+    {
+      "date": "2026-12-11",
+      "backlinks": 40,
+      "referring_domains": 15,
+      "new": 1,
+      "lost": 1,
+      "bis": 62
+    },
+    {
+      "date": "2026-12-12",
+      "backlinks": 41,
+      "referring_domains": 15,
+      "new": 1,
+      "lost": 0,
+      "bis": 62
+    },
+    {
+      "date": "2026-12-13",
+      "backlinks": 42,
+      "referring_domains": 15,
+      "new": 1,
+      "lost": 0,
+      "bis": 62
+    },
+    {
+      "date": "2026-12-14",
+      "backlinks": 43,
+      "referring_domains": 16,
+      "new": 2,
+      "lost": 0,
+      "bis": 63
+    },
+    {
+      "date": "2026-12-15",
+      "backlinks": 44,
+      "referring_domains": 16,
+      "new": 1,
+      "lost": 0,
+      "bis": 63
+    },
+    {
+      "date": "2026-12-16",
+      "backlinks": 45,
+      "referring_domains": 16,
+      "new": 1,
+      "lost": 0,
+      "bis": 63
+    },
+    {
+      "date": "2026-12-17",
+      "backlinks": 46,
+      "referring_domains": 17,
+      "new": 1,
+      "lost": 0,
+      "bis": 64
+    },
+    {
+      "date": "2026-12-18",
+      "backlinks": 47,
+      "referring_domains": 17,
+      "new": 2,
+      "lost": 1,
+      "bis": 64
+    },
+    {
+      "date": "2026-12-19",
+      "backlinks": 48,
+      "referring_domains": 17,
+      "new": 1,
+      "lost": 0,
+      "bis": 64
+    }
+  ]
+}

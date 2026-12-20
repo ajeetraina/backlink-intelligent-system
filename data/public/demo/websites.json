@@ -1,0 +1,392 @@
+[
+ {
+  "id": "collabnix",
+  "domain": "collabnix.com",
+  "name": "Collabnix",
+  "category": "developer_education",
+  "description": "Docker, Kubernetes, AI and cloud-native developer community and tutorials.",
+  "competitors": [
+   "kodekloud.com",
+   "spacelift.io",
+   "devopscube.com",
+   "thenewstack.io"
+  ],
+  "keywords": [
+   "docker tutorial",
+   "kubernetes",
+   "docker compose",
+   "cloud native",
+   "ai agents",
+   "mcp"
+  ],
+  "stats": {
+   "backlinks": 96,
+   "referring_domains": 41,
+   "new_7d": 9,
+   "lost_7d": 7,
+   "potentially_lost": 4,
+   "follow": 67,
+   "nofollow": 13,
+   "sponsored": 0,
+   "ugc": 16
+  },
+  "bis": {
+   "score": 77.0,
+   "confidence": 89,
+   "components": {
+    "topical_relevance": {
+     "score": 71.7,
+     "weight": 0.25,
+     "observed": true,
+     "note": "Mean topical relevance across 41 referring domains with fetched pages."
+    },
+    "editorial_quality": {
+     "score": 100.0,
+     "weight": 0.25,
+     "observed": true,
+     "note": "96/96 scored links high/moderate quality, 0 suspicious."
+    },
+    "domain_diversity": {
+     "score": 49.5,
+     "weight": 0.15,
+     "observed": true,
+     "note": "41 unique referring domains across 96 links."
+    },
+    "placement_attributes": {
+     "score": 63.3,
+     "weight": 0.15,
+     "observed": true,
+     "note": "Placement/attributes observed on 96 links."
+    },
+    "domain_history": {
+     "score": 82.6,
+     "weight": 0.1,
+     "observed": true,
+     "note": "History collected for 41/41 referring domains."
+    },
+    "link_stability": {
+     "score": 89.3,
+     "weight": 0.1,
+     "observed": true,
+     "note": "92/103 verified links still present."
+    }
+   },
+   "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+  },
+  "authority": {
+   "moz_da": null,
+   "ahrefs_dr": null,
+   "semrush_as": null
+  },
+  "quality_distribution": {
+   "high": 61,
+   "moderate": 35,
+   "low": 0,
+   "suspicious": 0,
+   "insufficient_evidence": 0
+  },
+  "suspicious_indicators": 0,
+  "freshness": {
+   "last_discovery": "2026-12-19T03:34:00Z",
+   "last_verification": "2026-12-19T06:47:07Z",
+   "stale": false
+  },
+  "is_demo": true
+ },
+ {
+  "id": "healthanswerhub",
+  "domain": "healthanswerhub.com",
+  "name": "HealthAnswerHub",
+  "category": "health_information",
+  "description": "Consumer health questions and answers.",
+  "competitors": [
+   "medlineplus.gov",
+   "healthline.com",
+   "webmd.com",
+   "mayoclinic.org"
+  ],
+  "keywords": [
+   "symptoms",
+   "health questions",
+   "medical conditions",
+   "wellness",
+   "nutrition"
+  ],
+  "stats": {
+   "backlinks": 97,
+   "referring_domains": 44,
+   "new_7d": 6,
+   "lost_7d": 7,
+   "potentially_lost": 6,
+   "follow": 61,
+   "nofollow": 24,
+   "sponsored": 0,
+   "ugc": 12
+  },
+  "bis": {
+   "score": 75.1,
+   "confidence": 90,
+   "components": {
+    "topical_relevance": {
+     "score": 65.9,
+     "weight": 0.25,
+     "observed": true,
+     "note": "Mean topical relevance across 44 referring domains with fetched pages."
+    },
+    "editorial_quality": {
+     "score": 100.0,
+     "weight": 0.25,
+     "observed": true,
+     "note": "97/97 scored links high/moderate quality, 0 suspicious."
+    },
+    "domain_diversity": {
+     "score": 51.2,
+     "weight": 0.15,
+     "observed": true,
+     "note": "44 unique referring domains across 97 links."
+    },
+    "placement_attributes": {
+     "score": 58.1,
+     "weight": 0.15,
+     "observed": true,
+     "note": "Placement/attributes observed on 97 links."
+    },
+    "domain_history": {
+     "score": 84.4,
+     "weight": 0.1,
+     "observed": true,
+     "note": "History collected for 44/44 referring domains."
+    },
+    "link_stability": {
+     "score": 87.5,
+     "weight": 0.1,
+     "observed": true,
+     "note": "91/104 verified links still present."
+    }
+   },
+   "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+  },
+  "authority": {
+   "moz_da": {
+    "value": 39.0,
+    "as_of": "2026-12-19",
+    "source": "Demo dataset (synthetic)",
+    "provenance": "imported"
+   },
+   "ahrefs_dr": {
+    "value": 43.0,
+    "as_of": "2026-12-19",
+    "source": "Demo dataset (synthetic)",
+    "provenance": "imported"
+   },
+   "semrush_as": null
+  },
+  "quality_distribution": {
+   "high": 55,
+   "moderate": 42,
+   "low": 0,
+   "suspicious": 0,
+   "insufficient_evidence": 0
+  },
+  "suspicious_indicators": 0,
+  "freshness": {
+   "last_discovery": "2026-12-19T03:34:00Z",
+   "last_verification": "2026-12-19T06:47:07Z",
+   "stale": false
+  },
+  "is_demo": true
+ },
+ {
+  "id": "indiahealthinfo",
+  "domain": "indiahealthinfo.com",
+  "name": "IndiaHealthInfo",
+  "category": "medical_travel",
+  "description": "Medical travel and healthcare information for India.",
+  "competitors": [
+   "medicaltourism.com",
+   "placidway.com",
+   "medigence.com"
+  ],
+  "keywords": [
+   "medical tourism india",
+   "hospitals in india",
+   "treatment cost india",
+   "medical visa"
+  ],
+  "stats": {
+   "backlinks": 95,
+   "referring_domains": 38,
+   "new_7d": 4,
+   "lost_7d": 4,
+   "potentially_lost": 6,
+   "follow": 60,
+   "nofollow": 20,
+   "sponsored": 0,
+   "ugc": 15
+  },
+  "bis": {
+   "score": 77.0,
+   "confidence": 88,
+   "components": {
+    "topical_relevance": {
+     "score": 75.3,
+     "weight": 0.25,
+     "observed": true,
+     "note": "Mean topical relevance across 38 referring domains with fetched pages."
+    },
+    "editorial_quality": {
+     "score": 100.0,
+     "weight": 0.25,
+     "observed": true,
+     "note": "95/95 scored links high/moderate quality, 0 suspicious."
+    },
+    "domain_diversity": {
+     "score": 47.8,
+     "weight": 0.15,
+     "observed": true,
+     "note": "38 unique referring domains across 95 links."
+    },
+    "placement_attributes": {
+     "score": 59.5,
+     "weight": 0.15,
+     "observed": true,
+     "note": "Placement/attributes observed on 95 links."
+    },
+    "domain_history": {
+     "score": 81.4,
+     "weight": 0.1,
+     "observed": true,
+     "note": "History collected for 38/38 referring domains."
+    },
+    "link_stability": {
+     "score": 89.9,
+     "weight": 0.1,
+     "observed": true,
+     "note": "89/99 verified links still present."
+    }
+   },
+   "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+  },
+  "authority": {
+   "moz_da": {
+    "value": 26.0,
+    "as_of": "2026-12-19",
+    "source": "Demo dataset (synthetic)",
+    "provenance": "imported"
+   },
+   "ahrefs_dr": {
+    "value": 30.0,
+    "as_of": "2026-12-19",
+    "source": "Demo dataset (synthetic)",
+    "provenance": "imported"
+   },
+   "semrush_as": null
+  },
+  "quality_distribution": {
+   "high": 59,
+   "moderate": 36,
+   "low": 0,
+   "suspicious": 0,
+   "insufficient_evidence": 0
+  },
+  "suspicious_indicators": 0,
+  "freshness": {
+   "last_discovery": "2026-12-19T03:34:00Z",
+   "last_verification": "2026-12-19T06:47:07Z",
+   "stale": false
+  },
+  "is_demo": true
+ },
+ {
+  "id": "wayhours",
+  "domain": "wayhours.com",
+  "name": "WayHours",
+  "category": "travel_discovery",
+  "description": "Travel discovery and destination guides.",
+  "competitors": [
+   "wikivoyage.org",
+   "atlasobscura.com",
+   "lonelyplanet.com"
+  ],
+  "keywords": [
+   "travel guide",
+   "destinations",
+   "itinerary",
+   "things to do",
+   "opening hours"
+  ],
+  "stats": {
+   "backlinks": 64,
+   "referring_domains": 25,
+   "new_7d": 4,
+   "lost_7d": 5,
+   "potentially_lost": 5,
+   "follow": 35,
+   "nofollow": 15,
+   "sponsored": 0,
+   "ugc": 14
+  },
+  "bis": {
+   "score": 77.1,
+   "confidence": 82,
+   "components": {
+    "topical_relevance": {
+     "score": 79.2,
+     "weight": 0.25,
+     "observed": true,
+     "note": "Mean topical relevance across 25 referring domains with fetched pages."
+    },
+    "editorial_quality": {
+     "score": 100.0,
+     "weight": 0.25,
+     "observed": true,
+     "note": "64/64 scored links high/moderate quality, 0 suspicious."
+    },
+    "domain_diversity": {
+     "score": 43.9,
+     "weight": 0.15,
+     "observed": true,
+     "note": "25 unique referring domains across 64 links."
+    },
+    "placement_attributes": {
+     "score": 55.9,
+     "weight": 0.15,
+     "observed": true,
+     "note": "Placement/attributes observed on 64 links."
+    },
+    "domain_history": {
+     "score": 87.8,
+     "weight": 0.1,
+     "observed": true,
+     "note": "History collected for 25/25 referring domains."
+    },
+    "link_stability": {
+     "score": 85.5,
+     "weight": 0.1,
+     "observed": true,
+     "note": "59/69 verified links still present."
+    }
+   },
+   "label": "Backlink Intelligence Score (internal, not Moz DA / Ahrefs DR / Google)"
+  },
+  "authority": {
+   "moz_da": null,
+   "ahrefs_dr": null,
+   "semrush_as": null
+  },
+  "quality_distribution": {
+   "high": 43,
+   "moderate": 21,
+   "low": 0,
+   "suspicious": 0,
+   "insufficient_evidence": 0
+  },
+  "suspicious_indicators": 0,
+  "freshness": {
+   "last_discovery": "2026-12-19T03:34:00Z",
+   "last_verification": "2026-12-19T06:47:07Z",
+   "stale": false
+  },
+  "is_demo": true
+ }
+]

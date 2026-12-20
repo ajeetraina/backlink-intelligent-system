@@ -1,0 +1,29 @@
+name: Weekly content recommendations
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # Monday 11:30 IST
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bis-data
+  cancel-in-progress: false
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      TELEMETRY_ENABLED: "false"
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}   # optional; AI steps are skipped when empty
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/bis-setup
+      - run: bis --json run weekly --only content snapshot report export | tee run-summary.json
+      - name: Optional AI content roadmap commentary (skipped without OPENAI_API_KEY)
+        if: ${{ env.OPENAI_API_KEY != '' }}
+        run: bash scripts/ci-docker-agent.sh content "Review this week's content roadmap for each website and explain the top three priorities. Keep all medical safeguards."
+      - uses: ./.github/actions/bis-persist
+        with:
+          message: "data: weekly content recommendations ${{ github.run_id }}"

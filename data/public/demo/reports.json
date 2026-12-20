@@ -1,0 +1,50 @@
+[
+ {
+  "id": "daily-2026-12-19",
+  "kind": "daily",
+  "period": "2026-12-19",
+  "generated_at": "2026-12-19T06:47:08Z",
+  "markdown_path": "demo/daily/2026-12-19.md",
+  "json_path": "demo/daily/2026-12-19.json",
+  "headline": "3 new / 2 lost backlinks across 4 websites",
+  "highlights": [
+   "Collabnix: 1 newly discovered backlink(s) [Observed]",
+   "Collabnix: 1 backlink(s) confirmed lost after repeated checks [Observed]",
+   "Collabnix: 5 validated high-priority opportunit(ies) [Inferred]",
+   "HealthAnswerHub: 1 newly discovered backlink(s) [Observed]",
+   "HealthAnswerHub: 1 backlink(s) confirmed lost after repeated checks [Observed]"
+  ]
+ },
+ {
+  "id": "weekly-2026-W51",
+  "kind": "weekly",
+  "period": "2026-W51",
+  "generated_at": "2026-12-19T06:47:08Z",
+  "markdown_path": "demo/weekly/2026-W51.md",
+  "json_path": "demo/weekly/2026-W51.json",
+  "headline": "23 new / 23 lost backlinks across 4 websites",
+  "highlights": [
+   "Collabnix: 9 newly discovered backlink(s) [Observed]",
+   "Collabnix: 7 backlink(s) confirmed lost after repeated checks [Observed]",
+   "Collabnix: 5 validated high-priority opportunit(ies) [Inferred]",
+   "HealthAnswerHub: 6 newly discovered backlink(s) [Observed]",
+   "HealthAnswerHub: 7 backlink(s) confirmed lost after repeated checks [Observed]"
+  ]
+ },
+ {
+  "id": "monthly-2026-12",
+  "kind": "monthly",
+  "period": "2026-12",
+  "generated_at": "2026-12-19T06:47:08Z",
+  "markdown_path": "demo/monthly/2026-12.md",
+  "json_path": "demo/monthly/2026-12.json",
+  "headline": "92 new / 23 lost backlinks across 4 websites",
+  "highlights": [
+   "Collabnix: 22 newly discovered backlink(s) [Observed]",
+   "Collabnix: 7 backlink(s) confirmed lost after repeated checks [Observed]",
+   "Collabnix: 5 validated high-priority opportunit(ies) [Inferred]",
+   "HealthAnswerHub: 25 newly discovered backlink(s) [Observed]",
+   "HealthAnswerHub: 7 backlink(s) confirmed lost after repeated checks [Observed]"
+  ]
+ }
+]

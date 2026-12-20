@@ -1,0 +1,1117 @@
+{
+ "kind": "weekly",
+ "period": "2026-W51",
+ "generated_at": "2026-12-19T06:47:08Z",
+ "data_mode": "demo",
+ "headline": "23 new / 23 lost backlinks across 4 websites",
+ "highlights": [
+  "Collabnix: 9 newly discovered backlink(s) [Observed]",
+  "Collabnix: 7 backlink(s) confirmed lost after repeated checks [Observed]",
+  "Collabnix: 5 validated high-priority opportunit(ies) [Inferred]",
+  "HealthAnswerHub: 6 newly discovered backlink(s) [Observed]",
+  "HealthAnswerHub: 7 backlink(s) confirmed lost after repeated checks [Observed]",
+  "HealthAnswerHub: 5 validated high-priority opportunit(ies) [Inferred]",
+  "IndiaHealthInfo: 4 newly discovered backlink(s) [Observed]",
+  "IndiaHealthInfo: 4 backlink(s) confirmed lost after repeated checks [Observed]",
+  "IndiaHealthInfo: 3 validated high-priority opportunit(ies) [Inferred]",
+  "WayHours: 4 newly discovered backlink(s) [Observed]",
+  "WayHours: 5 backlink(s) confirmed lost after repeated checks [Observed]",
+  "WayHours: 4 validated high-priority opportunit(ies) [Inferred]"
+ ],
+ "websites": [
+  {
+   "website": "collabnix",
+   "domain": "collabnix.com",
+   "new_backlinks": 9,
+   "new_backlinks_public": [
+    {
+     "source_url": "https://container-review-21.example/review-503",
+     "target_url": "https://collabnix.com/guides",
+     "anchor": "collabnix.com",
+     "rel": "ugc",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://devops-hub-35.example/guide-132",
+     "target_url": "https://collabnix.com/blog",
+     "anchor": "kubernetes",
+     "rel": "ugc",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://platform-eng-journal-7.example/news-357",
+     "target_url": "https://collabnix.com/",
+     "anchor": "this guide",
+     "rel": "follow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://devops-review-40.example/faq-802",
+     "target_url": "https://collabnix.com/",
+     "anchor": "Collabnix",
+     "rel": "follow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://code-review-notes-4.example/review-948",
+     "target_url": "https://collabnix.com/",
+     "anchor": "Collabnix",
+     "rel": "nofollow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://cloud-lab-notes-2.example/resources-375",
+     "target_url": "https://collabnix.com/blog",
+     "anchor": "here",
+     "rel": "nofollow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://k8s-notes-journal-14.example/resources-395",
+     "target_url": "https://collabnix.com/blog",
+     "anchor": "docker tutorial",
+     "rel": "follow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://platform-eng-lab-18.example/best-tools-729",
+     "target_url": "https://collabnix.com/blog",
+     "anchor": "here",
+     "rel": "follow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://container-lab-31.example/faq-119",
+     "target_url": "https://collabnix.com/blog",
+     "anchor": "this guide",
+     "rel": "ugc",
+     "evidence_source": "demo"
+    }
+   ],
+   "lost_backlinks": 7,
+   "lost_backlinks_public": [
+    {
+     "source_url": "https://container-notes-0.example/news-796",
+     "target_url": "https://collabnix.com/blog"
+    },
+    {
+     "source_url": "https://platform-eng-journal-7.example/resources-634",
+     "target_url": "https://collabnix.com/guides"
+    },
+    {
+     "source_url": "https://k8s-notes-review-24.example/faq-929",
+     "target_url": "https://collabnix.com/guides"
+    },
+    {
+     "source_url": "https://k8s-notes-review-24.example/resources-614",
+     "target_url": "https://collabnix.com/blog"
+    },
+    {
+     "source_url": "https://container-lab-31.example/best-tools-508",
+     "target_url": "https://collabnix.com/blog"
+    },
+    {
+     "source_url": "https://devops-hub-35.example/faq-576",
+     "target_url": "https://collabnix.com/"
+    },
+    {
+     "source_url": "https://devops-hub-35.example/tutorial-632",
+     "target_url": "https://collabnix.com/blog"
+    }
+   ],
+   "potentially_lost": 4,
+   "new_referring_domains": 0,
+   "stats": {
+    "backlinks": 96,
+    "referring_domains": 41,
+    "new_7d": 9,
+    "lost_7d": 7,
+    "potentially_lost": 4,
+    "follow": 67,
+    "nofollow": 13,
+    "sponsored": 0,
+    "ugc": 16
+   },
+   "bis": {
+    "score": 77.0,
+    "confidence": 89
+   },
+   "authority": {
+    "moz_da": null,
+    "ahrefs_dr": null,
+    "semrush_as": null
+   },
+   "top_opportunities": [
+    {
+     "site": "devops-partner-6.example (demo)",
+     "url": "https://devops-partner-6.example/resources",
+     "category": "education",
+     "relevance": 93.5,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "platform-eng-partner-0.example (demo)",
+     "url": "https://platform-eng-partner-0.example/resources",
+     "category": "broken_link",
+     "relevance": 91.1,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "k8s-notes-partner-2.example (demo)",
+     "url": "https://k8s-notes-partner-2.example/resources",
+     "category": "resource_page",
+     "relevance": 85.0,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "code-review-partner-3.example (demo)",
+     "url": "https://code-review-partner-3.example/resources",
+     "category": "research_citation",
+     "relevance": 82.6,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "code-review-partner-4.example (demo)",
+     "url": "https://code-review-partner-4.example/resources",
+     "category": "guest_article",
+     "relevance": 72.2,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    }
+   ],
+   "suspicious_links": [],
+   "competitor_gap_domains": 32,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-12",
+    "to": "2026-12-19",
+    "backlinks_change": 5,
+    "referring_domains_change": 3,
+    "bis_change": 1.5
+   },
+   "organic": null
+  },
+  {
+   "website": "healthanswerhub",
+   "domain": "healthanswerhub.com",
+   "new_backlinks": 6,
+   "new_backlinks_public": [
+    {
+     "source_url": "https://fitness-notes-28.example/resources-480",
+     "target_url": "https://healthanswerhub.com/guides",
+     "anchor": "this guide",
+     "rel": "follow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://family-health-journal-33.example/tutorial-45",
+     "target_url": "https://healthanswerhub.com/guides",
+     "anchor": "here",
+     "rel": "nofollow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://care-journal-42.example/news-470",
+     "target_url": "https://healthanswerhub.com/",
+     "anchor": "HealthAnswerHub",
+     "rel": "nofollow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://symptoms-daily-44.example/news-30",
+     "target_url": "https://healthanswerhub.com/blog",
+     "anchor": "healthanswerhub.com",
+     "rel": "follow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://care-hub-17.example/review-152",
+     "target_url": "https://healthanswerhub.com/",
+     "anchor": "HealthAnswerHub",
+     "rel": "follow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://fitness-journal-1.example/tutorial-611",
+     "target_url": "https://healthanswerhub.com/blog",
+     "anchor": "Health Answer Hub",
+     "rel": "ugc",
+     "evidence_source": "demo"
+    }
+   ],
+   "lost_backlinks": 7,
+   "lost_backlinks_public": [
+    {
+     "source_url": "https://fitness-notes-19.example/faq-225",
+     "target_url": "https://healthanswerhub.com/blog"
+    },
+    {
+     "source_url": "https://care-hub-27.example/best-tools-566",
+     "target_url": "https://healthanswerhub.com/"
+    },
+    {
+     "source_url": "https://family-health-daily-34.example/resources-241",
+     "target_url": "https://healthanswerhub.com/"
+    },
+    {
+     "source_url": "https://nutrition-journal-37.example/news-936",
+     "target_url": "https://healthanswerhub.com/blog"
+    },
+    {
+     "source_url": "https://wellness-daily-38.example/tutorial-120",
+     "target_url": "https://healthanswerhub.com/"
+    },
+    {
+     "source_url": "https://care-journal-42.example/news-470",
+     "target_url": "https://healthanswerhub.com/"
+    },
+    {
+     "source_url": "https://nutrition-journal-43.example/news-384",
+     "target_url": "https://healthanswerhub.com/guides"
+    }
+   ],
+   "potentially_lost": 6,
+   "new_referring_domains": 0,
+   "stats": {
+    "backlinks": 97,
+    "referring_domains": 44,
+    "new_7d": 6,
+    "lost_7d": 7,
+    "potentially_lost": 6,
+    "follow": 61,
+    "nofollow": 24,
+    "sponsored": 0,
+    "ugc": 12
+   },
+   "bis": {
+    "score": 75.1,
+    "confidence": 90
+   },
+   "authority": {
+    "moz_da": {
+     "value": 39.0,
+     "as_of": "2026-12-19",
+     "source": "Demo dataset (synthetic)",
+     "provenance": "imported"
+    },
+    "ahrefs_dr": {
+     "value": 43.0,
+     "as_of": "2026-12-19",
+     "source": "Demo dataset (synthetic)",
+     "provenance": "imported"
+    },
+    "semrush_as": null
+   },
+   "top_opportunities": [
+    {
+     "site": "clinic-partner-1.example (demo)",
+     "url": "https://clinic-partner-1.example/resources",
+     "category": "podcast_interview",
+     "relevance": 85.8,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "nutrition-partner-5.example (demo)",
+     "url": "https://nutrition-partner-5.example/resources",
+     "category": "broken_link",
+     "relevance": 83.3,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "family-health-partner-2.example (demo)",
+     "url": "https://family-health-partner-2.example/resources",
+     "category": "open_source_docs",
+     "relevance": 78.5,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "fitness-partner-6.example (demo)",
+     "url": "https://fitness-partner-6.example/resources",
+     "category": "research_citation",
+     "relevance": 75.3,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "family-health-partner-4.example (demo)",
+     "url": "https://family-health-partner-4.example/resources",
+     "category": "guest_article",
+     "relevance": 71.2,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    }
+   ],
+   "suspicious_links": [],
+   "competitor_gap_domains": 33,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-12",
+    "to": "2026-12-19",
+    "backlinks_change": 5,
+    "referring_domains_change": 3,
+    "bis_change": 1.6999999999999957
+   },
+   "organic": null
+  },
+  {
+   "website": "indiahealthinfo",
+   "domain": "indiahealthinfo.com",
+   "new_backlinks": 4,
+   "new_backlinks_public": [
+    {
+     "source_url": "https://hospital-guide-notes-29.example/tutorial-700",
+     "target_url": "https://indiahealthinfo.com/",
+     "anchor": "medical tourism india",
+     "rel": "follow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://hospital-guide-daily-2.example/review-581",
+     "target_url": "https://indiahealthinfo.com/guides",
+     "anchor": "medical tourism india",
+     "rel": "follow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://surgery-info-daily-21.example/best-tools-550",
+     "target_url": "https://indiahealthinfo.com/blog",
+     "anchor": "here",
+     "rel": "follow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://care-abroad-lab-30.example/faq-543",
+     "target_url": "https://indiahealthinfo.com/guides",
+     "anchor": "here",
+     "rel": "follow",
+     "evidence_source": "demo"
+    }
+   ],
+   "lost_backlinks": 4,
+   "lost_backlinks_public": [
+    {
+     "source_url": "https://hospital-guide-journal-0.example/tutorial-141",
+     "target_url": "https://indiahealthinfo.com/"
+    },
+    {
+     "source_url": "https://visa-help-journal-25.example/review-543",
+     "target_url": "https://indiahealthinfo.com/blog"
+    },
+    {
+     "source_url": "https://care-abroad-lab-30.example/news-185",
+     "target_url": "https://indiahealthinfo.com/blog"
+    },
+    {
+     "source_url": "https://surgery-info-lab-33.example/guide-972",
+     "target_url": "https://indiahealthinfo.com/guides"
+    }
+   ],
+   "potentially_lost": 6,
+   "new_referring_domains": 1,
+   "stats": {
+    "backlinks": 95,
+    "referring_domains": 38,
+    "new_7d": 4,
+    "lost_7d": 4,
+    "potentially_lost": 6,
+    "follow": 60,
+    "nofollow": 20,
+    "sponsored": 0,
+    "ugc": 15
+   },
+   "bis": {
+    "score": 77.0,
+    "confidence": 88
+   },
+   "authority": {
+    "moz_da": {
+     "value": 26.0,
+     "as_of": "2026-12-19",
+     "source": "Demo dataset (synthetic)",
+     "provenance": "imported"
+    },
+    "ahrefs_dr": {
+     "value": 30.0,
+     "as_of": "2026-12-19",
+     "source": "Demo dataset (synthetic)",
+     "provenance": "imported"
+    },
+    "semrush_as": null
+   },
+   "top_opportunities": [
+    {
+     "site": "care-abroad-partner-6.example (demo)",
+     "url": "https://care-abroad-partner-6.example/resources",
+     "category": "education",
+     "relevance": 93.2,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "hospital-guide-partner-0.example (demo)",
+     "url": "https://hospital-guide-partner-0.example/resources",
+     "category": "community",
+     "relevance": 73.8,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "care-abroad-partner-2.example (demo)",
+     "url": "https://care-abroad-partner-2.example/resources",
+     "category": "research_citation",
+     "relevance": 70.5,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    }
+   ],
+   "suspicious_links": [],
+   "competitor_gap_domains": 24,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-12",
+    "to": "2026-12-19",
+    "backlinks_change": 5,
+    "referring_domains_change": 2,
+    "bis_change": 0.7999999999999972
+   },
+   "organic": null
+  },
+  {
+   "website": "wayhours",
+   "domain": "wayhours.com",
+   "new_backlinks": 4,
+   "new_backlinks_public": [
+    {
+     "source_url": "https://backpack-review-24.example/review-443",
+     "target_url": "https://wayhours.com/blog",
+     "anchor": "this guide",
+     "rel": "follow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://wander-daily-17.example/resources-255",
+     "target_url": "https://wayhours.com/blog",
+     "anchor": "wayhours.com",
+     "rel": "ugc",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://explore-lab-0.example/tutorial-380",
+     "target_url": "https://wayhours.com/guides",
+     "anchor": "WayHours",
+     "rel": "nofollow",
+     "evidence_source": "demo"
+    },
+    {
+     "source_url": "https://explore-notes-19.example/resources-675",
+     "target_url": "https://wayhours.com/",
+     "anchor": "travel guide",
+     "rel": "nofollow",
+     "evidence_source": "demo"
+    }
+   ],
+   "lost_backlinks": 5,
+   "lost_backlinks_public": [
+    {
+     "source_url": "https://wander-daily-2.example/faq-949",
+     "target_url": "https://wayhours.com/"
+    },
+    {
+     "source_url": "https://trip-notes-review-7.example/faq-324",
+     "target_url": "https://wayhours.com/"
+    },
+    {
+     "source_url": "https://trip-notes-review-8.example/tutorial-287",
+     "target_url": "https://wayhours.com/"
+    },
+    {
+     "source_url": "https://explore-review-9.example/news-488",
+     "target_url": "https://wayhours.com/blog"
+    },
+    {
+     "source_url": "https://itinerary-notes-12.example/news-562",
+     "target_url": "https://wayhours.com/"
+    }
+   ],
+   "potentially_lost": 5,
+   "new_referring_domains": 1,
+   "stats": {
+    "backlinks": 64,
+    "referring_domains": 25,
+    "new_7d": 4,
+    "lost_7d": 5,
+    "potentially_lost": 5,
+    "follow": 35,
+    "nofollow": 15,
+    "sponsored": 0,
+    "ugc": 14
+   },
+   "bis": {
+    "score": 77.1,
+    "confidence": 82
+   },
+   "authority": {
+    "moz_da": null,
+    "ahrefs_dr": null,
+    "semrush_as": null
+   },
+   "top_opportunities": [
+    {
+     "site": "city-guide-partner-0.example (demo)",
+     "url": "https://city-guide-partner-0.example/resources",
+     "category": "directory",
+     "relevance": 80.2,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "backpack-partner-3.example (demo)",
+     "url": "https://backpack-partner-3.example/resources",
+     "category": "broken_link",
+     "relevance": 79.1,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "wander-partner-4.example (demo)",
+     "url": "https://wander-partner-4.example/resources",
+     "category": "research_citation",
+     "relevance": 73.5,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    },
+    {
+     "site": "explore-partner-2.example (demo)",
+     "url": "https://explore-partner-2.example/resources",
+     "category": "community",
+     "relevance": 73.3,
+     "next_action": "Demo: review the page and decide whether a genuine contribution fits."
+    }
+   ],
+   "suspicious_links": [],
+   "competitor_gap_domains": 25,
+   "suggested_competitors": [],
+   "trend": {
+    "available": true,
+    "from": "2026-12-12",
+    "to": "2026-12-19",
+    "backlinks_change": 4,
+    "referring_domains_change": 2,
+    "bis_change": 0.7999999999999972
+   },
+   "organic": null
+  }
+ ],
+ "authority_alerts": [],
+ "recommended_actions": [
+  "Collabnix: 4 link(s) missing on last check - will be re-verified before being marked lost.",
+  "Collabnix: Demo: review the page and decide whether a genuine contribution fits. (https://devops-partner-6.example/resources) [Inferred]",
+  "Collabnix: Demo: review the page and decide whether a genuine contribution fits. (https://platform-eng-partner-0.example/resources) [Inferred]",
+  "Collabnix: Demo: review the page and decide whether a genuine contribution fits. (https://k8s-notes-partner-2.example/resources) [Inferred]",
+  "HealthAnswerHub: 6 link(s) missing on last check - will be re-verified before being marked lost.",
+  "HealthAnswerHub: Demo: review the page and decide whether a genuine contribution fits. (https://clinic-partner-1.example/resources) [Inferred]",
+  "HealthAnswerHub: Demo: review the page and decide whether a genuine contribution fits. (https://nutrition-partner-5.example/resources) [Inferred]",
+  "HealthAnswerHub: Demo: review the page and decide whether a genuine contribution fits. (https://family-health-partner-2.example/resources) [Inferred]",
+  "IndiaHealthInfo: 6 link(s) missing on last check - will be re-verified before being marked lost.",
+  "IndiaHealthInfo: Demo: review the page and decide whether a genuine contribution fits. (https://care-abroad-partner-6.example/resources) [Inferred]",
+  "IndiaHealthInfo: Demo: review the page and decide whether a genuine contribution fits. (https://hospital-guide-partner-0.example/resources) [Inferred]",
+  "IndiaHealthInfo: Demo: review the page and decide whether a genuine contribution fits. (https://care-abroad-partner-2.example/resources) [Inferred]",
+  "WayHours: 5 link(s) missing on last check - will be re-verified before being marked lost.",
+  "WayHours: Demo: review the page and decide whether a genuine contribution fits. (https://city-guide-partner-0.example/resources) [Inferred]",
+  "WayHours: Demo: review the page and decide whether a genuine contribution fits. (https://backpack-partner-3.example/resources) [Inferred]",
+  "WayHours: Demo: review the page and decide whether a genuine contribution fits. (https://wander-partner-4.example/resources) [Inferred]"
+ ],
+ "coverage_limitations": [
+  {
+   "source": "html",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Only publicly accessible pages are fetched; pages blocked by robots.txt, logins, CAPTCHAs or bot challenges are skipped, never bypassed. JavaScript-injected links are not seen."
+  },
+  {
+   "source": "common_crawl",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Common Crawl samples a fraction of the web per crawl and has no reverse-link index; the engine can only check pages it already knows about (candidate URLs, referring domains, competitor pages). Absence from Common Crawl is not evidence that a link does not exist."
+  },
+  {
+   "source": "wayback",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Capture frequency depends on popularity and archive requests; gaps may reflect archive coverage rather than real domain downtime."
+  },
+  {
+   "source": "rdap",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Many registries redact registrant data; creation date reflects the current registration and may be reset or preserved across ownership changes depending on the registry."
+  },
+  {
+   "source": "dns",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Shared hosting/CDNs (Cloudflare, Vercel, etc.) place thousands of unrelated sites on the same IPs, so shared IPs or nameservers are weak signals on their own."
+  },
+  {
+   "source": "sitemap",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Sitemaps may be missing, partial or stale."
+  },
+  {
+   "source": "github",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Unauthenticated search is limited to 10 requests/min; code search requires a token. Only public repositories are visible."
+  },
+  {
+   "source": "ahrefs_csv",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Reflects the vendor's crawl at export time; values are imported as-is with their export date. No Ahrefs API access is assumed."
+  },
+  {
+   "source": "moz_csv",
+   "status": "ok",
+   "last_run": "2026-12-19T06:47:08Z",
+   "limitation": "Reflects Moz's index at export time; imported as-is with export date."
+  }
+ ],
+ "agent_summary": [
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 105.7,
+   "findings": 22,
+   "errors": "[]"
+  },
+  {
+   "agent": "competitor_intelligence",
+   "status": "success",
+   "duration_s": 228.7,
+   "findings": 21,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 36.4,
+   "findings": 8,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "success",
+   "duration_s": 215.0,
+   "findings": 28,
+   "errors": "[]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 184.9,
+   "findings": 17,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_opportunity",
+   "status": "success",
+   "duration_s": 86.4,
+   "findings": 14,
+   "errors": "[]"
+  },
+  {
+   "agent": "content_gap",
+   "status": "success",
+   "duration_s": 28.4,
+   "findings": 34,
+   "errors": "[]"
+  },
+  {
+   "agent": "outreach",
+   "status": "partial",
+   "duration_s": 130.0,
+   "findings": 4,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 10.2,
+   "findings": 34,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "partial",
+   "duration_s": 186.6,
+   "findings": 9,
+   "errors": "[]"
+  },
+  {
+   "agent": "competitor_intelligence",
+   "status": "success",
+   "duration_s": 97.3,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 92.0,
+   "findings": 23,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "success",
+   "duration_s": 74.8,
+   "findings": 24,
+   "errors": "[]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 34.8,
+   "findings": 34,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_opportunity",
+   "status": "success",
+   "duration_s": 98.0,
+   "findings": 34,
+   "errors": "[]"
+  },
+  {
+   "agent": "content_gap",
+   "status": "success",
+   "duration_s": 94.6,
+   "findings": 13,
+   "errors": "[\"demo: simulated timeout\"]"
+  },
+  {
+   "agent": "outreach",
+   "status": "success",
+   "duration_s": 53.7,
+   "findings": 31,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 201.1,
+   "findings": 33,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 71.3,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "competitor_intelligence",
+   "status": "success",
+   "duration_s": 9.1,
+   "findings": 7,
+   "errors": "[\"demo: simulated timeout\"]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 153.4,
+   "findings": 2,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "partial",
+   "duration_s": 91.0,
+   "findings": 35,
+   "errors": "[\"demo: simulated timeout\"]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 73.3,
+   "findings": 22,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_opportunity",
+   "status": "success",
+   "duration_s": 137.1,
+   "findings": 2,
+   "errors": "[]"
+  },
+  {
+   "agent": "content_gap",
+   "status": "success",
+   "duration_s": 170.9,
+   "findings": 30,
+   "errors": "[]"
+  },
+  {
+   "agent": "outreach",
+   "status": "success",
+   "duration_s": 89.8,
+   "findings": 6,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 75.4,
+   "findings": 3,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 36.4,
+   "findings": 15,
+   "errors": "[]"
+  },
+  {
+   "agent": "competitor_intelligence",
+   "status": "success",
+   "duration_s": 152.3,
+   "findings": 23,
+   "errors": "[\"demo: simulated timeout\"]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 205.4,
+   "findings": 18,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "success",
+   "duration_s": 72.2,
+   "findings": 33,
+   "errors": "[]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 98.6,
+   "findings": 37,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_opportunity",
+   "status": "success",
+   "duration_s": 228.7,
+   "findings": 21,
+   "errors": "[]"
+  },
+  {
+   "agent": "content_gap",
+   "status": "success",
+   "duration_s": 75.9,
+   "findings": 12,
+   "errors": "[]"
+  },
+  {
+   "agent": "outreach",
+   "status": "success",
+   "duration_s": 99.6,
+   "findings": 10,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 91.8,
+   "findings": 12,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 206.4,
+   "findings": 27,
+   "errors": "[]"
+  },
+  {
+   "agent": "competitor_intelligence",
+   "status": "success",
+   "duration_s": 49.1,
+   "findings": 11,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 14.7,
+   "findings": 17,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "success",
+   "duration_s": 112.7,
+   "findings": 39,
+   "errors": "[]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 157.7,
+   "findings": 9,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_opportunity",
+   "status": "success",
+   "duration_s": 219.5,
+   "findings": 36,
+   "errors": "[]"
+  },
+  {
+   "agent": "content_gap",
+   "status": "success",
+   "duration_s": 3.8,
+   "findings": 9,
+   "errors": "[]"
+  },
+  {
+   "agent": "outreach",
+   "status": "success",
+   "duration_s": 19.4,
+   "findings": 29,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 5.8,
+   "findings": 1,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "error",
+   "duration_s": 154.5,
+   "findings": 12,
+   "errors": "[]"
+  },
+  {
+   "agent": "competitor_intelligence",
+   "status": "success",
+   "duration_s": 43.5,
+   "findings": 35,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "partial",
+   "duration_s": 232.5,
+   "findings": 31,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "success",
+   "duration_s": 104.9,
+   "findings": 23,
+   "errors": "[]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 174.2,
+   "findings": 13,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_opportunity",
+   "status": "error",
+   "duration_s": 50.6,
+   "findings": 25,
+   "errors": "[\"demo: simulated timeout\"]"
+  },
+  {
+   "agent": "content_gap",
+   "status": "success",
+   "duration_s": 146.0,
+   "findings": 15,
+   "errors": "[]"
+  },
+  {
+   "agent": "outreach",
+   "status": "success",
+   "duration_s": 205.7,
+   "findings": 25,
+   "errors": "[\"demo: simulated timeout\"]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 47.7,
+   "findings": 4,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_discovery",
+   "status": "success",
+   "duration_s": 161.0,
+   "findings": 29,
+   "errors": "[]"
+  },
+  {
+   "agent": "competitor_intelligence",
+   "status": "success",
+   "duration_s": 43.9,
+   "findings": 16,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 114.0,
+   "findings": 39,
+   "errors": "[\"demo: simulated timeout\"]"
+  },
+  {
+   "agent": "backlink_forensics",
+   "status": "success",
+   "duration_s": 93.0,
+   "findings": 11,
+   "errors": "[]"
+  },
+  {
+   "agent": "link_quality",
+   "status": "success",
+   "duration_s": 189.1,
+   "findings": 29,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_opportunity",
+   "status": "success",
+   "duration_s": 115.0,
+   "findings": 21,
+   "errors": "[]"
+  },
+  {
+   "agent": "content_gap",
+   "status": "success",
+   "duration_s": 139.1,
+   "findings": 5,
+   "errors": "[]"
+  },
+  {
+   "agent": "outreach",
+   "status": "success",
+   "duration_s": 34.5,
+   "findings": 29,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 12.5,
+   "findings": 32,
+   "errors": "[\"demo: simulated timeout\"]"
+  }
+ ]
+}

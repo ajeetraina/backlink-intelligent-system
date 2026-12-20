@@ -1,0 +1,56 @@
+name: Daily backlink discovery
+# 09:00 IST = 03:30 UTC. Steps 1-7, 10-13 of the daily pipeline (see backend/pipeline.py).
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+    inputs:
+      website:
+        description: "Website id (blank = all)"
+        required: false
+      budget:
+        description: "Max HTTP requests for this run"
+        required: false
+        default: "400"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bis-data
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write   # commit sanitized snapshots/reports only
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TELEMETRY_ENABLED: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/bis-setup
+      - name: Run daily pipeline (discovery, verification, competitors on Mondays, forensics, quality)
+        env:
+          WEBSITE: ${{ inputs.website }}
+          BUDGET: ${{ inputs.budget || '400' }}
+        run: |
+          [[ "$BUDGET" =~ ^[0-9]{1,5}$ ]] || { echo "invalid budget"; exit 1; }
+          ARGS=(--budget "$BUDGET")
+          if [ -n "$WEBSITE" ]; then
+            [[ "$WEBSITE" =~ ^[a-z0-9][a-z0-9_-]{0,62}$ ]] || { echo "invalid website id"; exit 1; }
+            ARGS+=(--website "$WEBSITE")
+          fi
+          bis --json run daily --only discovery verify competitors forensics quality snapshot report export "${ARGS[@]}" \
+            | tee run-summary.json
+      - uses: ./.github/actions/bis-persist
+        with:
+          message: "data: daily backlink discovery ${{ github.run_id }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: daily-backlinks-${{ github.run_id }}
+          path: run-summary.json
+          retention-days: 14

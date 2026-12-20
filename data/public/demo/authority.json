@@ -1,0 +1,307 @@
+{
+ "snapshots": [
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "moz_da",
+   "value": 34.0,
+   "as_of": "2026-07-22",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "ahrefs_dr",
+   "value": 38.0,
+   "as_of": "2026-07-22",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "moz_da",
+   "value": 21.0,
+   "as_of": "2026-07-22",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "ahrefs_dr",
+   "value": 25.0,
+   "as_of": "2026-07-22",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "rapid-authority-demo.example",
+   "website_id": null,
+   "metric": "ahrefs_dr",
+   "value": 12.0,
+   "as_of": "2026-07-22",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "moz_da",
+   "value": 35.0,
+   "as_of": "2026-08-21",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "ahrefs_dr",
+   "value": 39.0,
+   "as_of": "2026-08-21",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "moz_da",
+   "value": 22.0,
+   "as_of": "2026-08-21",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "ahrefs_dr",
+   "value": 26.0,
+   "as_of": "2026-08-21",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "rapid-authority-demo.example",
+   "website_id": null,
+   "metric": "ahrefs_dr",
+   "value": 14.0,
+   "as_of": "2026-08-21",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "moz_da",
+   "value": 36.0,
+   "as_of": "2026-09-20",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "ahrefs_dr",
+   "value": 40.0,
+   "as_of": "2026-09-20",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "moz_da",
+   "value": 23.0,
+   "as_of": "2026-09-20",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "ahrefs_dr",
+   "value": 27.0,
+   "as_of": "2026-09-20",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "rapid-authority-demo.example",
+   "website_id": null,
+   "metric": "ahrefs_dr",
+   "value": 15.0,
+   "as_of": "2026-09-20",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "moz_da",
+   "value": 37.0,
+   "as_of": "2026-10-20",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "ahrefs_dr",
+   "value": 41.0,
+   "as_of": "2026-10-20",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "moz_da",
+   "value": 24.0,
+   "as_of": "2026-10-20",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "ahrefs_dr",
+   "value": 28.0,
+   "as_of": "2026-10-20",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "rapid-authority-demo.example",
+   "website_id": null,
+   "metric": "ahrefs_dr",
+   "value": 41.0,
+   "as_of": "2026-10-20",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "moz_da",
+   "value": 38.0,
+   "as_of": "2026-11-19",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "ahrefs_dr",
+   "value": 42.0,
+   "as_of": "2026-11-19",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "moz_da",
+   "value": 25.0,
+   "as_of": "2026-11-19",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "ahrefs_dr",
+   "value": 29.0,
+   "as_of": "2026-11-19",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "rapid-authority-demo.example",
+   "website_id": null,
+   "metric": "ahrefs_dr",
+   "value": 47.0,
+   "as_of": "2026-11-19",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "moz_da",
+   "value": 39.0,
+   "as_of": "2026-12-19",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "metric": "ahrefs_dr",
+   "value": 43.0,
+   "as_of": "2026-12-19",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "moz_da",
+   "value": 26.0,
+   "as_of": "2026-12-19",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  },
+  {
+   "domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "metric": "ahrefs_dr",
+   "value": 30.0,
+   "as_of": "2026-12-19",
+   "source": "Demo dataset (synthetic)",
+   "provenance": "imported",
+   "is_demo": true
+  }
+ ],
+ "alerts": [
+  {
+   "domain": "rapid-authority-demo.example",
+   "metric": "ahrefs_dr",
+   "from_value": 15.0,
+   "to_value": 41.0,
+   "from_date": "2026-09-20",
+   "to_date": "2026-10-20",
+   "referring_domain_change": 8.0,
+   "explanation": "Metric rose +26 while vendor-reported referring domains changed by +8; growth is not explained by link growth (vendor recalculation is a common cause).",
+   "confidence": "medium"
+  }
+ ]
+}

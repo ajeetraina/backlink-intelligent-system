@@ -1,0 +1,58 @@
+# Local stack:  docker compose up --build            -> dashboard http://localhost:8080, admin API :8787
+# One-off jobs: docker compose run --rm engine run daily
+#               docker compose run --rm engine demo seed
+# Agents:       docker compose --profile agent run --rm agent "Run today's backlink intelligence for collabnix"
+name: backlink-intelligence
+
+services:
+  api:
+    build: { context: ., target: engine }
+    command: ["serve", "--host", "0.0.0.0", "--port", "8787"]
+    env_file: [{ path: .env, required: false }]
+    environment:
+      COOKIE_SECURE: "0"          # local http only; keep 1 behind TLS
+    ports: ["127.0.0.1:8787:8787"] # admin API bound to localhost
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./config:/app/config
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+
+  engine:
+    build: { context: ., target: engine }
+    profiles: [jobs]
+    entrypoint: ["bis"]
+    command: ["run", "daily"]
+    env_file: [{ path: .env, required: false }]
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./config:/app/config:ro
+      - ./imports:/app/imports:ro
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+
+  dashboard:
+    build: { context: ., target: dashboard }
+    ports: ["127.0.0.1:8080:80"]
+    volumes:
+      - ./data/public:/usr/share/nginx/html/data:ro   # live snapshot refresh without rebuild
+      - ./reports:/usr/share/nginx/html/reports:ro
+
+  agent:
+    build: { context: ., target: engine }
+    profiles: [agent]
+    entrypoint: ["docker-agent", "run", "agents/team.yaml", "--exec", "--safety", "autonomous"]  # tools are allow-listed bis wrappers only
+    command: ["Summarize today's backlink intelligence for all websites"]
+    env_file: [{ path: .env, required: false }]
+    environment:
+      BIS_BIN: bis
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./config:/app/config:ro
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]

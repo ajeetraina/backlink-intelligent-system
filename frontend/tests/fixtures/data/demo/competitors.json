@@ -1,0 +1,364 @@
+{
+  "websites": {
+    "healthanswerhub": {
+      "competitors": [
+        {
+          "domain": "healthline.com",
+          "source": "configured",
+          "known_referring_domains": 20,
+          "overlap_with_site": 3
+        },
+        {
+          "domain": "webmd.com",
+          "source": "suggested",
+          "known_referring_domains": 27,
+          "overlap_with_site": 4
+        },
+        {
+          "domain": "medicalnewstoday.com",
+          "source": "suggested",
+          "known_referring_domains": 34,
+          "overlap_with_site": 5
+        }
+      ],
+      "gap": [
+        {
+          "referring_domain": "resources.healthanswerhub.example.edu",
+          "links_to": {
+            "healthanswerhub.com": false,
+            "healthline.com": true,
+            "webmd.com": true,
+            "medicalnewstoday.com": true
+          },
+          "competitor_count": 3,
+          "relevance": 88,
+          "evidence_quality": "high",
+          "priority": "high",
+          "evidence_urls": [
+            "https://resources.healthanswerhub.example.edu/resources"
+          ]
+        },
+        {
+          "referring_domain": "blog.partner-healthanswerhub.example",
+          "links_to": {
+            "healthanswerhub.com": false,
+            "healthline.com": true,
+            "webmd.com": false,
+            "medicalnewstoday.com": false
+          },
+          "competitor_count": 1,
+          "relevance": 61,
+          "evidence_quality": "medium",
+          "priority": "medium",
+          "evidence_urls": [
+            "https://blog.partner-healthanswerhub.example/resources"
+          ]
+        },
+        {
+          "referring_domain": "weekly-roundup.example",
+          "links_to": {
+            "healthanswerhub.com": false,
+            "healthline.com": true,
+            "webmd.com": true,
+            "medicalnewstoday.com": false
+          },
+          "competitor_count": 2,
+          "relevance": 40,
+          "evidence_quality": "low",
+          "priority": "low",
+          "evidence_urls": [
+            "https://weekly-roundup.example/resources"
+          ]
+        }
+      ],
+      "top_assets": [
+        {
+          "url": "https://healthline.com/guide",
+          "competitor": "healthline.com",
+          "referring_domains": 40,
+          "asset_type": "guide"
+        },
+        {
+          "url": "https://webmd.com/report",
+          "competitor": "webmd.com",
+          "referring_domains": 32,
+          "asset_type": "statistical_report"
+        },
+        {
+          "url": "https://medicalnewstoday.com/calculator",
+          "competitor": "medicalnewstoday.com",
+          "referring_domains": 24,
+          "asset_type": "calculator"
+        }
+      ],
+      "matrix_domains": [
+        "healthanswerhub.com",
+        "healthline.com",
+        "webmd.com",
+        "medicalnewstoday.com"
+      ]
+    },
+    "indiahealthinfo": {
+      "competitors": [
+        {
+          "domain": "medicaltourism.com",
+          "source": "configured",
+          "known_referring_domains": 20,
+          "overlap_with_site": 3
+        },
+        {
+          "domain": "placidway.com",
+          "source": "suggested",
+          "known_referring_domains": 27,
+          "overlap_with_site": 4
+        }
+      ],
+      "gap": [
+        {
+          "referring_domain": "resources.indiahealthinfo.example.edu",
+          "links_to": {
+            "indiahealthinfo.com": false,
+            "medicaltourism.com": true,
+            "placidway.com": true
+          },
+          "competitor_count": 2,
+          "relevance": 88,
+          "evidence_quality": "high",
+          "priority": "high",
+          "evidence_urls": [
+            "https://resources.indiahealthinfo.example.edu/resources"
+          ]
+        },
+        {
+          "referring_domain": "blog.partner-indiahealthinfo.example",
+          "links_to": {
+            "indiahealthinfo.com": false,
+            "medicaltourism.com": true,
+            "placidway.com": false
+          },
+          "competitor_count": 1,
+          "relevance": 61,
+          "evidence_quality": "medium",
+          "priority": "medium",
+          "evidence_urls": [
+            "https://blog.partner-indiahealthinfo.example/resources"
+          ]
+        },
+        {
+          "referring_domain": "weekly-roundup.example",
+          "links_to": {
+            "indiahealthinfo.com": false,
+            "medicaltourism.com": true,
+            "placidway.com": true
+          },
+          "competitor_count": 2,
+          "relevance": 40,
+          "evidence_quality": "low",
+          "priority": "low",
+          "evidence_urls": [
+            "https://weekly-roundup.example/resources"
+          ]
+        }
+      ],
+      "top_assets": [
+        {
+          "url": "https://medicaltourism.com/guide",
+          "competitor": "medicaltourism.com",
+          "referring_domains": 40,
+          "asset_type": "guide"
+        },
+        {
+          "url": "https://placidway.com/report",
+          "competitor": "placidway.com",
+          "referring_domains": 32,
+          "asset_type": "statistical_report"
+        }
+      ],
+      "matrix_domains": [
+        "indiahealthinfo.com",
+        "medicaltourism.com",
+        "placidway.com"
+      ]
+    },
+    "wayhours": {
+      "competitors": [
+        {
+          "domain": "atlasobscura.com",
+          "source": "configured",
+          "known_referring_domains": 20,
+          "overlap_with_site": 3
+        },
+        {
+          "domain": "lonelyplanet.com",
+          "source": "suggested",
+          "known_referring_domains": 27,
+          "overlap_with_site": 4
+        }
+      ],
+      "gap": [
+        {
+          "referring_domain": "resources.wayhours.example.edu",
+          "links_to": {
+            "wayhours.com": false,
+            "atlasobscura.com": true,
+            "lonelyplanet.com": true
+          },
+          "competitor_count": 2,
+          "relevance": 88,
+          "evidence_quality": "high",
+          "priority": "high",
+          "evidence_urls": [
+            "https://resources.wayhours.example.edu/resources"
+          ]
+        },
+        {
+          "referring_domain": "blog.partner-wayhours.example",
+          "links_to": {
+            "wayhours.com": false,
+            "atlasobscura.com": true,
+            "lonelyplanet.com": false
+          },
+          "competitor_count": 1,
+          "relevance": 61,
+          "evidence_quality": "medium",
+          "priority": "medium",
+          "evidence_urls": [
+            "https://blog.partner-wayhours.example/resources"
+          ]
+        },
+        {
+          "referring_domain": "weekly-roundup.example",
+          "links_to": {
+            "wayhours.com": false,
+            "atlasobscura.com": true,
+            "lonelyplanet.com": true
+          },
+          "competitor_count": 2,
+          "relevance": 40,
+          "evidence_quality": "low",
+          "priority": "low",
+          "evidence_urls": [
+            "https://weekly-roundup.example/resources"
+          ]
+        }
+      ],
+      "top_assets": [
+        {
+          "url": "https://atlasobscura.com/guide",
+          "competitor": "atlasobscura.com",
+          "referring_domains": 40,
+          "asset_type": "guide"
+        },
+        {
+          "url": "https://lonelyplanet.com/report",
+          "competitor": "lonelyplanet.com",
+          "referring_domains": 32,
+          "asset_type": "statistical_report"
+        }
+      ],
+      "matrix_domains": [
+        "wayhours.com",
+        "atlasobscura.com",
+        "lonelyplanet.com"
+      ]
+    },
+    "collabnix": {
+      "competitors": [
+        {
+          "domain": "kodekloud.com",
+          "source": "configured",
+          "known_referring_domains": 20,
+          "overlap_with_site": 3
+        },
+        {
+          "domain": "devopscube.com",
+          "source": "suggested",
+          "known_referring_domains": 27,
+          "overlap_with_site": 4
+        },
+        {
+          "domain": "thenewstack.io",
+          "source": "suggested",
+          "known_referring_domains": 34,
+          "overlap_with_site": 5
+        }
+      ],
+      "gap": [
+        {
+          "referring_domain": "resources.collabnix.example.edu",
+          "links_to": {
+            "collabnix.com": false,
+            "kodekloud.com": true,
+            "devopscube.com": true,
+            "thenewstack.io": true
+          },
+          "competitor_count": 3,
+          "relevance": 88,
+          "evidence_quality": "high",
+          "priority": "high",
+          "evidence_urls": [
+            "https://resources.collabnix.example.edu/resources"
+          ]
+        },
+        {
+          "referring_domain": "blog.partner-collabnix.example",
+          "links_to": {
+            "collabnix.com": false,
+            "kodekloud.com": true,
+            "devopscube.com": false,
+            "thenewstack.io": false
+          },
+          "competitor_count": 1,
+          "relevance": 61,
+          "evidence_quality": "medium",
+          "priority": "medium",
+          "evidence_urls": [
+            "https://blog.partner-collabnix.example/resources"
+          ]
+        },
+        {
+          "referring_domain": "weekly-roundup.example",
+          "links_to": {
+            "collabnix.com": false,
+            "kodekloud.com": true,
+            "devopscube.com": true,
+            "thenewstack.io": false
+          },
+          "competitor_count": 2,
+          "relevance": 40,
+          "evidence_quality": "low",
+          "priority": "low",
+          "evidence_urls": [
+            "https://weekly-roundup.example/resources"
+          ]
+        }
+      ],
+      "top_assets": [
+        {
+          "url": "https://kodekloud.com/guide",
+          "competitor": "kodekloud.com",
+          "referring_domains": 40,
+          "asset_type": "guide"
+        },
+        {
+          "url": "https://devopscube.com/report",
+          "competitor": "devopscube.com",
+          "referring_domains": 32,
+          "asset_type": "statistical_report"
+        },
+        {
+          "url": "https://thenewstack.io/calculator",
+          "competitor": "thenewstack.io",
+          "referring_domains": 24,
+          "asset_type": "calculator"
+        }
+      ],
+      "matrix_domains": [
+        "collabnix.com",
+        "kodekloud.com",
+        "devopscube.com",
+        "thenewstack.io"
+      ]
+    }
+  }
+}

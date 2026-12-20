@@ -1,0 +1,49 @@
+name: Daily opportunity discovery
+# Runs after daily backlink discovery: opportunities -> validation -> outreach drafts -> optional AI summary.
+on:
+  workflow_run:
+    workflows: ["Daily backlink discovery"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bis-data
+  cancel-in-progress: false
+
+jobs:
+  opportunities:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TELEMETRY_ENABLED: "false"
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}   # optional; AI steps are skipped when empty
+      OUTREACH_SENDER_NAME: ${{ vars.OUTREACH_SENDER_NAME }}
+      OUTREACH_SENDER_ROLE: ${{ vars.OUTREACH_SENDER_ROLE }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: ./.github/actions/bis-setup
+      - name: Discover, validate and draft
+        run: bis --json run daily --only opportunities validate outreach snapshot report export | tee run-summary.json
+      - name: Optional AI summary with Docker Agent (skipped when no OPENAI_API_KEY secret)
+        if: ${{ env.OPENAI_API_KEY != '' }}
+        run: bash scripts/ci-docker-agent.sh reporting "Validate today's findings and write a short daily summary of the most important changes and actions for each website. Label every statement."
+      - uses: ./.github/actions/bis-persist
+        with:
+          message: "data: daily opportunities ${{ github.run_id }}"
+
+  deploy:
+    needs: opportunities
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit
+    permissions:
+      contents: read
+      deployments: write

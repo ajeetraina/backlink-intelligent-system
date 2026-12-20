@@ -1,0 +1,127 @@
+{
+ "schema_version": 1,
+ "data_mode": "demo",
+ "generated_at": "2026-12-19T06:47:08Z",
+ "app_version": "0.1.0",
+ "disclaimer": "Backlink data comes from imported exports and public sources and is not a complete index of the web. Moz DA, Ahrefs DR and Semrush AS are shown only when legitimately imported; otherwise 'Not available'. The Backlink Intelligence Score (BIS) is an internal metric, not a Google, Moz or Ahrefs score. THIS IS DEMONSTRATION DATA - NOT REAL MEASUREMENTS.",
+ "coverage": {
+  "note": "Counts are a lower bound: they include only links found in imported exports and the public sources listed below.",
+  "sources_used": [
+   "demo"
+  ]
+ },
+ "sources": [
+  {
+   "name": "gsc_import",
+   "label": "Google Search Console export (manual import)",
+   "last_run": null,
+   "status": "never_run",
+   "records": 0,
+   "limitations": "Search Console shows a *sample* of links (max ~1,000 rows per export) and the 'latest links' export omits target URL and anchor; this engine fills those in by verifying each page. Data is private and never published in public snapshots."
+  },
+  {
+   "name": "common_crawl",
+   "label": "Common Crawl Index + WARC records",
+   "last_run": "2026-12-19T06:47:08Z",
+   "status": "ok",
+   "records": 87,
+   "limitations": "Common Crawl samples a fraction of the web per crawl and has no reverse-link index; the engine can only check pages it already knows about (candidate URLs, referring domains, competitor pages). Absence from Common Crawl is not evidence that a link does not exist."
+  },
+  {
+   "name": "wayback",
+   "label": "Internet Archive Wayback Machine CDX API",
+   "last_run": "2026-12-19T06:47:08Z",
+   "status": "ok",
+   "records": 148,
+   "limitations": "Capture frequency depends on popularity and archive requests; gaps may reflect archive coverage rather than real domain downtime."
+  },
+  {
+   "name": "rdap",
+   "label": "RDAP (domain registration data)",
+   "last_run": "2026-12-19T06:47:08Z",
+   "status": "ok",
+   "records": 165,
+   "limitations": "Many registries redact registrant data; creation date reflects the current registration and may be reset or preserved across ownership changes depending on the registry."
+  },
+  {
+   "name": "dns",
+   "label": "DNS records (A/AAAA/NS/MX)",
+   "last_run": "2026-12-19T06:47:08Z",
+   "status": "ok",
+   "records": 53,
+   "limitations": "Shared hosting/CDNs (Cloudflare, Vercel, etc.) place thousands of unrelated sites on the same IPs, so shared IPs or nameservers are weak signals on their own."
+  },
+  {
+   "name": "html",
+   "label": "Public website HTML (robots.txt respected)",
+   "last_run": "2026-12-19T06:47:08Z",
+   "status": "ok",
+   "records": 88,
+   "limitations": "Only publicly accessible pages are fetched; pages blocked by robots.txt, logins, CAPTCHAs or bot challenges are skipped, never bypassed. JavaScript-injected links are not seen."
+  },
+  {
+   "name": "sitemap",
+   "label": "Public XML sitemaps",
+   "last_run": "2026-12-19T06:47:08Z",
+   "status": "ok",
+   "records": 164,
+   "limitations": "Sitemaps may be missing, partial or stale."
+  },
+  {
+   "name": "rss",
+   "label": "RSS / Atom feeds",
+   "last_run": null,
+   "status": "never_run",
+   "records": 0,
+   "limitations": "Feeds only list recent items."
+  },
+  {
+   "name": "github",
+   "label": "GitHub REST API",
+   "last_run": "2026-12-19T06:47:08Z",
+   "status": "ok",
+   "records": 58,
+   "limitations": "Unauthenticated search is limited to 10 requests/min; code search requires a token. Only public repositories are visible."
+  },
+  {
+   "name": "ahrefs_csv",
+   "label": "Ahrefs CSV export (manual import)",
+   "last_run": "2026-12-19T06:47:08Z",
+   "status": "ok",
+   "records": 143,
+   "limitations": "Reflects the vendor's crawl at export time; values are imported as-is with their export date. No Ahrefs API access is assumed."
+  },
+  {
+   "name": "moz_csv",
+   "label": "Moz CSV export (manual import)",
+   "last_run": "2026-12-19T06:47:08Z",
+   "status": "ok",
+   "records": 106,
+   "limitations": "Reflects Moz's index at export time; imported as-is with export date."
+  },
+  {
+   "name": "semrush_csv",
+   "label": "Semrush CSV export (manual import)",
+   "last_run": null,
+   "status": "never_run",
+   "records": 0,
+   "limitations": "Reflects Semrush's index at export time; imported as-is with export date."
+  },
+  {
+   "name": "url_list",
+   "label": "Candidate URL list (manual import)",
+   "last_run": null,
+   "status": "never_run",
+   "records": 0,
+   "limitations": "Only as complete as the list supplied (e.g. from Google Alerts, manual research)."
+  },
+  {
+   "name": "commercial_api",
+   "label": "Authorized commercial API (optional)",
+   "last_run": null,
+   "status": "not_configured",
+   "records": 0,
+   "limitations": "Not configured by default; requires your own authorized subscription and credentials."
+  }
+ ]
+}

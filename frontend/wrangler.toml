@@ -1,0 +1,15 @@
+# Cloudflare Pages project config for the static dashboard + Pages Functions.
+# Deploy from this directory (so ./functions is picked up):
+#   npm run build && npx wrangler pages deploy
+name = "backlink-intelligence"
+pages_build_output_dir = "out"
+compatibility_date = "2026-12-01"
+
+# Secrets (set with `npx wrangler pages secret put <NAME>` or in the dashboard):
+#   SESSION_SECRET        >= 32 random chars (e.g. `openssl rand -hex 32`)
+#   ADMIN_PASSWORD_HASH   "sha256:<hex>"  (printf '%s' 'pw' | shasum -a 256)
+#
+# Optional durable login rate limiting:
+# [[kv_namespaces]]
+# binding = "RATE_LIMIT_KV"
+# id = "<kv-namespace-id>"

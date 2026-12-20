@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+build/
+dist/
+
+# Secrets & private data - never commit
+.env
+.env.*
+!.env.example
+data/*.sqlite3*
+data/private/
+imports/*
+!imports/README.md
+frontend/.dev.vars
+
+# Node / frontend
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/public/data/
+frontend/public/reports/
+frontend/test-results/
+frontend/playwright-report/
+frontend/.wrangler/
+
+# OS
+.DS_Store

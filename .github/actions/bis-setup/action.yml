@@ -1,0 +1,29 @@
+name: bis-setup
+description: Install the engine and restore the intelligence database (cache, falling back to the committed snapshot).
+inputs:
+  python-version:
+    default: "3.12"
+    description: Python version
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: ${{ inputs.python-version }}
+        cache: pip
+    - name: Install engine
+      shell: bash
+      run: pip install -e .
+    - name: Restore intelligence database
+      uses: actions/cache/restore@v4
+      with:
+        path: data/bis.sqlite3
+        key: bis-db-${{ github.run_id }}
+        restore-keys: bis-db-
+    - name: Hydrate from committed snapshot if the cache was evicted
+      shell: bash
+      run: |
+        if [ ! -f data/bis.sqlite3 ]; then
+          echo "::notice::No cached database - rebuilding from data/public/live snapshot (private imports must be re-imported)."
+          bis init && bis --json hydrate
+        fi

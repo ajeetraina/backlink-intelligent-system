@@ -1,0 +1,331 @@
+[
+  {
+    "agent": "backlink_discovery",
+    "label": "Backlink Discovery",
+    "status": "success",
+    "last_run": "2026-12-18T00:00:00.000Z",
+    "duration_s": 12.5,
+    "data_sources": [
+      "sitemap"
+    ],
+    "findings": 5,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": [
+      {
+        "started_at": "2026-12-18T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 10,
+        "findings": 4
+      },
+      {
+        "started_at": "2026-12-17T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 11,
+        "findings": 5
+      },
+      {
+        "started_at": "2026-12-16T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 12,
+        "findings": 6
+      }
+    ]
+  },
+  {
+    "agent": "competitor_intelligence",
+    "label": "Competitor Intelligence",
+    "status": "success",
+    "last_run": "2026-12-18T00:00:00.000Z",
+    "duration_s": 15.5,
+    "data_sources": [
+      "sitemap",
+      "html"
+    ],
+    "findings": 6,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": [
+      {
+        "started_at": "2026-12-18T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 10,
+        "findings": 4
+      },
+      {
+        "started_at": "2026-12-17T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 11,
+        "findings": 5
+      },
+      {
+        "started_at": "2026-12-16T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 12,
+        "findings": 6
+      }
+    ]
+  },
+  {
+    "agent": "domain_authority",
+    "label": "Domain Authority Intelligence",
+    "status": "success",
+    "last_run": "2026-12-18T00:00:00.000Z",
+    "duration_s": 18.5,
+    "data_sources": [
+      "sitemap",
+      "html",
+      "wayback"
+    ],
+    "findings": 7,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": [
+      {
+        "started_at": "2026-12-18T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 10,
+        "findings": 4
+      },
+      {
+        "started_at": "2026-12-17T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 11,
+        "findings": 5
+      },
+      {
+        "started_at": "2026-12-16T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 12,
+        "findings": 6
+      }
+    ]
+  },
+  {
+    "agent": "backlink_forensics",
+    "label": "Backlink Forensics",
+    "status": "partial",
+    "last_run": "2026-12-18T00:00:00.000Z",
+    "duration_s": 21.5,
+    "data_sources": [
+      "sitemap"
+    ],
+    "findings": 8,
+    "errors": [
+      "RDAP rate limited for 2 domains (will retry)"
+    ],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": [
+      {
+        "started_at": "2026-12-18T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 10,
+        "findings": 4
+      },
+      {
+        "started_at": "2026-12-17T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 11,
+        "findings": 5
+      },
+      {
+        "started_at": "2026-12-16T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 12,
+        "findings": 6
+      }
+    ]
+  },
+  {
+    "agent": "link_quality",
+    "label": "Link Quality & Spam Detection",
+    "status": "success",
+    "last_run": "2026-12-18T00:00:00.000Z",
+    "duration_s": 24.5,
+    "data_sources": [
+      "sitemap",
+      "html"
+    ],
+    "findings": 9,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": [
+      {
+        "started_at": "2026-12-18T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 10,
+        "findings": 4
+      },
+      {
+        "started_at": "2026-12-17T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 11,
+        "findings": 5
+      },
+      {
+        "started_at": "2026-12-16T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 12,
+        "findings": 6
+      }
+    ]
+  },
+  {
+    "agent": "opportunity",
+    "label": "Backlink Opportunity",
+    "status": "success",
+    "last_run": "2026-12-18T00:00:00.000Z",
+    "duration_s": 27.5,
+    "data_sources": [
+      "sitemap",
+      "html",
+      "wayback"
+    ],
+    "findings": 10,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": [
+      {
+        "started_at": "2026-12-18T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 10,
+        "findings": 4
+      },
+      {
+        "started_at": "2026-12-17T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 11,
+        "findings": 5
+      },
+      {
+        "started_at": "2026-12-16T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 12,
+        "findings": 6
+      }
+    ]
+  },
+  {
+    "agent": "content_gap",
+    "label": "Content Gap",
+    "status": "success",
+    "last_run": "2026-12-18T00:00:00.000Z",
+    "duration_s": 30.5,
+    "data_sources": [
+      "sitemap"
+    ],
+    "findings": 11,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": [
+      {
+        "started_at": "2026-12-18T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 10,
+        "findings": 4
+      },
+      {
+        "started_at": "2026-12-17T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 11,
+        "findings": 5
+      },
+      {
+        "started_at": "2026-12-16T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 12,
+        "findings": 6
+      }
+    ]
+  },
+  {
+    "agent": "outreach",
+    "label": "Outreach",
+    "status": "skipped",
+    "last_run": "2026-12-18T00:00:00.000Z",
+    "duration_s": 33.5,
+    "data_sources": [
+      "sitemap",
+      "html"
+    ],
+    "findings": 12,
+    "errors": [],
+    "model": "openai/gpt-5-mini",
+    "tokens": {
+      "input": 1200,
+      "output": 800
+    },
+    "estimated_cost_usd": 0.002,
+    "history": [
+      {
+        "started_at": "2026-12-18T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 10,
+        "findings": 4
+      },
+      {
+        "started_at": "2026-12-17T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 11,
+        "findings": 5
+      },
+      {
+        "started_at": "2026-12-16T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 12,
+        "findings": 6
+      }
+    ]
+  },
+  {
+    "agent": "reporting_validation",
+    "label": "Reporting & Validation",
+    "status": "success",
+    "last_run": "2026-12-18T00:00:00.000Z",
+    "duration_s": 36.5,
+    "data_sources": [
+      "sitemap",
+      "html",
+      "wayback"
+    ],
+    "findings": 13,
+    "errors": [],
+    "model": null,
+    "tokens": null,
+    "estimated_cost_usd": null,
+    "history": [
+      {
+        "started_at": "2026-12-18T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 10,
+        "findings": 4
+      },
+      {
+        "started_at": "2026-12-17T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 11,
+        "findings": 5
+      },
+      {
+        "started_at": "2026-12-16T00:00:00.000Z",
+        "status": "success",
+        "duration_s": 12,
+        "findings": 6
+      }
+    ]
+  }
+]

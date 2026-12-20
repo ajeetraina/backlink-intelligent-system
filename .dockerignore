@@ -1,0 +1,14 @@
+.git
+.venv
+**/__pycache__
+**/node_modules
+frontend/.next
+frontend/out
+frontend/public/data
+frontend/test-results
+.env
+.env.*
+data/*.sqlite3*
+data/private
+imports
+tests

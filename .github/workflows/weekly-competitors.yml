@@ -1,0 +1,25 @@
+name: Weekly competitor analysis
+on:
+  schedule:
+    - cron: "0 4 * * 1"   # Monday 09:30 IST
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bis-data
+  cancel-in-progress: false
+jobs:
+  competitors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      TELEMETRY_ENABLED: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/bis-setup
+      - run: bis --json run weekly --only competitors snapshot export | tee run-summary.json
+      - uses: ./.github/actions/bis-persist
+        with:
+          message: "data: weekly competitor analysis ${{ github.run_id }}"

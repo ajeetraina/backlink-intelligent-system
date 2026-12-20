@@ -1,0 +1,2594 @@
+{
+ "websites": {
+  "collabnix": {
+   "competitors": [
+    {
+     "domain": "kodekloud.com",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    },
+    {
+     "domain": "spacelift.io",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    },
+    {
+     "domain": "devopscube.com",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    },
+    {
+     "domain": "thenewstack.io",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    }
+   ],
+   "gap": [
+    {
+     "referring_domain": "container-gap-2.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": true,
+      "spacelift.io": false,
+      "devopscube.com": true,
+      "thenewstack.io": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://container-gap-2.example/article-39",
+      "https://container-gap-2.example/article-7"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "code-review-gap-3.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": true,
+      "spacelift.io": false,
+      "devopscube.com": true,
+      "thenewstack.io": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://code-review-gap-3.example/article-15",
+      "https://code-review-gap-3.example/article-59"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "container-gap-1.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": true,
+      "spacelift.io": true,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://container-gap-1.example/article-86",
+      "https://container-gap-1.example/article-2"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "devops-gap-4.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": true,
+      "spacelift.io": true,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://devops-gap-4.example/article-79",
+      "https://devops-gap-4.example/article-8"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "devops-gap-5.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": true,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": true
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://devops-gap-5.example/article-14",
+      "https://devops-gap-5.example/article-92"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "k8s-notes-gap-6.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": true,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": true
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://k8s-notes-gap-6.example/article-65",
+      "https://k8s-notes-gap-6.example/article-91"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "k8s-notes-gap-7.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": true,
+      "spacelift.io": true,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://k8s-notes-gap-7.example/article-81",
+      "https://k8s-notes-gap-7.example/article-92"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "k8s-notes-gap-8.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": true,
+      "spacelift.io": true,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://k8s-notes-gap-8.example/article-27",
+      "https://k8s-notes-gap-8.example/article-54"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "cloud-lab-gap-0.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": true,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://cloud-lab-gap-0.example/article-4"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "platform-eng-gap-1.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": true,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://platform-eng-gap-1.example/article-34"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "code-review-gap-4.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": true,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://code-review-gap-4.example/article-48"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "code-review-gap-5.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": true,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://code-review-gap-5.example/article-65"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "platform-eng-gap-6.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": true,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://platform-eng-gap-6.example/article-7"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "cloud-lab-gap-7.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": true,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://cloud-lab-gap-7.example/article-39"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "platform-eng-gap-8.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": true,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://platform-eng-gap-8.example/article-1"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "k8s-notes-gap-9.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": true,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://k8s-notes-gap-9.example/article-31"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "k8s-notes-gap-0.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": true,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://k8s-notes-gap-0.example/article-20"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "platform-eng-gap-9.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": true,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://platform-eng-gap-9.example/article-94"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "devops-gap-0.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": true,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://devops-gap-0.example/article-57"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "cloud-lab-gap-2.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": true,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://cloud-lab-gap-2.example/article-11"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "cloud-lab-gap-3.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": true,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://cloud-lab-gap-3.example/article-52"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "container-gap-5.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": true,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://container-gap-5.example/article-5"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "cloud-lab-gap-6.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": true,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://cloud-lab-gap-6.example/article-74"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "code-review-gap-9.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": true,
+      "devopscube.com": false,
+      "thenewstack.io": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://code-review-gap-9.example/article-88"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "platform-eng-gap-0.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://platform-eng-gap-0.example/article-51"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "cloud-lab-gap-1.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://cloud-lab-gap-1.example/article-64"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "code-review-gap-2.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://code-review-gap-2.example/article-89"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "platform-eng-gap-3.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://platform-eng-gap-3.example/article-54"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "container-gap-4.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://container-gap-4.example/article-65"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "code-review-gap-7.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://code-review-gap-7.example/article-68"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "code-review-gap-8.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://code-review-gap-8.example/article-28"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "container-gap-9.example",
+     "links_to": {
+      "collabnix.com": false,
+      "kodekloud.com": false,
+      "spacelift.io": false,
+      "devopscube.com": false,
+      "thenewstack.io": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://container-gap-9.example/article-5"
+     ],
+     "relevance_observed": false
+    }
+   ],
+   "top_assets": [
+    {
+     "url": "https://thenewstack.io/guide/complete-guide",
+     "competitor": "thenewstack.io",
+     "referring_domains": 8,
+     "asset_type": "guide"
+    },
+    {
+     "url": "https://devopscube.com/research/annual-study",
+     "competitor": "devopscube.com",
+     "referring_domains": 6,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://kodekloud.com/",
+     "competitor": "kodekloud.com",
+     "referring_domains": 6,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://kodekloud.com/statistics-report",
+     "competitor": "kodekloud.com",
+     "referring_domains": 5,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://kodekloud.com/research/annual-study",
+     "competitor": "kodekloud.com",
+     "referring_domains": 5,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://spacelift.io/guide/complete-guide",
+     "competitor": "spacelift.io",
+     "referring_domains": 5,
+     "asset_type": "guide"
+    },
+    {
+     "url": "https://spacelift.io/tools/calculator",
+     "competitor": "spacelift.io",
+     "referring_domains": 5,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://devopscube.com/statistics-report",
+     "competitor": "devopscube.com",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://spacelift.io/research/annual-study",
+     "competitor": "spacelift.io",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://devopscube.com/guide/complete-guide",
+     "competitor": "devopscube.com",
+     "referring_domains": 3,
+     "asset_type": "guide"
+    },
+    {
+     "url": "https://devopscube.com/tools/calculator",
+     "competitor": "devopscube.com",
+     "referring_domains": 3,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://thenewstack.io/",
+     "competitor": "thenewstack.io",
+     "referring_domains": 3,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://thenewstack.io/research/annual-study",
+     "competitor": "thenewstack.io",
+     "referring_domains": 3,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://thenewstack.io/tools/calculator",
+     "competitor": "thenewstack.io",
+     "referring_domains": 3,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://devopscube.com/",
+     "competitor": "devopscube.com",
+     "referring_domains": 2,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://spacelift.io/",
+     "competitor": "spacelift.io",
+     "referring_domains": 2,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://spacelift.io/statistics-report",
+     "competitor": "spacelift.io",
+     "referring_domains": 2,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://kodekloud.com/tools/calculator",
+     "competitor": "kodekloud.com",
+     "referring_domains": 1,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://kodekloud.com/guide/complete-guide",
+     "competitor": "kodekloud.com",
+     "referring_domains": 1,
+     "asset_type": "guide"
+    },
+    {
+     "url": "https://thenewstack.io/statistics-report",
+     "competitor": "thenewstack.io",
+     "referring_domains": 1,
+     "asset_type": "statistics"
+    }
+   ],
+   "matrix_domains": [
+    "collabnix.com",
+    "kodekloud.com",
+    "spacelift.io",
+    "devopscube.com",
+    "thenewstack.io"
+   ],
+   "notes": []
+  },
+  "healthanswerhub": {
+   "competitors": [
+    {
+     "domain": "medlineplus.gov",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    },
+    {
+     "domain": "healthline.com",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    },
+    {
+     "domain": "webmd.com",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    },
+    {
+     "domain": "mayoclinic.org",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    }
+   ],
+   "gap": [
+    {
+     "referring_domain": "symptoms-gap-0.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": true,
+      "webmd.com": true,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://symptoms-gap-0.example/article-92",
+      "https://symptoms-gap-0.example/article-72"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "fitness-gap-1.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": true,
+      "healthline.com": true,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://fitness-gap-1.example/article-45",
+      "https://fitness-gap-1.example/article-91"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "clinic-gap-5.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": true,
+      "webmd.com": false,
+      "mayoclinic.org": true
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://clinic-gap-5.example/article-35",
+      "https://clinic-gap-5.example/article-88"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "family-health-gap-6.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": true,
+      "webmd.com": false,
+      "mayoclinic.org": true
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://family-health-gap-6.example/article-19",
+      "https://family-health-gap-6.example/article-74"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "fitness-gap-7.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": true,
+      "webmd.com": false,
+      "mayoclinic.org": true
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://fitness-gap-7.example/article-38",
+      "https://fitness-gap-7.example/article-3"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "clinic-gap-4.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": true,
+      "healthline.com": false,
+      "webmd.com": true,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://clinic-gap-4.example/article-82",
+      "https://clinic-gap-4.example/article-80"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "clinic-gap-6.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": true,
+      "healthline.com": false,
+      "webmd.com": true,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://clinic-gap-6.example/article-69",
+      "https://clinic-gap-6.example/article-48"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "nutrition-gap-2.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": true,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://nutrition-gap-2.example/article-98"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "care-gap-3.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": true,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://care-gap-3.example/article-72"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "family-health-gap-4.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": true,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://family-health-gap-4.example/article-31"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "wellness-gap-8.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": true,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://wellness-gap-8.example/article-79"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "clinic-gap-9.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": true,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://clinic-gap-9.example/article-21"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "nutrition-gap-0.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://nutrition-gap-0.example/article-75"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "symptoms-gap-1.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://symptoms-gap-1.example/article-93"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "family-health-gap-2.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://family-health-gap-2.example/article-62"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "symptoms-gap-3.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://symptoms-gap-3.example/article-81"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "nutrition-gap-4.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://nutrition-gap-4.example/article-49"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "care-gap-8.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://care-gap-8.example/article-54"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "symptoms-gap-9.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://symptoms-gap-9.example/article-89"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "fitness-gap-0.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": true,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://fitness-gap-0.example/article-21"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "clinic-gap-2.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": true,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://clinic-gap-2.example/article-67"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "family-health-gap-3.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": true,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://family-health-gap-3.example/article-11"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "care-gap-5.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": true,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://care-gap-5.example/article-17"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "care-gap-7.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": true,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://care-gap-7.example/article-83"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "family-health-gap-8.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": true,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://family-health-gap-8.example/article-75"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "wellness-gap-9.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": true,
+      "healthline.com": false,
+      "webmd.com": false,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://wellness-gap-9.example/article-85"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "clinic-gap-1.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": true,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://clinic-gap-1.example/article-71"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "wellness-gap-2.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": true,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://wellness-gap-2.example/article-50"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "wellness-gap-3.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": true,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://wellness-gap-3.example/article-98"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "family-health-gap-5.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": true,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://family-health-gap-5.example/article-17"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "nutrition-gap-7.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": true,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://nutrition-gap-7.example/article-47"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "nutrition-gap-8.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": true,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://nutrition-gap-8.example/article-78"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "family-health-gap-9.example",
+     "links_to": {
+      "healthanswerhub.com": false,
+      "medlineplus.gov": false,
+      "healthline.com": false,
+      "webmd.com": true,
+      "mayoclinic.org": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://family-health-gap-9.example/article-65"
+     ],
+     "relevance_observed": false
+    }
+   ],
+   "top_assets": [
+    {
+     "url": "https://healthline.com/guide/complete-guide",
+     "competitor": "healthline.com",
+     "referring_domains": 7,
+     "asset_type": "guide"
+    },
+    {
+     "url": "https://healthline.com/statistics-report",
+     "competitor": "healthline.com",
+     "referring_domains": 6,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://medlineplus.gov/statistics-report",
+     "competitor": "medlineplus.gov",
+     "referring_domains": 6,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://mayoclinic.org/",
+     "competitor": "mayoclinic.org",
+     "referring_domains": 5,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://mayoclinic.org/tools/calculator",
+     "competitor": "mayoclinic.org",
+     "referring_domains": 5,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://webmd.com/",
+     "competitor": "webmd.com",
+     "referring_domains": 5,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://mayoclinic.org/research/annual-study",
+     "competitor": "mayoclinic.org",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://medlineplus.gov/research/annual-study",
+     "competitor": "medlineplus.gov",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://medlineplus.gov/tools/calculator",
+     "competitor": "medlineplus.gov",
+     "referring_domains": 4,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://webmd.com/statistics-report",
+     "competitor": "webmd.com",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://webmd.com/research/annual-study",
+     "competitor": "webmd.com",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://healthline.com/",
+     "competitor": "healthline.com",
+     "referring_domains": 3,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://mayoclinic.org/statistics-report",
+     "competitor": "mayoclinic.org",
+     "referring_domains": 3,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://webmd.com/guide/complete-guide",
+     "competitor": "webmd.com",
+     "referring_domains": 3,
+     "asset_type": "guide"
+    },
+    {
+     "url": "https://medlineplus.gov/guide/complete-guide",
+     "competitor": "medlineplus.gov",
+     "referring_domains": 2,
+     "asset_type": "guide"
+    },
+    {
+     "url": "https://medlineplus.gov/",
+     "competitor": "medlineplus.gov",
+     "referring_domains": 2,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://webmd.com/tools/calculator",
+     "competitor": "webmd.com",
+     "referring_domains": 2,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://healthline.com/research/annual-study",
+     "competitor": "healthline.com",
+     "referring_domains": 1,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://healthline.com/tools/calculator",
+     "competitor": "healthline.com",
+     "referring_domains": 1,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://mayoclinic.org/guide/complete-guide",
+     "competitor": "mayoclinic.org",
+     "referring_domains": 1,
+     "asset_type": "guide"
+    }
+   ],
+   "matrix_domains": [
+    "healthanswerhub.com",
+    "medlineplus.gov",
+    "healthline.com",
+    "webmd.com",
+    "mayoclinic.org"
+   ],
+   "notes": []
+  },
+  "indiahealthinfo": {
+   "competitors": [
+    {
+     "domain": "medicaltourism.com",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    },
+    {
+     "domain": "placidway.com",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 7
+    },
+    {
+     "domain": "medigence.com",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    }
+   ],
+   "gap": [
+    {
+     "referring_domain": "surgery-info-gap-1.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": true,
+      "placidway.com": true,
+      "medigence.com": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://surgery-info-gap-1.example/article-98",
+      "https://surgery-info-gap-1.example/article-89"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "medtravel-gap-3.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": true,
+      "placidway.com": true,
+      "medigence.com": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://medtravel-gap-3.example/article-82",
+      "https://medtravel-gap-3.example/article-58"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "visa-help-gap-5.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": true,
+      "placidway.com": true,
+      "medigence.com": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://visa-help-gap-5.example/article-14",
+      "https://visa-help-gap-5.example/article-96"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "visa-help-gap-6.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": true,
+      "placidway.com": false,
+      "medigence.com": true
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://visa-help-gap-6.example/article-22",
+      "https://visa-help-gap-6.example/article-49"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "care-abroad-gap-8.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": true,
+      "placidway.com": true,
+      "medigence.com": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://care-abroad-gap-8.example/article-33",
+      "https://care-abroad-gap-8.example/article-28"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "care-abroad-gap-9.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": true,
+      "placidway.com": false,
+      "medigence.com": true
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://care-abroad-gap-9.example/article-25",
+      "https://care-abroad-gap-9.example/article-33"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "care-abroad-gap-2.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": true,
+      "medigence.com": true
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://care-abroad-gap-2.example/article-29",
+      "https://care-abroad-gap-2.example/article-51"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "visa-help-journal-25.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": true,
+      "medigence.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 60.3,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://visa-help-journal-25.example/article-64"
+     ],
+     "relevance_observed": true
+    },
+    {
+     "referring_domain": "visa-help-gap-0.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": true,
+      "placidway.com": false,
+      "medigence.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://visa-help-gap-0.example/article-58"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "surgery-info-gap-2.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": true,
+      "placidway.com": false,
+      "medigence.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://surgery-info-gap-2.example/article-44"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "medtravel-gap-4.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": true,
+      "placidway.com": false,
+      "medigence.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://medtravel-gap-4.example/article-67"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "medtravel-gap-7.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": true,
+      "placidway.com": false,
+      "medigence.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://medtravel-gap-7.example/article-92"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "care-abroad-gap-0.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": false,
+      "medigence.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://care-abroad-gap-0.example/article-46"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "visa-help-gap-1.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": false,
+      "medigence.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://visa-help-gap-1.example/article-79"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "care-abroad-gap-3.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": false,
+      "medigence.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://care-abroad-gap-3.example/article-31"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "surgery-info-gap-4.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": false,
+      "medigence.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://surgery-info-gap-4.example/article-90"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "surgery-info-gap-5.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": false,
+      "medigence.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://surgery-info-gap-5.example/article-86"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "surgery-info-gap-7.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": false,
+      "medigence.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://surgery-info-gap-7.example/article-88"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "surgery-info-gap-8.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": false,
+      "medigence.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://surgery-info-gap-8.example/article-7"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "surgery-info-gap-0.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": true,
+      "medigence.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://surgery-info-gap-0.example/article-50"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "visa-help-gap-4.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": true,
+      "medigence.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://visa-help-gap-4.example/article-53"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "surgery-info-gap-6.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": true,
+      "medigence.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://surgery-info-gap-6.example/article-90"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "care-abroad-gap-7.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": true,
+      "medigence.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://care-abroad-gap-7.example/article-41"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "hospital-guide-gap-9.example",
+     "links_to": {
+      "indiahealthinfo.com": false,
+      "medicaltourism.com": false,
+      "placidway.com": true,
+      "medigence.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://hospital-guide-gap-9.example/article-80"
+     ],
+     "relevance_observed": false
+    }
+   ],
+   "top_assets": [
+    {
+     "url": "https://placidway.com/research/annual-study",
+     "competitor": "placidway.com",
+     "referring_domains": 7,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://medicaltourism.com/",
+     "competitor": "medicaltourism.com",
+     "referring_domains": 5,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://medigence.com/research/annual-study",
+     "competitor": "medigence.com",
+     "referring_domains": 5,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://placidway.com/tools/calculator",
+     "competitor": "placidway.com",
+     "referring_domains": 5,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://medicaltourism.com/research/annual-study",
+     "competitor": "medicaltourism.com",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://medicaltourism.com/guide/complete-guide",
+     "competitor": "medicaltourism.com",
+     "referring_domains": 4,
+     "asset_type": "guide"
+    },
+    {
+     "url": "https://medicaltourism.com/statistics-report",
+     "competitor": "medicaltourism.com",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://medigence.com/guide/complete-guide",
+     "competitor": "medigence.com",
+     "referring_domains": 4,
+     "asset_type": "guide"
+    },
+    {
+     "url": "https://medigence.com/statistics-report",
+     "competitor": "medigence.com",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://medigence.com/",
+     "competitor": "medigence.com",
+     "referring_domains": 3,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://placidway.com/",
+     "competitor": "placidway.com",
+     "referring_domains": 3,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://medigence.com/tools/calculator",
+     "competitor": "medigence.com",
+     "referring_domains": 2,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://placidway.com/statistics-report",
+     "competitor": "placidway.com",
+     "referring_domains": 2,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://medicaltourism.com/tools/calculator",
+     "competitor": "medicaltourism.com",
+     "referring_domains": 1,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://placidway.com/guide/complete-guide",
+     "competitor": "placidway.com",
+     "referring_domains": 1,
+     "asset_type": "guide"
+    }
+   ],
+   "matrix_domains": [
+    "indiahealthinfo.com",
+    "medicaltourism.com",
+    "placidway.com",
+    "medigence.com"
+   ],
+   "notes": []
+  },
+  "wayhours": {
+   "competitors": [
+    {
+     "domain": "wikivoyage.org",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    },
+    {
+     "domain": "atlasobscura.com",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    },
+    {
+     "domain": "lonelyplanet.com",
+     "source": "configured",
+     "known_referring_domains": 18,
+     "overlap_with_site": 8
+    }
+   ],
+   "gap": [
+    {
+     "referring_domain": "backpack-gap-1.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": true,
+      "atlasobscura.com": true,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://backpack-gap-1.example/article-82",
+      "https://backpack-gap-1.example/article-96"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "backpack-gap-4.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": true,
+      "atlasobscura.com": true,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://backpack-gap-4.example/article-9",
+      "https://backpack-gap-4.example/article-49"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "backpack-gap-6.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": true,
+      "atlasobscura.com": true,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://backpack-gap-6.example/article-99",
+      "https://backpack-gap-6.example/article-38"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "backpack-gap-9.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": true,
+      "lonelyplanet.com": true
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://backpack-gap-9.example/article-4",
+      "https://backpack-gap-9.example/article-65"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "explore-gap-7.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": true,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": true
+     },
+     "competitor_count": 2,
+     "relevance": 60,
+     "evidence_quality": "medium",
+     "priority": "medium",
+     "evidence_urls": [
+      "https://explore-gap-7.example/article-48",
+      "https://explore-gap-7.example/article-16"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "city-guide-gap-0.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": true,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://city-guide-gap-0.example/article-45"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "itinerary-gap-2.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": true,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://itinerary-gap-2.example/article-82"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "itinerary-gap-3.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": true,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://itinerary-gap-3.example/article-37"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "backpack-gap-5.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": true,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://backpack-gap-5.example/article-65"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "itinerary-gap-7.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": true,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://itinerary-gap-7.example/article-88"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "trip-notes-gap-8.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": true,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://trip-notes-gap-8.example/article-51"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "trip-notes-gap-0.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://trip-notes-gap-0.example/article-50"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "explore-gap-1.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://explore-gap-1.example/article-15"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "city-guide-gap-2.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://city-guide-gap-2.example/article-41"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "backpack-gap-3.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://backpack-gap-3.example/article-53"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "itinerary-gap-4.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://itinerary-gap-4.example/article-31"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "city-guide-gap-5.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://city-guide-gap-5.example/article-39"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "city-guide-gap-6.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://city-guide-gap-6.example/article-39"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "wander-gap-8.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": false,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": true
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://wander-gap-8.example/article-26"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "backpack-gap-0.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": true,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://backpack-gap-0.example/article-72"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "wander-gap-2.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": true,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://wander-gap-2.example/article-5"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "trip-notes-gap-3.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": true,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://trip-notes-gap-3.example/article-39"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "itinerary-gap-5.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": true,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://itinerary-gap-5.example/article-55"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "backpack-gap-8.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": true,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://backpack-gap-8.example/article-68"
+     ],
+     "relevance_observed": false
+    },
+    {
+     "referring_domain": "trip-notes-gap-9.example",
+     "links_to": {
+      "wayhours.com": false,
+      "wikivoyage.org": true,
+      "atlasobscura.com": false,
+      "lonelyplanet.com": false
+     },
+     "competitor_count": 1,
+     "relevance": 45,
+     "evidence_quality": "low",
+     "priority": "low",
+     "evidence_urls": [
+      "https://trip-notes-gap-9.example/article-27"
+     ],
+     "relevance_observed": false
+    }
+   ],
+   "top_assets": [
+    {
+     "url": "https://lonelyplanet.com/",
+     "competitor": "lonelyplanet.com",
+     "referring_domains": 8,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://atlasobscura.com/research/annual-study",
+     "competitor": "atlasobscura.com",
+     "referring_domains": 5,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://atlasobscura.com/statistics-report",
+     "competitor": "atlasobscura.com",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://atlasobscura.com/",
+     "competitor": "atlasobscura.com",
+     "referring_domains": 4,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://lonelyplanet.com/statistics-report",
+     "competitor": "lonelyplanet.com",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://wikivoyage.org/statistics-report",
+     "competitor": "wikivoyage.org",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://wikivoyage.org/",
+     "competitor": "wikivoyage.org",
+     "referring_domains": 4,
+     "asset_type": "homepage"
+    },
+    {
+     "url": "https://wikivoyage.org/research/annual-study",
+     "competitor": "wikivoyage.org",
+     "referring_domains": 4,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://atlasobscura.com/tools/calculator",
+     "competitor": "atlasobscura.com",
+     "referring_domains": 3,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://lonelyplanet.com/research/annual-study",
+     "competitor": "lonelyplanet.com",
+     "referring_domains": 3,
+     "asset_type": "statistics"
+    },
+    {
+     "url": "https://lonelyplanet.com/tools/calculator",
+     "competitor": "lonelyplanet.com",
+     "referring_domains": 3,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://wikivoyage.org/tools/calculator",
+     "competitor": "wikivoyage.org",
+     "referring_domains": 3,
+     "asset_type": "calculator"
+    },
+    {
+     "url": "https://wikivoyage.org/guide/complete-guide",
+     "competitor": "wikivoyage.org",
+     "referring_domains": 3,
+     "asset_type": "guide"
+    },
+    {
+     "url": "https://atlasobscura.com/guide/complete-guide",
+     "competitor": "atlasobscura.com",
+     "referring_domains": 2,
+     "asset_type": "guide"
+    }
+   ],
+   "matrix_domains": [
+    "wayhours.com",
+    "wikivoyage.org",
+    "atlasobscura.com",
+    "lonelyplanet.com"
+   ],
+   "notes": []
+  }
+ }
+}

@@ -1,0 +1,17 @@
+# Seed URLs the Opportunity Agent inspects (fetched politely, robots.txt respected).
+# Only add pages you believe are legitimate, editorially curated resources.
+# The agent verifies each page and records evidence; it never assumes a link will be given.
+healthanswerhub:
+  resource_pages: []
+  search_terms: ["health resources", "patient education links"]
+indiahealthinfo:
+  resource_pages: []
+  search_terms: ["medical travel resources", "india hospitals list"]
+wayhours:
+  resource_pages: []
+  search_terms: ["travel resources", "travel planning tools"]
+collabnix:
+  resource_pages:
+    - https://github.com/veggiemonk/awesome-docker
+    - https://github.com/ramitsurana/awesome-kubernetes
+  search_terms: ["awesome docker", "kubernetes learning resources"]

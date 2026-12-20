@@ -1,0 +1,71 @@
+# Monitored websites. Edit this file (or use `bis website add/remove`, or the admin API)
+# to add, remove or configure sites - no source-code change is needed.
+# Each site has independent competitors, keywords, categories and brand terms.
+# Optional per-site keys: github_queries (README mention search), owned_urls (self-owned profiles
+# excluded from backlinks), key_pages, ymyl (enables medical/financial content safeguards).
+websites:
+  - id: healthanswerhub
+    domain: healthanswerhub.com
+    name: HealthAnswerHub
+    category: health_information
+    description: Consumer health questions and answers.
+    ymyl: true            # "Your Money or Your Life" - enables medical content safeguards
+    brand_terms: ["HealthAnswerHub", "Health Answer Hub", "healthanswerhub.com"]
+    keywords: [symptoms, health questions, medical conditions, wellness, nutrition]
+    topics: [health, medicine, symptoms, disease, wellness, nutrition, fitness, medical]
+    competitors:
+      - medlineplus.gov
+      - healthline.com
+      - webmd.com
+      - mayoclinic.org
+    key_pages:
+      - https://healthanswerhub.com/
+  - id: indiahealthinfo
+    domain: indiahealthinfo.com
+    name: IndiaHealthInfo
+    category: medical_travel
+    description: Medical travel and healthcare information for India.
+    ymyl: true
+    brand_terms: ["IndiaHealthInfo", "India Health Info", "indiahealthinfo.com"]
+    keywords: [medical tourism india, hospitals in india, treatment cost india, medical visa]
+    topics: [medical tourism, hospital, treatment, surgery, india, healthcare, medical travel, visa]
+    competitors:
+      - medicaltourism.com
+      - placidway.com
+      - medigence.com
+    key_pages:
+      - https://indiahealthinfo.com/
+  - id: wayhours
+    domain: wayhours.com
+    name: WayHours
+    category: travel_discovery
+    description: Travel discovery and destination guides.
+    ymyl: false
+    brand_terms: ["WayHours", "Way Hours", "wayhours.com"]
+    keywords: [travel guide, destinations, itinerary, things to do, opening hours]
+    topics: [travel, destination, itinerary, tourism, trip, guide, hotel, attractions]
+    competitors:
+      - wikivoyage.org
+      - atlasobscura.com
+      - lonelyplanet.com
+    key_pages:
+      - https://wayhours.com/
+  - id: collabnix
+    domain: collabnix.com
+    name: Collabnix
+    category: developer_education
+    description: Docker, Kubernetes, AI and cloud-native developer community and tutorials.
+    ymyl: false
+    brand_terms: ["Collabnix", "collabnix.com"]
+    keywords: [docker tutorial, kubernetes, docker compose, cloud native, ai agents, mcp]
+    topics: [docker, kubernetes, container, devops, cloud, cloud-native, ai, llm, developer, tutorial]
+    competitors:
+      - kodekloud.com
+      - spacelift.io
+      - devopscube.com
+      - thenewstack.io
+    key_pages:
+      - https://collabnix.com/
+    github_queries: ["collabnix"]
+    # Self-owned properties: links from these are not counted as backlinks or opportunities
+    owned_urls: ["https://github.com/collabnix/", "https://github.com/ajeetraina/"]

@@ -1,0 +1,15 @@
+{
+ "snapshots": [
+  {
+   "domain": "collabnix.com",
+   "website_id": "collabnix",
+   "metric": "bis",
+   "value": 83.6,
+   "as_of": "2026-12-19",
+   "source": "Backlink Intelligence Score (internal)",
+   "provenance": "inferred",
+   "is_demo": false
+  }
+ ],
+ "alerts": []
+}

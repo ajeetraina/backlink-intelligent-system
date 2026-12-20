@@ -1,0 +1,5157 @@
+{
+ "investigations": [
+  {
+   "id": "9bc34ba7f973b73d",
+   "subject_domain": "healthanswerhub.com",
+   "website_id": "healthanswerhub",
+   "generated_at": "2026-12-19T06:47:08Z",
+   "assessment": "some_indicators_review_recommended",
+   "overall_confidence": "low",
+   "summary": "1 indicator(s) in 1 signal family(ies). Single-family indicators are not conclusive; manual review recommended.",
+   "findings": [
+    {
+     "id": "123ec9c7c5321471",
+     "signal": "unnatural_anchor_distribution",
+     "title": "Exact-match anchors 31%, branded/URL anchors 41%",
+     "description": "Natural profiles are usually dominated by branded, URL and generic anchors.",
+     "confidence": "low",
+     "severity": "medium",
+     "provenance": "observed",
+     "evidence": [
+      {
+       "description": "branded: 20",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "exact_match: 30",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "partial_match: 0",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "generic: 27",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "url: 20",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "empty: 0",
+       "url": null,
+       "observed_at": null
+      }
+     ],
+     "alternative_explanations": [
+      "A site whose brand name is itself a keyword",
+      "Small sample of links"
+     ],
+     "limitations": [
+      "Based on 97 links with known anchors; keyword list from site configuration."
+     ]
+    }
+   ],
+   "graph": {
+    "nodes": [
+     {
+      "id": "healthanswerhub.com",
+      "label": "healthanswerhub.com",
+      "kind": "subject",
+      "flagged": false
+     },
+     {
+      "id": "care-daily-18.example",
+      "label": "care-daily-18.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-hub-17.example",
+      "label": "care-hub-17.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-hub-27.example",
+      "label": "care-hub-27.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-hub-39.example",
+      "label": "care-hub-39.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-journal-22.example",
+      "label": "care-journal-22.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-journal-42.example",
+      "label": "care-journal-42.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-lab-32.example",
+      "label": "care-lab-32.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "clinic-hub-24.example",
+      "label": "clinic-hub-24.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "clinic-hub-30.example",
+      "label": "clinic-hub-30.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "clinic-hub-7.example",
+      "label": "clinic-hub-7.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "clinic-journal-40.example",
+      "label": "clinic-journal-40.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "clinic-lab-41.example",
+      "label": "clinic-lab-41.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "family-health-hub-29.example",
+      "label": "family-health-hub-29.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "family-health-journal-16.example",
+      "label": "family-health-journal-16.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "family-health-journal-26.example",
+      "label": "family-health-journal-26.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "family-health-journal-31.example",
+      "label": "family-health-journal-31.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "family-health-journal-33.example",
+      "label": "family-health-journal-33.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "family-health-notes-14.example",
+      "label": "family-health-notes-14.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "family-health-review-10.example",
+      "label": "family-health-review-10.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "fitness-hub-35.example",
+      "label": "fitness-hub-35.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "fitness-journal-1.example",
+      "label": "fitness-journal-1.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "fitness-lab-13.example",
+      "label": "fitness-lab-13.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "fitness-notes-19.example",
+      "label": "fitness-notes-19.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "fitness-notes-28.example",
+      "label": "fitness-notes-28.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "fitness-review-5.example",
+      "label": "fitness-review-5.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "nutrition-daily-2.example",
+      "label": "nutrition-daily-2.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "nutrition-daily-21.example",
+      "label": "nutrition-daily-21.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "nutrition-daily-9.example",
+      "label": "nutrition-daily-9.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "nutrition-journal-37.example",
+      "label": "nutrition-journal-37.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "nutrition-journal-43.example",
+      "label": "nutrition-journal-43.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "nutrition-lab-12.example",
+      "label": "nutrition-lab-12.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "nutrition-lab-3.example",
+      "label": "nutrition-lab-3.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "nutrition-notes-15.example",
+      "label": "nutrition-notes-15.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "symptoms-daily-44.example",
+      "label": "symptoms-daily-44.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "symptoms-journal-20.example",
+      "label": "symptoms-journal-20.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "symptoms-journal-25.example",
+      "label": "symptoms-journal-25.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wellness-daily-38.example",
+      "label": "wellness-daily-38.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wellness-hub-0.example",
+      "label": "wellness-hub-0.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wellness-hub-23.example",
+      "label": "wellness-hub-23.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wellness-hub-8.example",
+      "label": "wellness-hub-8.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wellness-lab-36.example",
+      "label": "wellness-lab-36.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wellness-lab-4.example",
+      "label": "wellness-lab-4.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wellness-review-11.example",
+      "label": "wellness-review-11.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wellness-review-6.example",
+      "label": "wellness-review-6.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "ip:104.21.82.0/24",
+      "label": "104.21.82.0/24",
+      "kind": "ip",
+      "flagged": false
+     },
+     {
+      "id": "ip:104.21.110.0/24",
+      "label": "104.21.110.0/24",
+      "kind": "ip",
+      "flagged": false
+     },
+     {
+      "id": "ip:104.21.152.0/24",
+      "label": "104.21.152.0/24",
+      "kind": "ip",
+      "flagged": false
+     },
+     {
+      "id": "ip:104.21.20.0/24",
+      "label": "104.21.20.0/24",
+      "kind": "ip",
+      "flagged": false
+     },
+     {
+      "id": "ns:cloudflare.com",
+      "label": "cloudflare.com",
+      "kind": "nameserver",
+      "flagged": false
+     }
+    ],
+    "edges": [
+     {
+      "source": "care-daily-18.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-hub-17.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-hub-27.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-hub-39.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-journal-22.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-journal-42.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-lab-32.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "clinic-hub-24.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "clinic-hub-30.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "clinic-hub-7.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "clinic-journal-40.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "clinic-lab-41.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "family-health-hub-29.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "family-health-journal-16.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "family-health-journal-26.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "family-health-journal-31.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "family-health-journal-33.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "family-health-notes-14.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "family-health-review-10.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "fitness-hub-35.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "fitness-journal-1.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "fitness-lab-13.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "fitness-notes-19.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "fitness-notes-28.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "fitness-review-5.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "nutrition-daily-2.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "nutrition-daily-21.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "nutrition-daily-9.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "nutrition-journal-37.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "nutrition-journal-43.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "nutrition-lab-12.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "nutrition-lab-3.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "nutrition-notes-15.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "symptoms-daily-44.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "symptoms-journal-20.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "symptoms-journal-25.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wellness-daily-38.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wellness-hub-0.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wellness-hub-23.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wellness-hub-8.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wellness-lab-36.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wellness-lab-4.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wellness-review-11.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wellness-review-6.example",
+      "target": "healthanswerhub.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "clinic-hub-30.example",
+      "target": "ip:104.21.82.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "wellness-review-11.example",
+      "target": "ip:104.21.82.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "nutrition-journal-43.example",
+      "target": "ip:104.21.110.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "clinic-lab-41.example",
+      "target": "ip:104.21.110.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "fitness-notes-19.example",
+      "target": "ip:104.21.152.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "nutrition-lab-3.example",
+      "target": "ip:104.21.152.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "nutrition-lab-12.example",
+      "target": "ip:104.21.20.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "nutrition-daily-21.example",
+      "target": "ip:104.21.20.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "nutrition-daily-9.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-daily-18.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "symptoms-daily-44.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wellness-daily-38.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-hub-27.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "nutrition-journal-37.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "nutrition-lab-12.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "nutrition-notes-15.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "symptoms-journal-25.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "clinic-lab-41.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wellness-hub-8.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "fitness-notes-28.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wellness-review-6.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wellness-review-11.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "nutrition-daily-2.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-hub-17.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wellness-hub-23.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "family-health-notes-14.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "clinic-hub-30.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-journal-22.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "fitness-hub-35.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "nutrition-daily-21.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "clinic-hub-7.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-hub-39.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wellness-hub-0.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "fitness-journal-1.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-journal-42.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "clinic-hub-24.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "family-health-journal-31.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "symptoms-journal-20.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "nutrition-journal-43.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-lab-32.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "family-health-journal-33.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "fitness-notes-19.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wellness-lab-4.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "family-health-journal-16.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "family-health-hub-29.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "nutrition-lab-3.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "fitness-lab-13.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wellness-lab-36.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "family-health-journal-26.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "fitness-review-5.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "family-health-review-10.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "clinic-journal-40.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     }
+    ]
+   },
+   "timelines": {
+    "authority": [
+     {
+      "date": "2026-07-22",
+      "metric": "ahrefs_dr",
+      "value": 38.0
+     },
+     {
+      "date": "2026-07-22",
+      "metric": "moz_da",
+      "value": 34.0
+     },
+     {
+      "date": "2026-08-21",
+      "metric": "ahrefs_dr",
+      "value": 39.0
+     },
+     {
+      "date": "2026-08-21",
+      "metric": "moz_da",
+      "value": 35.0
+     },
+     {
+      "date": "2026-09-20",
+      "metric": "ahrefs_dr",
+      "value": 40.0
+     },
+     {
+      "date": "2026-09-20",
+      "metric": "moz_da",
+      "value": 36.0
+     },
+     {
+      "date": "2026-10-20",
+      "metric": "ahrefs_dr",
+      "value": 41.0
+     },
+     {
+      "date": "2026-10-20",
+      "metric": "moz_da",
+      "value": 37.0
+     },
+     {
+      "date": "2026-11-19",
+      "metric": "ahrefs_dr",
+      "value": 42.0
+     },
+     {
+      "date": "2026-11-19",
+      "metric": "moz_da",
+      "value": 38.0
+     },
+     {
+      "date": "2026-12-19",
+      "metric": "ahrefs_dr",
+      "value": 43.0
+     },
+     {
+      "date": "2026-12-19",
+      "metric": "moz_da",
+      "value": 39.0
+     }
+    ],
+    "referring_domains": [
+     {
+      "date": "2026-06-01",
+      "value": 4
+     },
+     {
+      "date": "2026-07-01",
+      "value": 19
+     },
+     {
+      "date": "2026-08-01",
+      "value": 30
+     },
+     {
+      "date": "2026-09-01",
+      "value": 34
+     },
+     {
+      "date": "2026-10-01",
+      "value": 39
+     },
+     {
+      "date": "2026-11-01",
+      "value": 42
+     },
+     {
+      "date": "2026-12-01",
+      "value": 44
+     }
+    ]
+   },
+   "anchor_distribution": [
+    {
+     "category": "branded",
+     "count": 20
+    },
+    {
+     "category": "exact_match",
+     "count": 30
+    },
+    {
+     "category": "partial_match",
+     "count": 0
+    },
+    {
+     "category": "generic",
+     "count": 27
+    },
+    {
+     "category": "url",
+     "count": 20
+    },
+    {
+     "category": "empty",
+     "count": 0
+    }
+   ],
+   "redirects": [],
+   "domain_history": {
+    "registered": null,
+    "registrar": null,
+    "first_archived": null,
+    "archive_captures": null,
+    "archive_gaps": [],
+    "notes": []
+   },
+   "common_referring_domains": [
+    {
+     "domain": "family-health-hub-29.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "mayoclinic.org",
+      "medlineplus.gov",
+      "webmd.com"
+     ]
+    },
+    {
+     "domain": "nutrition-daily-2.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "healthline.com",
+      "mayoclinic.org"
+     ]
+    },
+    {
+     "domain": "fitness-review-5.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "healthline.com",
+      "medlineplus.gov"
+     ]
+    },
+    {
+     "domain": "wellness-hub-8.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "mayoclinic.org",
+      "medlineplus.gov"
+     ]
+    },
+    {
+     "domain": "nutrition-daily-21.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "healthline.com",
+      "mayoclinic.org"
+     ]
+    },
+    {
+     "domain": "care-lab-32.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "mayoclinic.org",
+      "webmd.com"
+     ]
+    },
+    {
+     "domain": "wellness-lab-36.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "healthline.com",
+      "webmd.com"
+     ]
+    },
+    {
+     "domain": "fitness-journal-1.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "healthline.com"
+     ]
+    },
+    {
+     "domain": "wellness-lab-4.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "medlineplus.gov"
+     ]
+    },
+    {
+     "domain": "nutrition-daily-9.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "mayoclinic.org"
+     ]
+    },
+    {
+     "domain": "family-health-review-10.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "webmd.com"
+     ]
+    },
+    {
+     "domain": "nutrition-lab-12.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "webmd.com"
+     ]
+    },
+    {
+     "domain": "fitness-notes-19.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "medlineplus.gov"
+     ]
+    },
+    {
+     "domain": "symptoms-journal-20.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "webmd.com"
+     ]
+    },
+    {
+     "domain": "symptoms-journal-25.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "medlineplus.gov"
+     ]
+    },
+    {
+     "domain": "clinic-hub-30.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "mayoclinic.org"
+     ]
+    },
+    {
+     "domain": "family-health-journal-31.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "webmd.com"
+     ]
+    },
+    {
+     "domain": "family-health-journal-33.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "mayoclinic.org"
+     ]
+    },
+    {
+     "domain": "fitness-hub-35.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "medlineplus.gov"
+     ]
+    },
+    {
+     "domain": "wellness-daily-38.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "healthline.com"
+     ]
+    },
+    {
+     "domain": "care-hub-39.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "medlineplus.gov"
+     ]
+    },
+    {
+     "domain": "clinic-journal-40.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "webmd.com"
+     ]
+    },
+    {
+     "domain": "clinic-lab-41.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "healthline.com"
+     ]
+    },
+    {
+     "domain": "care-journal-42.example",
+     "links_to": [
+      "healthanswerhub.com",
+      "healthline.com"
+     ]
+    }
+   ],
+   "limitations": [
+    "Backlink coverage is limited to imported exports and public sources; it is not a complete link index.",
+    "Indicators are probabilistic. No finding by itself shows that a site is engaged in manipulation.",
+    "Third-party metrics (DA/DR/AS) are vendor estimates and are only shown when legitimately imported.",
+    "Based on 97 links with known anchors; keyword list from site configuration."
+   ],
+   "is_demo": true,
+   "visibility": "public"
+  },
+  {
+   "id": "ccd9239ccc34b45d",
+   "subject_domain": "indiahealthinfo.com",
+   "website_id": "indiahealthinfo",
+   "generated_at": "2026-12-19T06:47:08Z",
+   "assessment": "some_indicators_review_recommended",
+   "overall_confidence": "low",
+   "summary": "1 indicator(s) in 1 signal family(ies). Single-family indicators are not conclusive; manual review recommended.",
+   "findings": [
+    {
+     "id": "0814fe784ce053d8",
+     "signal": "unnatural_anchor_distribution",
+     "title": "Exact-match anchors 31%, branded/URL anchors 51%",
+     "description": "Natural profiles are usually dominated by branded, URL and generic anchors.",
+     "confidence": "low",
+     "severity": "medium",
+     "provenance": "observed",
+     "evidence": [
+      {
+       "description": "branded: 23",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "exact_match: 29",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "partial_match: 0",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "generic: 18",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "url: 25",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "empty: 0",
+       "url": null,
+       "observed_at": null
+      }
+     ],
+     "alternative_explanations": [
+      "A site whose brand name is itself a keyword",
+      "Small sample of links"
+     ],
+     "limitations": [
+      "Based on 95 links with known anchors; keyword list from site configuration."
+     ]
+    }
+   ],
+   "graph": {
+    "nodes": [
+     {
+      "id": "indiahealthinfo.com",
+      "label": "indiahealthinfo.com",
+      "kind": "subject",
+      "flagged": false
+     },
+     {
+      "id": "care-abroad-daily-20.example",
+      "label": "care-abroad-daily-20.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-abroad-lab-11.example",
+      "label": "care-abroad-lab-11.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-abroad-lab-24.example",
+      "label": "care-abroad-lab-24.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-abroad-lab-30.example",
+      "label": "care-abroad-lab-30.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-abroad-lab-6.example",
+      "label": "care-abroad-lab-6.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-abroad-notes-14.example",
+      "label": "care-abroad-notes-14.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "care-abroad-review-23.example",
+      "label": "care-abroad-review-23.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "hospital-guide-daily-2.example",
+      "label": "hospital-guide-daily-2.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "hospital-guide-daily-26.example",
+      "label": "hospital-guide-daily-26.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "hospital-guide-daily-37.example",
+      "label": "hospital-guide-daily-37.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "hospital-guide-lab-5.example",
+      "label": "hospital-guide-lab-5.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "hospital-guide-notes-29.example",
+      "label": "hospital-guide-notes-29.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "hospital-guide-notes-7.example",
+      "label": "hospital-guide-notes-7.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "hospital-guide-review-8.example",
+      "label": "hospital-guide-review-8.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "medtravel-journal-22.example",
+      "label": "medtravel-journal-22.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "surgery-info-daily-21.example",
+      "label": "surgery-info-daily-21.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "surgery-info-hub-3.example",
+      "label": "surgery-info-hub-3.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "surgery-info-journal-31.example",
+      "label": "surgery-info-journal-31.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "surgery-info-journal-36.example",
+      "label": "surgery-info-journal-36.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "surgery-info-lab-33.example",
+      "label": "surgery-info-lab-33.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "surgery-info-notes-16.example",
+      "label": "surgery-info-notes-16.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "surgery-info-notes-34.example",
+      "label": "surgery-info-notes-34.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "surgery-info-notes-4.example",
+      "label": "surgery-info-notes-4.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "surgery-info-review-38.example",
+      "label": "surgery-info-review-38.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "treatment-daily-17.example",
+      "label": "treatment-daily-17.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "treatment-daily-27.example",
+      "label": "treatment-daily-27.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "treatment-hub-1.example",
+      "label": "treatment-hub-1.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "treatment-journal-12.example",
+      "label": "treatment-journal-12.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "treatment-journal-13.example",
+      "label": "treatment-journal-13.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "treatment-journal-18.example",
+      "label": "treatment-journal-18.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "treatment-journal-9.example",
+      "label": "treatment-journal-9.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "treatment-notes-32.example",
+      "label": "treatment-notes-32.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "visa-help-daily-35.example",
+      "label": "visa-help-daily-35.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "visa-help-daily-39.example",
+      "label": "visa-help-daily-39.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "visa-help-hub-15.example",
+      "label": "visa-help-hub-15.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "visa-help-hub-19.example",
+      "label": "visa-help-hub-19.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "visa-help-notes-10.example",
+      "label": "visa-help-notes-10.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "visa-help-review-28.example",
+      "label": "visa-help-review-28.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "ip:104.21.34.0/24",
+      "label": "104.21.34.0/24",
+      "kind": "ip",
+      "flagged": false
+     },
+     {
+      "id": "ip:104.21.154.0/24",
+      "label": "104.21.154.0/24",
+      "kind": "ip",
+      "flagged": false
+     },
+     {
+      "id": "ip:104.21.167.0/24",
+      "label": "104.21.167.0/24",
+      "kind": "ip",
+      "flagged": false
+     },
+     {
+      "id": "ns:cloudflare.com",
+      "label": "cloudflare.com",
+      "kind": "nameserver",
+      "flagged": false
+     }
+    ],
+    "edges": [
+     {
+      "source": "care-abroad-daily-20.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-lab-11.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-lab-24.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-lab-30.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-lab-6.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-notes-14.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-review-23.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-daily-2.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-daily-26.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-daily-37.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-lab-5.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-notes-29.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-notes-7.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-review-8.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "medtravel-journal-22.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-daily-21.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-hub-3.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-journal-31.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-journal-36.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-lab-33.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-notes-16.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-notes-34.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-notes-4.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-review-38.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "treatment-daily-17.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "treatment-daily-27.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "treatment-hub-1.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "treatment-journal-12.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "treatment-journal-13.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "treatment-journal-18.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "treatment-journal-9.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "treatment-notes-32.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "visa-help-daily-35.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "visa-help-daily-39.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "visa-help-hub-15.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "visa-help-hub-19.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "visa-help-notes-10.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "visa-help-review-28.example",
+      "target": "indiahealthinfo.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "visa-help-notes-10.example",
+      "target": "ip:104.21.34.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-daily-20.example",
+      "target": "ip:104.21.34.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-notes-16.example",
+      "target": "ip:104.21.154.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-lab-6.example",
+      "target": "ip:104.21.154.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "visa-help-review-28.example",
+      "target": "ip:104.21.167.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "visa-help-hub-15.example",
+      "target": "ip:104.21.167.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "medtravel-journal-22.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "visa-help-review-28.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-daily-26.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "visa-help-hub-15.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "treatment-journal-9.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "treatment-journal-18.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-journal-36.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-lab-11.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "treatment-hub-1.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-lab-30.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-notes-29.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-journal-31.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-review-23.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-lab-24.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-daily-2.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "treatment-daily-27.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-daily-37.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "treatment-journal-13.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "visa-help-daily-35.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-notes-16.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-daily-21.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-lab-33.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-lab-5.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-hub-3.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "treatment-notes-32.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "visa-help-notes-10.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-daily-20.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-notes-7.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-review-38.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "hospital-guide-review-8.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-lab-6.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "visa-help-daily-39.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-notes-4.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "treatment-daily-17.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "treatment-journal-12.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "care-abroad-notes-14.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "visa-help-hub-19.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "surgery-info-notes-34.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     }
+    ]
+   },
+   "timelines": {
+    "authority": [
+     {
+      "date": "2026-07-22",
+      "metric": "ahrefs_dr",
+      "value": 25.0
+     },
+     {
+      "date": "2026-07-22",
+      "metric": "moz_da",
+      "value": 21.0
+     },
+     {
+      "date": "2026-08-21",
+      "metric": "ahrefs_dr",
+      "value": 26.0
+     },
+     {
+      "date": "2026-08-21",
+      "metric": "moz_da",
+      "value": 22.0
+     },
+     {
+      "date": "2026-09-20",
+      "metric": "ahrefs_dr",
+      "value": 27.0
+     },
+     {
+      "date": "2026-09-20",
+      "metric": "moz_da",
+      "value": 23.0
+     },
+     {
+      "date": "2026-10-20",
+      "metric": "ahrefs_dr",
+      "value": 28.0
+     },
+     {
+      "date": "2026-10-20",
+      "metric": "moz_da",
+      "value": 24.0
+     },
+     {
+      "date": "2026-11-19",
+      "metric": "ahrefs_dr",
+      "value": 29.0
+     },
+     {
+      "date": "2026-11-19",
+      "metric": "moz_da",
+      "value": 25.0
+     },
+     {
+      "date": "2026-12-19",
+      "metric": "ahrefs_dr",
+      "value": 30.0
+     },
+     {
+      "date": "2026-12-19",
+      "metric": "moz_da",
+      "value": 26.0
+     }
+    ],
+    "referring_domains": [
+     {
+      "date": "2026-06-01",
+      "value": 4
+     },
+     {
+      "date": "2026-07-01",
+      "value": 15
+     },
+     {
+      "date": "2026-08-01",
+      "value": 28
+     },
+     {
+      "date": "2026-09-01",
+      "value": 33
+     },
+     {
+      "date": "2026-10-01",
+      "value": 35
+     },
+     {
+      "date": "2026-11-01",
+      "value": 36
+     },
+     {
+      "date": "2026-12-01",
+      "value": 38
+     }
+    ]
+   },
+   "anchor_distribution": [
+    {
+     "category": "branded",
+     "count": 23
+    },
+    {
+     "category": "exact_match",
+     "count": 29
+    },
+    {
+     "category": "partial_match",
+     "count": 0
+    },
+    {
+     "category": "generic",
+     "count": 18
+    },
+    {
+     "category": "url",
+     "count": 25
+    },
+    {
+     "category": "empty",
+     "count": 0
+    }
+   ],
+   "redirects": [],
+   "domain_history": {
+    "registered": null,
+    "registrar": null,
+    "first_archived": null,
+    "archive_captures": null,
+    "archive_gaps": [],
+    "notes": []
+   },
+   "common_referring_domains": [
+    {
+     "domain": "hospital-guide-notes-7.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medicaltourism.com",
+      "medigence.com"
+     ]
+    },
+    {
+     "domain": "care-abroad-daily-20.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medicaltourism.com",
+      "medigence.com"
+     ]
+    },
+    {
+     "domain": "visa-help-daily-39.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medicaltourism.com",
+      "medigence.com"
+     ]
+    },
+    {
+     "domain": "hospital-guide-daily-2.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "placidway.com"
+     ]
+    },
+    {
+     "domain": "hospital-guide-lab-5.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medicaltourism.com"
+     ]
+    },
+    {
+     "domain": "care-abroad-lab-6.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "placidway.com"
+     ]
+    },
+    {
+     "domain": "hospital-guide-review-8.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medigence.com"
+     ]
+    },
+    {
+     "domain": "care-abroad-lab-11.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medigence.com"
+     ]
+    },
+    {
+     "domain": "treatment-journal-12.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "placidway.com"
+     ]
+    },
+    {
+     "domain": "treatment-journal-13.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "placidway.com"
+     ]
+    },
+    {
+     "domain": "surgery-info-daily-21.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "placidway.com"
+     ]
+    },
+    {
+     "domain": "medtravel-journal-22.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medigence.com"
+     ]
+    },
+    {
+     "domain": "hospital-guide-daily-26.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "placidway.com"
+     ]
+    },
+    {
+     "domain": "visa-help-review-28.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medicaltourism.com"
+     ]
+    },
+    {
+     "domain": "hospital-guide-notes-29.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "placidway.com"
+     ]
+    },
+    {
+     "domain": "surgery-info-journal-31.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medicaltourism.com"
+     ]
+    },
+    {
+     "domain": "treatment-notes-32.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medigence.com"
+     ]
+    },
+    {
+     "domain": "surgery-info-notes-34.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medigence.com"
+     ]
+    },
+    {
+     "domain": "surgery-info-journal-36.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medicaltourism.com"
+     ]
+    },
+    {
+     "domain": "hospital-guide-daily-37.example",
+     "links_to": [
+      "indiahealthinfo.com",
+      "medicaltourism.com"
+     ]
+    }
+   ],
+   "limitations": [
+    "Backlink coverage is limited to imported exports and public sources; it is not a complete link index.",
+    "Indicators are probabilistic. No finding by itself shows that a site is engaged in manipulation.",
+    "Third-party metrics (DA/DR/AS) are vendor estimates and are only shown when legitimately imported.",
+    "Based on 95 links with known anchors; keyword list from site configuration."
+   ],
+   "is_demo": true,
+   "visibility": "public"
+  },
+  {
+   "id": "a98fcf324e074bd5",
+   "subject_domain": "wayhours.com",
+   "website_id": "wayhours",
+   "generated_at": "2026-12-19T06:47:08Z",
+   "assessment": "no_significant_indicators",
+   "overall_confidence": "medium",
+   "summary": "No manipulation indicators found across 25 known referring domains.",
+   "findings": [],
+   "graph": {
+    "nodes": [
+     {
+      "id": "wayhours.com",
+      "label": "wayhours.com",
+      "kind": "subject",
+      "flagged": false
+     },
+     {
+      "id": "backpack-hub-23.example",
+      "label": "backpack-hub-23.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "backpack-review-13.example",
+      "label": "backpack-review-13.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "backpack-review-18.example",
+      "label": "backpack-review-18.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "backpack-review-24.example",
+      "label": "backpack-review-24.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "city-guide-notes-15.example",
+      "label": "city-guide-notes-15.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "city-guide-notes-4.example",
+      "label": "city-guide-notes-4.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "city-guide-review-22.example",
+      "label": "city-guide-review-22.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "city-guide-review-3.example",
+      "label": "city-guide-review-3.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "city-guide-review-6.example",
+      "label": "city-guide-review-6.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "explore-journal-1.example",
+      "label": "explore-journal-1.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "explore-lab-0.example",
+      "label": "explore-lab-0.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "explore-lab-11.example",
+      "label": "explore-lab-11.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "explore-notes-19.example",
+      "label": "explore-notes-19.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "explore-review-9.example",
+      "label": "explore-review-9.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "itinerary-daily-10.example",
+      "label": "itinerary-daily-10.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "itinerary-notes-12.example",
+      "label": "itinerary-notes-12.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "trip-notes-daily-5.example",
+      "label": "trip-notes-daily-5.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "trip-notes-hub-16.example",
+      "label": "trip-notes-hub-16.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "trip-notes-review-20.example",
+      "label": "trip-notes-review-20.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "trip-notes-review-7.example",
+      "label": "trip-notes-review-7.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "trip-notes-review-8.example",
+      "label": "trip-notes-review-8.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wander-daily-14.example",
+      "label": "wander-daily-14.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wander-daily-17.example",
+      "label": "wander-daily-17.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wander-daily-2.example",
+      "label": "wander-daily-2.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "wander-daily-21.example",
+      "label": "wander-daily-21.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "ip:104.21.134.0/24",
+      "label": "104.21.134.0/24",
+      "kind": "ip",
+      "flagged": false
+     },
+     {
+      "id": "ns:cloudflare.com",
+      "label": "cloudflare.com",
+      "kind": "nameserver",
+      "flagged": false
+     }
+    ],
+    "edges": [
+     {
+      "source": "backpack-hub-23.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "backpack-review-13.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "backpack-review-18.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "backpack-review-24.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "city-guide-notes-15.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "city-guide-notes-4.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "city-guide-review-22.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "city-guide-review-3.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "city-guide-review-6.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "explore-journal-1.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "explore-lab-0.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "explore-lab-11.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "explore-notes-19.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "explore-review-9.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "itinerary-daily-10.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "itinerary-notes-12.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "trip-notes-daily-5.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "trip-notes-hub-16.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "trip-notes-review-20.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "trip-notes-review-7.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "trip-notes-review-8.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wander-daily-14.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wander-daily-17.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wander-daily-2.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "wander-daily-21.example",
+      "target": "wayhours.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "explore-notes-19.example",
+      "target": "ip:104.21.134.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "city-guide-review-6.example",
+      "target": "ip:104.21.134.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "backpack-review-24.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "city-guide-notes-4.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "backpack-review-18.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "backpack-hub-23.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wander-daily-17.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "itinerary-notes-12.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "explore-lab-11.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wander-daily-21.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "explore-notes-19.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "city-guide-review-3.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "itinerary-daily-10.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wander-daily-14.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "trip-notes-review-20.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "explore-journal-1.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "trip-notes-review-8.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "trip-notes-daily-5.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "wander-daily-2.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "trip-notes-review-7.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "city-guide-notes-15.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "trip-notes-hub-16.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "backpack-review-13.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "explore-lab-0.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "city-guide-review-6.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "city-guide-review-22.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "explore-review-9.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     }
+    ]
+   },
+   "timelines": {
+    "authority": [],
+    "referring_domains": [
+     {
+      "date": "2026-06-01",
+      "value": 2
+     },
+     {
+      "date": "2026-07-01",
+      "value": 9
+     },
+     {
+      "date": "2026-08-01",
+      "value": 16
+     },
+     {
+      "date": "2026-09-01",
+      "value": 21
+     },
+     {
+      "date": "2026-10-01",
+      "value": 22
+     },
+     {
+      "date": "2026-11-01",
+      "value": 24
+     },
+     {
+      "date": "2026-12-01",
+      "value": 25
+     }
+    ]
+   },
+   "anchor_distribution": [
+    {
+     "category": "branded",
+     "count": 16
+    },
+    {
+     "category": "exact_match",
+     "count": 19
+    },
+    {
+     "category": "partial_match",
+     "count": 13
+    },
+    {
+     "category": "generic",
+     "count": 2
+    },
+    {
+     "category": "url",
+     "count": 14
+    },
+    {
+     "category": "empty",
+     "count": 0
+    }
+   ],
+   "redirects": [],
+   "domain_history": {
+    "registered": null,
+    "registrar": null,
+    "first_archived": null,
+    "archive_captures": null,
+    "archive_gaps": [],
+    "notes": []
+   },
+   "common_referring_domains": [
+    {
+     "domain": "city-guide-notes-15.example",
+     "links_to": [
+      "atlasobscura.com",
+      "lonelyplanet.com",
+      "wayhours.com",
+      "wikivoyage.org"
+     ]
+    },
+    {
+     "domain": "trip-notes-review-20.example",
+     "links_to": [
+      "atlasobscura.com",
+      "lonelyplanet.com",
+      "wayhours.com",
+      "wikivoyage.org"
+     ]
+    },
+    {
+     "domain": "explore-journal-1.example",
+     "links_to": [
+      "atlasobscura.com",
+      "lonelyplanet.com",
+      "wayhours.com"
+     ]
+    },
+    {
+     "domain": "wander-daily-2.example",
+     "links_to": [
+      "atlasobscura.com",
+      "wayhours.com",
+      "wikivoyage.org"
+     ]
+    },
+    {
+     "domain": "backpack-review-18.example",
+     "links_to": [
+      "atlasobscura.com",
+      "wayhours.com",
+      "wikivoyage.org"
+     ]
+    },
+    {
+     "domain": "wander-daily-21.example",
+     "links_to": [
+      "lonelyplanet.com",
+      "wayhours.com",
+      "wikivoyage.org"
+     ]
+    },
+    {
+     "domain": "city-guide-review-3.example",
+     "links_to": [
+      "atlasobscura.com",
+      "wayhours.com"
+     ]
+    },
+    {
+     "domain": "city-guide-notes-4.example",
+     "links_to": [
+      "lonelyplanet.com",
+      "wayhours.com"
+     ]
+    },
+    {
+     "domain": "city-guide-review-6.example",
+     "links_to": [
+      "wayhours.com",
+      "wikivoyage.org"
+     ]
+    },
+    {
+     "domain": "explore-review-9.example",
+     "links_to": [
+      "atlasobscura.com",
+      "wayhours.com"
+     ]
+    },
+    {
+     "domain": "itinerary-daily-10.example",
+     "links_to": [
+      "lonelyplanet.com",
+      "wayhours.com"
+     ]
+    },
+    {
+     "domain": "backpack-review-13.example",
+     "links_to": [
+      "wayhours.com",
+      "wikivoyage.org"
+     ]
+    },
+    {
+     "domain": "wander-daily-14.example",
+     "links_to": [
+      "wayhours.com",
+      "wikivoyage.org"
+     ]
+    },
+    {
+     "domain": "trip-notes-hub-16.example",
+     "links_to": [
+      "atlasobscura.com",
+      "wayhours.com"
+     ]
+    },
+    {
+     "domain": "city-guide-review-22.example",
+     "links_to": [
+      "lonelyplanet.com",
+      "wayhours.com"
+     ]
+    },
+    {
+     "domain": "backpack-review-24.example",
+     "links_to": [
+      "lonelyplanet.com",
+      "wayhours.com"
+     ]
+    }
+   ],
+   "limitations": [
+    "Backlink coverage is limited to imported exports and public sources; it is not a complete link index.",
+    "Indicators are probabilistic. No finding by itself shows that a site is engaged in manipulation.",
+    "Third-party metrics (DA/DR/AS) are vendor estimates and are only shown when legitimately imported."
+   ],
+   "is_demo": true,
+   "visibility": "public"
+  },
+  {
+   "id": "e08ae8f803ca872c",
+   "subject_domain": "collabnix.com",
+   "website_id": "collabnix",
+   "generated_at": "2026-12-19T06:47:08Z",
+   "assessment": "some_indicators_review_recommended",
+   "overall_confidence": "low",
+   "summary": "2 indicator(s) in 2 signal family(ies). Single-family indicators are not conclusive; manual review recommended.",
+   "findings": [
+    {
+     "id": "9eb7d7d39df249fd",
+     "signal": "sudden_referring_domain_growth",
+     "title": "Referring domains grew 117% in 2026-08",
+     "description": "Known referring domains rose from 12 to 26 within one month.",
+     "confidence": "low",
+     "severity": "medium",
+     "provenance": "inferred",
+     "evidence": [
+      {
+       "description": "2026-07: 12 known referring domains; 2026-08: 26",
+       "url": null,
+       "observed_at": "2026-08-01"
+      }
+     ],
+     "alternative_explanations": [
+      "Viral content, press coverage or a product launch",
+      "A large import of previously unknown links (first-seen reflects when a dataset saw the link, not when it was created)",
+      "A dataset expanding its crawl"
+     ],
+     "limitations": [
+      "First-seen dates come from vendor exports or this platform's own discovery and may lag reality."
+     ]
+    },
+    {
+     "id": "4bbc0f9dddf48059",
+     "signal": "unnatural_anchor_distribution",
+     "title": "Exact-match anchors 30%, branded/URL anchors 39%",
+     "description": "Natural profiles are usually dominated by branded, URL and generic anchors.",
+     "confidence": "low",
+     "severity": "medium",
+     "provenance": "observed",
+     "evidence": [
+      {
+       "description": "branded: 13",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "exact_match: 29",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "partial_match: 0",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "generic: 30",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "url: 24",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "empty: 0",
+       "url": null,
+       "observed_at": null
+      }
+     ],
+     "alternative_explanations": [
+      "A site whose brand name is itself a keyword",
+      "Small sample of links"
+     ],
+     "limitations": [
+      "Based on 96 links with known anchors; keyword list from site configuration."
+     ]
+    }
+   ],
+   "graph": {
+    "nodes": [
+     {
+      "id": "collabnix.com",
+      "label": "collabnix.com",
+      "kind": "subject",
+      "flagged": false
+     },
+     {
+      "id": "cloud-lab-journal-30.example",
+      "label": "cloud-lab-journal-30.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "cloud-lab-notes-17.example",
+      "label": "cloud-lab-notes-17.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "cloud-lab-notes-2.example",
+      "label": "cloud-lab-notes-2.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "cloud-lab-notes-6.example",
+      "label": "cloud-lab-notes-6.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "code-review-lab-10.example",
+      "label": "code-review-lab-10.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "code-review-lab-12.example",
+      "label": "code-review-lab-12.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "code-review-lab-36.example",
+      "label": "code-review-lab-36.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "code-review-lab-8.example",
+      "label": "code-review-lab-8.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "code-review-notes-4.example",
+      "label": "code-review-notes-4.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "container-hub-33.example",
+      "label": "container-hub-33.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "container-lab-19.example",
+      "label": "container-lab-19.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "container-lab-31.example",
+      "label": "container-lab-31.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "container-notes-0.example",
+      "label": "container-notes-0.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "container-notes-41.example",
+      "label": "container-notes-41.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "container-review-21.example",
+      "label": "container-review-21.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "container-review-37.example",
+      "label": "container-review-37.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "devops-hub-26.example",
+      "label": "devops-hub-26.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "devops-hub-35.example",
+      "label": "devops-hub-35.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "devops-hub-9.example",
+      "label": "devops-hub-9.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "devops-journal-15.example",
+      "label": "devops-journal-15.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "devops-journal-5.example",
+      "label": "devops-journal-5.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "devops-lab-25.example",
+      "label": "devops-lab-25.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "devops-lab-29.example",
+      "label": "devops-lab-29.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "devops-notes-27.example",
+      "label": "devops-notes-27.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "devops-review-28.example",
+      "label": "devops-review-28.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "devops-review-34.example",
+      "label": "devops-review-34.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "devops-review-40.example",
+      "label": "devops-review-40.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "k8s-notes-daily-3.example",
+      "label": "k8s-notes-daily-3.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "k8s-notes-journal-13.example",
+      "label": "k8s-notes-journal-13.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "k8s-notes-journal-14.example",
+      "label": "k8s-notes-journal-14.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "k8s-notes-journal-32.example",
+      "label": "k8s-notes-journal-32.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "k8s-notes-lab-22.example",
+      "label": "k8s-notes-lab-22.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "k8s-notes-notes-11.example",
+      "label": "k8s-notes-notes-11.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "platform-eng-daily-23.example",
+      "label": "platform-eng-daily-23.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "platform-eng-hub-38.example",
+      "label": "platform-eng-hub-38.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "platform-eng-hub-39.example",
+      "label": "platform-eng-hub-39.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "platform-eng-journal-7.example",
+      "label": "platform-eng-journal-7.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "platform-eng-lab-1.example",
+      "label": "platform-eng-lab-1.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "platform-eng-lab-18.example",
+      "label": "platform-eng-lab-18.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "platform-eng-review-16.example",
+      "label": "platform-eng-review-16.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "platform-eng-review-20.example",
+      "label": "platform-eng-review-20.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "ip:104.21.61.0/24",
+      "label": "104.21.61.0/24",
+      "kind": "ip",
+      "flagged": true
+     },
+     {
+      "id": "ns:cloudflare.com",
+      "label": "cloudflare.com",
+      "kind": "nameserver",
+      "flagged": false
+     }
+    ],
+    "edges": [
+     {
+      "source": "cloud-lab-journal-30.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "cloud-lab-notes-17.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "cloud-lab-notes-2.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "cloud-lab-notes-6.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "code-review-lab-10.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "code-review-lab-12.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "code-review-lab-36.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "code-review-lab-8.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "code-review-notes-4.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "container-hub-33.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "container-lab-19.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "container-lab-31.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "container-notes-0.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "container-notes-41.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "container-review-21.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "container-review-37.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "devops-hub-26.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "devops-hub-35.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "devops-hub-9.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "devops-journal-15.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "devops-journal-5.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "devops-lab-25.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "devops-lab-29.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "devops-notes-27.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "devops-review-28.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "devops-review-34.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "devops-review-40.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-daily-3.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-journal-13.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-journal-14.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-journal-32.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-lab-22.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-notes-11.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-daily-23.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-hub-38.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-hub-39.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-journal-7.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-lab-1.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "platform-eng-lab-18.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-review-16.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-review-20.example",
+      "target": "collabnix.com",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "container-notes-41.example",
+      "target": "ip:104.21.61.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "cloud-lab-notes-6.example",
+      "target": "ip:104.21.61.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "devops-lab-25.example",
+      "target": "ip:104.21.61.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "code-review-lab-10.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-lab-1.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "container-review-21.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-journal-13.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-review-16.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "container-hub-33.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "code-review-lab-8.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "container-lab-31.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-hub-39.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "container-notes-0.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "devops-hub-26.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "devops-review-40.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "devops-hub-35.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "cloud-lab-notes-2.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "code-review-notes-4.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "devops-lab-25.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "devops-journal-15.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-lab-22.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-hub-38.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "code-review-lab-12.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "devops-review-28.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "container-notes-41.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-lab-18.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "code-review-lab-36.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-review-20.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "devops-review-34.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "container-lab-19.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-journal-7.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-daily-3.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "devops-lab-29.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-journal-14.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "devops-journal-5.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "platform-eng-daily-23.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-notes-11.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "devops-hub-9.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "k8s-notes-journal-32.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "cloud-lab-notes-6.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "container-review-37.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "devops-notes-27.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "cloud-lab-journal-30.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "cloud-lab-notes-17.example",
+      "target": "ns:cloudflare.com",
+      "kind": "uses_ns",
+      "verified": true
+     }
+    ]
+   },
+   "timelines": {
+    "authority": [],
+    "referring_domains": [
+     {
+      "date": "2026-06-01",
+      "value": 5
+     },
+     {
+      "date": "2026-07-01",
+      "value": 12
+     },
+     {
+      "date": "2026-08-01",
+      "value": 26
+     },
+     {
+      "date": "2026-09-01",
+      "value": 31
+     },
+     {
+      "date": "2026-10-01",
+      "value": 38
+     },
+     {
+      "date": "2026-11-01",
+      "value": 40
+     },
+     {
+      "date": "2026-12-01",
+      "value": 41
+     }
+    ]
+   },
+   "anchor_distribution": [
+    {
+     "category": "branded",
+     "count": 13
+    },
+    {
+     "category": "exact_match",
+     "count": 29
+    },
+    {
+     "category": "partial_match",
+     "count": 0
+    },
+    {
+     "category": "generic",
+     "count": 30
+    },
+    {
+     "category": "url",
+     "count": 24
+    },
+    {
+     "category": "empty",
+     "count": 0
+    }
+   ],
+   "redirects": [],
+   "domain_history": {
+    "registered": null,
+    "registrar": null,
+    "first_archived": null,
+    "archive_captures": null,
+    "archive_gaps": [],
+    "notes": []
+   },
+   "common_referring_domains": [
+    {
+     "domain": "cloud-lab-notes-6.example",
+     "links_to": [
+      "collabnix.com",
+      "kodekloud.com",
+      "spacelift.io"
+     ]
+    },
+    {
+     "domain": "code-review-lab-8.example",
+     "links_to": [
+      "collabnix.com",
+      "spacelift.io",
+      "thenewstack.io"
+     ]
+    },
+    {
+     "domain": "devops-hub-9.example",
+     "links_to": [
+      "collabnix.com",
+      "devopscube.com",
+      "spacelift.io"
+     ]
+    },
+    {
+     "domain": "container-lab-19.example",
+     "links_to": [
+      "collabnix.com",
+      "devopscube.com",
+      "thenewstack.io"
+     ]
+    },
+    {
+     "domain": "k8s-notes-lab-22.example",
+     "links_to": [
+      "collabnix.com",
+      "devopscube.com",
+      "thenewstack.io"
+     ]
+    },
+    {
+     "domain": "container-lab-31.example",
+     "links_to": [
+      "collabnix.com",
+      "kodekloud.com",
+      "spacelift.io"
+     ]
+    },
+    {
+     "domain": "platform-eng-hub-38.example",
+     "links_to": [
+      "collabnix.com",
+      "kodekloud.com",
+      "thenewstack.io"
+     ]
+    },
+    {
+     "domain": "container-notes-0.example",
+     "links_to": [
+      "collabnix.com",
+      "devopscube.com"
+     ]
+    },
+    {
+     "domain": "code-review-lab-10.example",
+     "links_to": [
+      "collabnix.com",
+      "kodekloud.com"
+     ]
+    },
+    {
+     "domain": "k8s-notes-notes-11.example",
+     "links_to": [
+      "collabnix.com",
+      "kodekloud.com"
+     ]
+    },
+    {
+     "domain": "code-review-lab-12.example",
+     "links_to": [
+      "collabnix.com",
+      "kodekloud.com"
+     ]
+    },
+    {
+     "domain": "k8s-notes-journal-14.example",
+     "links_to": [
+      "collabnix.com",
+      "thenewstack.io"
+     ]
+    },
+    {
+     "domain": "cloud-lab-notes-17.example",
+     "links_to": [
+      "collabnix.com",
+      "devopscube.com"
+     ]
+    },
+    {
+     "domain": "platform-eng-lab-18.example",
+     "links_to": [
+      "collabnix.com",
+      "thenewstack.io"
+     ]
+    },
+    {
+     "domain": "platform-eng-review-20.example",
+     "links_to": [
+      "collabnix.com",
+      "devopscube.com"
+     ]
+    },
+    {
+     "domain": "container-review-21.example",
+     "links_to": [
+      "collabnix.com",
+      "spacelift.io"
+     ]
+    },
+    {
+     "domain": "platform-eng-daily-23.example",
+     "links_to": [
+      "collabnix.com",
+      "spacelift.io"
+     ]
+    },
+    {
+     "domain": "devops-lab-25.example",
+     "links_to": [
+      "collabnix.com",
+      "devopscube.com"
+     ]
+    },
+    {
+     "domain": "devops-hub-26.example",
+     "links_to": [
+      "collabnix.com",
+      "kodekloud.com"
+     ]
+    },
+    {
+     "domain": "devops-review-28.example",
+     "links_to": [
+      "collabnix.com",
+      "spacelift.io"
+     ]
+    },
+    {
+     "domain": "k8s-notes-journal-32.example",
+     "links_to": [
+      "collabnix.com",
+      "spacelift.io"
+     ]
+    },
+    {
+     "domain": "container-hub-33.example",
+     "links_to": [
+      "collabnix.com",
+      "devopscube.com"
+     ]
+    },
+    {
+     "domain": "devops-review-34.example",
+     "links_to": [
+      "collabnix.com",
+      "thenewstack.io"
+     ]
+    },
+    {
+     "domain": "container-review-37.example",
+     "links_to": [
+      "collabnix.com",
+      "kodekloud.com"
+     ]
+    },
+    {
+     "domain": "devops-review-40.example",
+     "links_to": [
+      "collabnix.com",
+      "thenewstack.io"
+     ]
+    }
+   ],
+   "limitations": [
+    "Backlink coverage is limited to imported exports and public sources; it is not a complete link index.",
+    "Indicators are probabilistic. No finding by itself shows that a site is engaged in manipulation.",
+    "Third-party metrics (DA/DR/AS) are vendor estimates and are only shown when legitimately imported.",
+    "Based on 96 links with known anchors; keyword list from site configuration.",
+    "First-seen dates come from vendor exports or this platform's own discovery and may lag reality."
+   ],
+   "is_demo": true,
+   "visibility": "public"
+  },
+  {
+   "id": "08f74cd7eb31db31",
+   "subject_domain": "rapid-authority-demo.example",
+   "website_id": null,
+   "generated_at": "2026-12-19T06:47:08Z",
+   "assessment": "multiple_corroborating_indicators",
+   "overall_confidence": "high",
+   "summary": "Indicators from 5 independent signal families (authority, history, link_farm, network, tiered). Review the evidence and alternative explanations before drawing conclusions.",
+   "findings": [
+    {
+     "id": "0a8907f1047394ea",
+     "signal": "authority_change_without_link_growth",
+     "title": "AHREFS DR rose +26 points (2026-09-20 → 2026-10-20)",
+     "description": "Third-party metric increased from 15 to 41. Vendor-reported referring domains changed +5% over the same window.",
+     "confidence": "medium",
+     "severity": "medium",
+     "provenance": "imported",
+     "evidence": [
+      {
+       "description": "ahrefs_dr=15 on 2026-09-20 (Demo dataset (synthetic))",
+       "url": null,
+       "observed_at": "2026-09-20"
+      },
+      {
+       "description": "ahrefs_dr=41 on 2026-10-20 (Demo dataset (synthetic))",
+       "url": null,
+       "observed_at": "2026-10-20"
+      }
+     ],
+     "alternative_explanations": [
+      "Vendor algorithm or index update (these affect many sites at once)",
+      "A few very strong new links can move the metric without many new domains",
+      "Redirected domain consolidation"
+     ],
+     "limitations": [
+      "Metrics are third-party estimates; only imported snapshots are compared."
+     ]
+    },
+    {
+     "id": "4ca419c333756ad9",
+     "signal": "high_authority_weak_visibility",
+     "title": "AHREFS_DR 47 with low estimated organic traffic (120)",
+     "description": "A high third-party authority score combined with weak observable search visibility can indicate authority inflated by links that search engines discount.",
+     "confidence": "low",
+     "severity": "medium",
+     "provenance": "imported",
+     "evidence": [
+      {
+       "description": "ahrefs_dr=47 (Demo dataset (synthetic), 2026-11-19)",
+       "url": null,
+       "observed_at": "2026-11-19"
+      },
+      {
+       "description": "organic traffic estimate=120 (Demo dataset (synthetic), 2026-11-19)",
+       "url": null,
+       "observed_at": "2026-11-19"
+      }
+     ],
+     "alternative_explanations": [
+      "New site whose rankings have not caught up",
+      "Traffic from non-search channels or regions the vendor does not model",
+      "Brand/navigational niche with low search demand"
+     ],
+     "limitations": [
+      "Traffic values are vendor estimates, not measured traffic."
+     ]
+    },
+    {
+     "id": "9ac885329b7e9684",
+     "signal": "shared_hosting_cluster",
+     "title": "7 referring domains hosted in 203.0.113.0/24",
+     "description": "Several distinct referring domains resolve to the same IP range, a common private blog network footprint.",
+     "confidence": "medium",
+     "severity": "low",
+     "provenance": "observed",
+     "evidence": [
+      {
+       "description": "quick-rank-1.example resolves into 203.0.113.0/24",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-2.example resolves into 203.0.113.0/24",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-3.example resolves into 203.0.113.0/24",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-4.example resolves into 203.0.113.0/24",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-5.example resolves into 203.0.113.0/24",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-6.example resolves into 203.0.113.0/24",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-7.example resolves into 203.0.113.0/24",
+       "url": null,
+       "observed_at": null
+      }
+     ],
+     "alternative_explanations": [
+      "Shared hosting provider or CDN serving many unrelated customers",
+      "Same legitimate publisher operating several sites"
+     ],
+     "limitations": [
+      "IP data reflects current DNS only; CDNs make shared IPs common."
+     ]
+    },
+    {
+     "id": "da4fdada3543d71a",
+     "signal": "shared_private_nameservers",
+     "title": "7 referring domains share nameservers ns1.demo-private-dns.example,ns2.demo-private-dns.example",
+     "description": "Distinct referring domains use the same non-mainstream nameserver set.",
+     "confidence": "medium",
+     "severity": "medium",
+     "provenance": "observed",
+     "evidence": [
+      {
+       "description": "quick-rank-1.example uses ns1.demo-private-dns.example,ns2.demo-private-dns.example",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-2.example uses ns1.demo-private-dns.example,ns2.demo-private-dns.example",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-3.example uses ns1.demo-private-dns.example,ns2.demo-private-dns.example",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-4.example uses ns1.demo-private-dns.example,ns2.demo-private-dns.example",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-5.example uses ns1.demo-private-dns.example,ns2.demo-private-dns.example",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-6.example uses ns1.demo-private-dns.example,ns2.demo-private-dns.example",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-7.example uses ns1.demo-private-dns.example,ns2.demo-private-dns.example",
+       "url": null,
+       "observed_at": null
+      }
+     ],
+     "alternative_explanations": [
+      "Same agency or reseller manages DNS for many unrelated clients"
+     ],
+     "limitations": [
+      "Nameserver data is current only."
+     ]
+    },
+    {
+     "id": "54ace6356130c6e8",
+     "signal": "repeated_site_template",
+     "title": "7 referring domains share an identical page skeleton",
+     "description": "Homepages share structural fingerprint demo-template-fp.",
+     "confidence": "medium",
+     "severity": "low",
+     "provenance": "observed",
+     "evidence": [
+      {
+       "description": "https://quick-rank-1.example/ template fingerprint demo-template-fp",
+       "url": "https://quick-rank-1.example/",
+       "observed_at": null
+      },
+      {
+       "description": "https://quick-rank-2.example/ template fingerprint demo-template-fp",
+       "url": "https://quick-rank-2.example/",
+       "observed_at": null
+      },
+      {
+       "description": "https://quick-rank-3.example/ template fingerprint demo-template-fp",
+       "url": "https://quick-rank-3.example/",
+       "observed_at": null
+      },
+      {
+       "description": "https://quick-rank-4.example/ template fingerprint demo-template-fp",
+       "url": "https://quick-rank-4.example/",
+       "observed_at": null
+      },
+      {
+       "description": "https://quick-rank-5.example/ template fingerprint demo-template-fp",
+       "url": "https://quick-rank-5.example/",
+       "observed_at": null
+      },
+      {
+       "description": "https://quick-rank-6.example/ template fingerprint demo-template-fp",
+       "url": "https://quick-rank-6.example/",
+       "observed_at": null
+      },
+      {
+       "description": "https://quick-rank-7.example/ template fingerprint demo-template-fp",
+       "url": "https://quick-rank-7.example/",
+       "observed_at": null
+      }
+     ],
+     "alternative_explanations": [
+      "Popular off-the-shelf theme (very common)",
+      "Same CMS hosting platform default layout"
+     ],
+     "limitations": [
+      "Fingerprints ignore text and only use the first 300 elements."
+     ]
+    },
+    {
+     "id": "f78355eafb6c6f1f",
+     "signal": "possible_repurposed_expired_domains",
+     "title": "7 referring domain(s) show history consistent with re-registration",
+     "description": "Long archive gaps and/or a registration date well after the first archived capture can indicate expired domains that were re-registered, sometimes to reuse their accumulated links.",
+     "confidence": "medium",
+     "severity": "medium",
+     "provenance": "observed",
+     "evidence": [
+      {
+       "description": "quick-rank-1.example: 1 Wayback gap(s) over 12 months (e.g. 2021-06-28 → 2026-02-02); current registration (2026-02-22) is >1 year after first archive (2020-02-14)",
+       "url": "https://web.archive.org/web/*/quick-rank-1.example",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-2.example: 1 Wayback gap(s) over 12 months (e.g. 2021-06-28 → 2026-02-02); current registration (2026-02-02) is >1 year after first archive (2019-11-06)",
+       "url": "https://web.archive.org/web/*/quick-rank-2.example",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-3.example: 1 Wayback gap(s) over 12 months (e.g. 2021-06-28 → 2026-02-02); current registration (2026-01-13) is >1 year after first archive (2019-07-29)",
+       "url": "https://web.archive.org/web/*/quick-rank-3.example",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-4.example: 1 Wayback gap(s) over 12 months (e.g. 2021-06-28 → 2026-02-02); current registration (2025-12-24) is >1 year after first archive (2019-04-20)",
+       "url": "https://web.archive.org/web/*/quick-rank-4.example",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-5.example: 1 Wayback gap(s) over 12 months (e.g. 2021-06-28 → 2026-02-02); current registration (2025-12-04) is >1 year after first archive (2019-01-10)",
+       "url": "https://web.archive.org/web/*/quick-rank-5.example",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-6.example: 1 Wayback gap(s) over 12 months (e.g. 2021-06-28 → 2026-02-02); current registration (2025-11-14) is >1 year after first archive (2018-10-02)",
+       "url": "https://web.archive.org/web/*/quick-rank-6.example",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-7.example: 1 Wayback gap(s) over 12 months (e.g. 2021-06-28 → 2026-02-02); current registration (2025-10-25) is >1 year after first archive (2018-06-24)",
+       "url": "https://web.archive.org/web/*/quick-rank-7.example",
+       "observed_at": null
+      }
+     ],
+     "alternative_explanations": [
+      "Site was offline or simply not archived for a period",
+      "Registry resets creation date on transfer",
+      "Legitimate new owner continuing a similar site"
+     ],
+     "limitations": [
+      "Archive coverage is incomplete for low-traffic sites."
+     ]
+    },
+    {
+     "id": "59f2587f197a0d67",
+     "signal": "referring_domains_redirect",
+     "title": "2 referring domains redirect elsewhere",
+     "description": "Referring domains whose homepages redirect to other domains may be aged domains used to pass authority.",
+     "confidence": "low",
+     "severity": "low",
+     "provenance": "observed",
+     "evidence": [
+      {
+       "description": "https://quick-rank-1.example/ → https://redirect-target-0.example/",
+       "url": "https://quick-rank-1.example/",
+       "observed_at": null
+      },
+      {
+       "description": "https://quick-rank-2.example/ → https://redirect-target-1.example/",
+       "url": "https://quick-rank-2.example/",
+       "observed_at": null
+      }
+     ],
+     "alternative_explanations": [
+      "Rebrands and mergers",
+      "Parked domains"
+     ],
+     "limitations": [
+      "Only homepage redirects are checked."
+     ]
+    },
+    {
+     "id": "9f5a906249418384",
+     "signal": "excessive_outbound_links",
+     "title": "7 referring pages carry >100 external links",
+     "description": "Pages with very many outbound links pass little editorial value and are typical of link farms.",
+     "confidence": "medium",
+     "severity": "low",
+     "provenance": "observed",
+     "evidence": [
+      {
+       "description": "quick-rank-7.example: 300 external links",
+       "url": "https://quick-rank-7.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-6.example: 280 external links",
+       "url": "https://quick-rank-6.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-5.example: 260 external links",
+       "url": "https://quick-rank-5.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-4.example: 240 external links",
+       "url": "https://quick-rank-4.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-3.example: 220 external links",
+       "url": "https://quick-rank-3.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-2.example: 200 external links",
+       "url": "https://quick-rank-2.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-1.example: 180 external links",
+       "url": "https://quick-rank-1.example/",
+       "observed_at": null
+      }
+     ],
+     "alternative_explanations": [
+      "Curated resource lists, directories and link roundups are legitimately link-heavy"
+     ],
+     "limitations": [
+      "Counts come from single fetched pages."
+     ]
+    },
+    {
+     "id": "27c4421866db9314",
+     "signal": "interlinked_referring_domains",
+     "title": "7 referring domains link to each other (17 links)",
+     "description": "Referring domains that also link among themselves can indicate a network or tiered link-building structure (tier-2 sites boosting tier-1 sites that link to the subject).",
+     "confidence": "medium",
+     "severity": "medium",
+     "provenance": "observed",
+     "evidence": [
+      {
+       "description": "quick-rank-1.example → quick-rank-3.example",
+       "url": "https://quick-rank-1.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-1.example → quick-rank-4.example",
+       "url": "https://quick-rank-1.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-2.example → quick-rank-1.example",
+       "url": "https://quick-rank-2.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-2.example → quick-rank-7.example",
+       "url": "https://quick-rank-2.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-3.example → quick-rank-1.example",
+       "url": "https://quick-rank-3.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-3.example → quick-rank-4.example",
+       "url": "https://quick-rank-3.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-3.example → quick-rank-7.example",
+       "url": "https://quick-rank-3.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-4.example → quick-rank-3.example",
+       "url": "https://quick-rank-4.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-4.example → quick-rank-5.example",
+       "url": "https://quick-rank-4.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-5.example → quick-rank-1.example",
+       "url": "https://quick-rank-5.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-5.example → quick-rank-6.example",
+       "url": "https://quick-rank-5.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-5.example → quick-rank-7.example",
+       "url": "https://quick-rank-5.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-6.example → quick-rank-1.example",
+       "url": "https://quick-rank-6.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-6.example → quick-rank-3.example",
+       "url": "https://quick-rank-6.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-6.example → quick-rank-5.example",
+       "url": "https://quick-rank-6.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-7.example → quick-rank-4.example",
+       "url": "https://quick-rank-7.example/",
+       "observed_at": null
+      },
+      {
+       "description": "quick-rank-7.example → quick-rank-6.example",
+       "url": "https://quick-rank-7.example/",
+       "observed_at": null
+      }
+     ],
+     "alternative_explanations": [
+      "Sites in the same niche naturally cite each other",
+      "Same owner running a legitimate site portfolio"
+     ],
+     "limitations": [
+      "Only pages fetched by the platform are included."
+     ]
+    },
+    {
+     "id": "fd92e89eceb041b6",
+     "signal": "unnatural_anchor_distribution",
+     "title": "Exact-match anchors 0%, branded/URL anchors 0%",
+     "description": "Natural profiles are usually dominated by branded, URL and generic anchors.",
+     "confidence": "low",
+     "severity": "medium",
+     "provenance": "observed",
+     "evidence": [
+      {
+       "description": "branded: 0",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "exact_match: 0",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "partial_match: 0",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "generic: 20",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "url: 0",
+       "url": null,
+       "observed_at": null
+      },
+      {
+       "description": "empty: 0",
+       "url": null,
+       "observed_at": null
+      }
+     ],
+     "alternative_explanations": [
+      "A site whose brand name is itself a keyword",
+      "Small sample of links"
+     ],
+     "limitations": [
+      "Based on 20 links with known anchors; keyword list from site configuration."
+     ]
+    }
+   ],
+   "graph": {
+    "nodes": [
+     {
+      "id": "rapid-authority-demo.example",
+      "label": "rapid-authority-demo.example",
+      "kind": "subject",
+      "flagged": false
+     },
+     {
+      "id": "quick-rank-1.example",
+      "label": "quick-rank-1.example",
+      "kind": "referring_domain",
+      "flagged": true
+     },
+     {
+      "id": "quick-rank-2.example",
+      "label": "quick-rank-2.example",
+      "kind": "referring_domain",
+      "flagged": true
+     },
+     {
+      "id": "quick-rank-3.example",
+      "label": "quick-rank-3.example",
+      "kind": "referring_domain",
+      "flagged": true
+     },
+     {
+      "id": "quick-rank-4.example",
+      "label": "quick-rank-4.example",
+      "kind": "referring_domain",
+      "flagged": true
+     },
+     {
+      "id": "quick-rank-5.example",
+      "label": "quick-rank-5.example",
+      "kind": "referring_domain",
+      "flagged": true
+     },
+     {
+      "id": "quick-rank-6.example",
+      "label": "quick-rank-6.example",
+      "kind": "referring_domain",
+      "flagged": true
+     },
+     {
+      "id": "quick-rank-7.example",
+      "label": "quick-rank-7.example",
+      "kind": "referring_domain",
+      "flagged": true
+     },
+     {
+      "id": "misc-blog-0.example",
+      "label": "misc-blog-0.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "misc-blog-1.example",
+      "label": "misc-blog-1.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "misc-blog-2.example",
+      "label": "misc-blog-2.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "misc-blog-3.example",
+      "label": "misc-blog-3.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "misc-blog-4.example",
+      "label": "misc-blog-4.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "misc-blog-5.example",
+      "label": "misc-blog-5.example",
+      "kind": "referring_domain",
+      "flagged": false
+     },
+     {
+      "id": "ip:203.0.113.0/24",
+      "label": "203.0.113.0/24",
+      "kind": "ip",
+      "flagged": true
+     },
+     {
+      "id": "ns:demo-private-dns.example",
+      "label": "demo-private-dns.example",
+      "kind": "nameserver",
+      "flagged": false
+     }
+    ],
+    "edges": [
+     {
+      "source": "quick-rank-1.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "quick-rank-2.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "quick-rank-3.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "quick-rank-4.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "quick-rank-5.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "quick-rank-6.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "quick-rank-7.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "misc-blog-0.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "misc-blog-1.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "misc-blog-2.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "misc-blog-3.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "misc-blog-4.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "misc-blog-5.example",
+      "target": "rapid-authority-demo.example",
+      "kind": "links_to",
+      "verified": false
+     },
+     {
+      "source": "quick-rank-2.example",
+      "target": "ip:203.0.113.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-5.example",
+      "target": "ip:203.0.113.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-7.example",
+      "target": "ip:203.0.113.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-4.example",
+      "target": "ip:203.0.113.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-1.example",
+      "target": "ip:203.0.113.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-3.example",
+      "target": "ip:203.0.113.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-6.example",
+      "target": "ip:203.0.113.0/24",
+      "kind": "hosted_on",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-2.example",
+      "target": "ns:demo-private-dns.example",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-5.example",
+      "target": "ns:demo-private-dns.example",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-7.example",
+      "target": "ns:demo-private-dns.example",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-4.example",
+      "target": "ns:demo-private-dns.example",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-1.example",
+      "target": "ns:demo-private-dns.example",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-3.example",
+      "target": "ns:demo-private-dns.example",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-6.example",
+      "target": "ns:demo-private-dns.example",
+      "kind": "uses_ns",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-1.example",
+      "target": "quick-rank-3.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-5.example",
+      "target": "quick-rank-7.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-3.example",
+      "target": "quick-rank-4.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-2.example",
+      "target": "quick-rank-1.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-4.example",
+      "target": "quick-rank-3.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-3.example",
+      "target": "quick-rank-7.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-5.example",
+      "target": "quick-rank-6.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-6.example",
+      "target": "quick-rank-1.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-6.example",
+      "target": "quick-rank-3.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-7.example",
+      "target": "quick-rank-4.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-5.example",
+      "target": "quick-rank-1.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-1.example",
+      "target": "quick-rank-4.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-3.example",
+      "target": "quick-rank-1.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-6.example",
+      "target": "quick-rank-5.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-4.example",
+      "target": "quick-rank-5.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-7.example",
+      "target": "quick-rank-6.example",
+      "kind": "links_to",
+      "verified": true
+     },
+     {
+      "source": "quick-rank-2.example",
+      "target": "quick-rank-7.example",
+      "kind": "links_to",
+      "verified": true
+     }
+    ]
+   },
+   "timelines": {
+    "authority": [
+     {
+      "date": "2026-07-22",
+      "metric": "ahrefs_dr",
+      "value": 12.0
+     },
+     {
+      "date": "2026-08-21",
+      "metric": "ahrefs_dr",
+      "value": 14.0
+     },
+     {
+      "date": "2026-09-20",
+      "metric": "ahrefs_dr",
+      "value": 15.0
+     },
+     {
+      "date": "2026-10-20",
+      "metric": "ahrefs_dr",
+      "value": 41.0
+     },
+     {
+      "date": "2026-11-19",
+      "metric": "ahrefs_dr",
+      "value": 47.0
+     }
+    ],
+    "referring_domains": [
+     {
+      "date": "2026-11-01",
+      "value": 11
+     },
+     {
+      "date": "2026-12-01",
+      "value": 13
+     }
+    ]
+   },
+   "anchor_distribution": [
+    {
+     "category": "branded",
+     "count": 0
+    },
+    {
+     "category": "exact_match",
+     "count": 0
+    },
+    {
+     "category": "partial_match",
+     "count": 0
+    },
+    {
+     "category": "generic",
+     "count": 20
+    },
+    {
+     "category": "url",
+     "count": 0
+    },
+    {
+     "category": "empty",
+     "count": 0
+    }
+   ],
+   "redirects": [
+    {
+     "from_url": "https://quick-rank-1.example/",
+     "to_url": "https://redirect-target-0.example/",
+     "status": 0,
+     "observed_at": null
+    },
+    {
+     "from_url": "https://quick-rank-2.example/",
+     "to_url": "https://redirect-target-1.example/",
+     "status": 0,
+     "observed_at": null
+    }
+   ],
+   "domain_history": {
+    "registered": null,
+    "registrar": null,
+    "first_archived": null,
+    "archive_captures": null,
+    "archive_gaps": [],
+    "notes": []
+   },
+   "common_referring_domains": [],
+   "limitations": [
+    "Backlink coverage is limited to imported exports and public sources; it is not a complete link index.",
+    "Indicators are probabilistic. No finding by itself shows that a site is engaged in manipulation.",
+    "Third-party metrics (DA/DR/AS) are vendor estimates and are only shown when legitimately imported.",
+    "Archive coverage is incomplete for low-traffic sites.",
+    "Based on 20 links with known anchors; keyword list from site configuration.",
+    "Counts come from single fetched pages.",
+    "Fingerprints ignore text and only use the first 300 elements.",
+    "IP data reflects current DNS only; CDNs make shared IPs common.",
+    "Metrics are third-party estimates; only imported snapshots are compared.",
+    "Nameserver data is current only.",
+    "Only homepage redirects are checked.",
+    "Only pages fetched by the platform are included.",
+    "Traffic values are vendor estimates, not measured traffic."
+   ],
+   "is_demo": true,
+   "visibility": "public"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+name: bis-persist
+description: Save the database to the Actions cache and commit sanitized public snapshots + reports.
+inputs:
+  message:
+    description: Commit message
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Checkpoint SQLite WAL
+      shell: bash
+      run: python -c "import sqlite3; c=sqlite3.connect('data/bis.sqlite3'); c.execute('PRAGMA wal_checkpoint(TRUNCATE)'); c.close()"
+    - name: Save intelligence database
+      uses: actions/cache/save@v4
+      with:
+        path: data/bis.sqlite3
+        key: bis-db-${{ github.run_id }}-${{ github.job }}
+    - name: Guard against private data in public snapshots
+      shell: bash
+      run: python scripts/check_public_snapshot.py
+    - name: Commit public snapshots and reports
+      shell: bash
+      run: |
+        git config user.name "backlink-intelligence-bot"
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        git add data/public/live reports/daily reports/weekly reports/monthly
+        [ -d reports/ai ] && git add reports/ai
+        if git diff --cached --quiet; then echo "No snapshot changes"; exit 0; fi
+        git commit -m "${{ inputs.message }}"
+        for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep $((i*5)); done
+        exit 1

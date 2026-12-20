@@ -1,0 +1,460 @@
+{
+  "investigations": [
+    {
+      "id": "inv-1",
+      "subject_domain": "suspicious-growth.example",
+      "website_id": null,
+      "generated_at": "2026-12-17T00:00:00.000Z",
+      "assessment": "multiple_corroborating_indicators",
+      "overall_confidence": "medium",
+      "summary": "Demo investigation of suspicious-growth.example. Several corroborating indicators were observed in available data; none is conclusive on its own.",
+      "findings": [
+        {
+          "id": "inv-1-f1",
+          "signal": "sudden_referring_domain_growth",
+          "title": "Sudden referring-domain growth",
+          "description": "Referring domains grew 4x within 30 days.",
+          "confidence": "medium",
+          "severity": "medium",
+          "provenance": "observed",
+          "evidence": [
+            {
+              "description": "Referring domain counts from imported CSV snapshots",
+              "url": null,
+              "observed_at": "2026-11-19T00:00:00.000Z"
+            }
+          ],
+          "alternative_explanations": [
+            "Viral content or press coverage",
+            "Data-source crawl coverage change"
+          ],
+          "limitations": [
+            "Counts derive from partial public data"
+          ]
+        },
+        {
+          "id": "inv-1-f2",
+          "signal": "shared_hosting_cluster",
+          "title": "Referring domains share IP and nameservers",
+          "description": "3 referring domains resolve to the same IP.",
+          "confidence": "low",
+          "severity": "low",
+          "provenance": "inferred",
+          "evidence": [
+            {
+              "description": "DNS A record lookup",
+              "url": "https://linkfarm-01.example/",
+              "observed_at": "2026-12-17T00:00:00.000Z"
+            }
+          ],
+          "alternative_explanations": [
+            "Shared hosting providers host many unrelated sites"
+          ],
+          "limitations": [
+            "Single DNS observation"
+          ]
+        }
+      ],
+      "graph": {
+        "nodes": [
+          {
+            "id": "suspicious-growth.example",
+            "label": "suspicious-growth.example",
+            "kind": "subject",
+            "flagged": false
+          },
+          {
+            "id": "linkfarm-01.example",
+            "label": "linkfarm-01.example",
+            "kind": "referring_domain",
+            "flagged": true
+          },
+          {
+            "id": "linkfarm-02.example",
+            "label": "linkfarm-02.example",
+            "kind": "referring_domain",
+            "flagged": true
+          },
+          {
+            "id": "news.example.com",
+            "label": "news.example.com",
+            "kind": "referring_domain",
+            "flagged": false
+          },
+          {
+            "id": "ip:203.0.113.7",
+            "label": "203.0.113.7",
+            "kind": "ip",
+            "flagged": false
+          },
+          {
+            "id": "ns:ns1.cheaphost.example",
+            "label": "ns1.cheaphost.example",
+            "kind": "nameserver",
+            "flagged": false
+          },
+          {
+            "id": "competitor.example",
+            "label": "competitor.example",
+            "kind": "competitor",
+            "flagged": false
+          }
+        ],
+        "edges": [
+          {
+            "source": "linkfarm-01.example",
+            "target": "suspicious-growth.example",
+            "kind": "links_to",
+            "verified": true
+          },
+          {
+            "source": "linkfarm-02.example",
+            "target": "suspicious-growth.example",
+            "kind": "links_to",
+            "verified": true
+          },
+          {
+            "source": "news.example.com",
+            "target": "suspicious-growth.example",
+            "kind": "links_to",
+            "verified": true
+          },
+          {
+            "source": "linkfarm-01.example",
+            "target": "ip:203.0.113.7",
+            "kind": "hosted_on",
+            "verified": true
+          },
+          {
+            "source": "linkfarm-02.example",
+            "target": "ip:203.0.113.7",
+            "kind": "hosted_on",
+            "verified": true
+          },
+          {
+            "source": "linkfarm-02.example",
+            "target": "ns:ns1.cheaphost.example",
+            "kind": "uses_ns",
+            "verified": true
+          },
+          {
+            "source": "linkfarm-01.example",
+            "target": "competitor.example",
+            "kind": "links_to",
+            "verified": false
+          }
+        ]
+      },
+      "timelines": {
+        "authority": [
+          {
+            "date": "2026-09-20",
+            "metric": "ahrefs_dr",
+            "value": 8
+          },
+          {
+            "date": "2026-10-20",
+            "metric": "ahrefs_dr",
+            "value": 12
+          },
+          {
+            "date": "2026-11-19",
+            "metric": "ahrefs_dr",
+            "value": 45
+          },
+          {
+            "date": "2026-12-19",
+            "metric": "ahrefs_dr",
+            "value": 61
+          }
+        ],
+        "referring_domains": [
+          {
+            "date": "2026-09-20",
+            "value": 5
+          },
+          {
+            "date": "2026-10-20",
+            "value": 6
+          },
+          {
+            "date": "2026-11-19",
+            "value": 22
+          },
+          {
+            "date": "2026-12-19",
+            "value": 31
+          }
+        ]
+      },
+      "anchor_distribution": [
+        {
+          "category": "branded",
+          "count": 4
+        },
+        {
+          "category": "exact_match",
+          "count": 14
+        },
+        {
+          "category": "partial_match",
+          "count": 3
+        },
+        {
+          "category": "generic",
+          "count": 2
+        },
+        {
+          "category": "url",
+          "count": 1
+        },
+        {
+          "category": "empty",
+          "count": 0
+        }
+      ],
+      "redirects": [
+        {
+          "from_url": "http://old-brand.example/",
+          "to_url": "https://suspicious-growth.example/",
+          "status": 301,
+          "observed_at": "2026-12-17T00:00:00.000Z"
+        }
+      ],
+      "domain_history": {
+        "registered": "2025-11-02",
+        "registrar": "Example Registrar",
+        "first_archived": "2014-01-05",
+        "archive_captures": 212,
+        "archive_gaps": [
+          {
+            "from": "2019-03-01",
+            "to": "2025-10-15"
+          }
+        ],
+        "notes": [
+          "Archive gap followed by new registration may indicate a re-registered expired domain."
+        ]
+      },
+      "common_referring_domains": [
+        {
+          "domain": "linkfarm-01.example",
+          "links_to": [
+            "suspicious-growth.example",
+            "competitor.example"
+          ]
+        }
+      ],
+      "limitations": [
+        "Public datasets cover only a fraction of the web.",
+        "Proprietary metrics are from user-imported CSVs."
+      ],
+      "is_demo": true
+    },
+    {
+      "id": "inv-2",
+      "subject_domain": "collabnix.com",
+      "website_id": "collabnix",
+      "generated_at": "2026-12-17T00:00:00.000Z",
+      "assessment": "no_significant_indicators",
+      "overall_confidence": "low",
+      "summary": "No significant manipulation indicators were found in available data.",
+      "findings": [],
+      "graph": {
+        "nodes": [
+          {
+            "id": "collabnix.com",
+            "label": "collabnix.com",
+            "kind": "subject",
+            "flagged": false
+          },
+          {
+            "id": "linkfarm-01.example",
+            "label": "linkfarm-01.example",
+            "kind": "referring_domain",
+            "flagged": true
+          },
+          {
+            "id": "linkfarm-02.example",
+            "label": "linkfarm-02.example",
+            "kind": "referring_domain",
+            "flagged": true
+          },
+          {
+            "id": "news.example.com",
+            "label": "news.example.com",
+            "kind": "referring_domain",
+            "flagged": false
+          },
+          {
+            "id": "ip:203.0.113.7",
+            "label": "203.0.113.7",
+            "kind": "ip",
+            "flagged": false
+          },
+          {
+            "id": "ns:ns1.cheaphost.example",
+            "label": "ns1.cheaphost.example",
+            "kind": "nameserver",
+            "flagged": false
+          },
+          {
+            "id": "competitor.example",
+            "label": "competitor.example",
+            "kind": "competitor",
+            "flagged": false
+          }
+        ],
+        "edges": [
+          {
+            "source": "linkfarm-01.example",
+            "target": "collabnix.com",
+            "kind": "links_to",
+            "verified": true
+          },
+          {
+            "source": "linkfarm-02.example",
+            "target": "collabnix.com",
+            "kind": "links_to",
+            "verified": true
+          },
+          {
+            "source": "news.example.com",
+            "target": "collabnix.com",
+            "kind": "links_to",
+            "verified": true
+          },
+          {
+            "source": "linkfarm-01.example",
+            "target": "ip:203.0.113.7",
+            "kind": "hosted_on",
+            "verified": true
+          },
+          {
+            "source": "linkfarm-02.example",
+            "target": "ip:203.0.113.7",
+            "kind": "hosted_on",
+            "verified": true
+          },
+          {
+            "source": "linkfarm-02.example",
+            "target": "ns:ns1.cheaphost.example",
+            "kind": "uses_ns",
+            "verified": true
+          },
+          {
+            "source": "linkfarm-01.example",
+            "target": "competitor.example",
+            "kind": "links_to",
+            "verified": false
+          }
+        ]
+      },
+      "timelines": {
+        "authority": [
+          {
+            "date": "2026-09-20",
+            "metric": "ahrefs_dr",
+            "value": 8
+          },
+          {
+            "date": "2026-10-20",
+            "metric": "ahrefs_dr",
+            "value": 12
+          },
+          {
+            "date": "2026-11-19",
+            "metric": "ahrefs_dr",
+            "value": 45
+          },
+          {
+            "date": "2026-12-19",
+            "metric": "ahrefs_dr",
+            "value": 61
+          }
+        ],
+        "referring_domains": [
+          {
+            "date": "2026-09-20",
+            "value": 5
+          },
+          {
+            "date": "2026-10-20",
+            "value": 6
+          },
+          {
+            "date": "2026-11-19",
+            "value": 22
+          },
+          {
+            "date": "2026-12-19",
+            "value": 31
+          }
+        ]
+      },
+      "anchor_distribution": [
+        {
+          "category": "branded",
+          "count": 4
+        },
+        {
+          "category": "exact_match",
+          "count": 14
+        },
+        {
+          "category": "partial_match",
+          "count": 3
+        },
+        {
+          "category": "generic",
+          "count": 2
+        },
+        {
+          "category": "url",
+          "count": 1
+        },
+        {
+          "category": "empty",
+          "count": 0
+        }
+      ],
+      "redirects": [
+        {
+          "from_url": "http://old-brand.example/",
+          "to_url": "https://collabnix.com/",
+          "status": 301,
+          "observed_at": "2026-12-17T00:00:00.000Z"
+        }
+      ],
+      "domain_history": {
+        "registered": "2025-11-02",
+        "registrar": "Example Registrar",
+        "first_archived": "2014-01-05",
+        "archive_captures": 212,
+        "archive_gaps": [
+          {
+            "from": "2019-03-01",
+            "to": "2025-10-15"
+          }
+        ],
+        "notes": [
+          "Archive gap followed by new registration may indicate a re-registered expired domain."
+        ]
+      },
+      "common_referring_domains": [
+        {
+          "domain": "linkfarm-01.example",
+          "links_to": [
+            "collabnix.com",
+            "competitor.example"
+          ]
+        }
+      ],
+      "limitations": [
+        "Public datasets cover only a fraction of the web.",
+        "Proprietary metrics are from user-imported CSVs."
+      ],
+      "is_demo": true
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+ "websites": {
+  "collabnix": {
+   "competitors": [
+    {
+     "domain": "kodekloud.com",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    },
+    {
+     "domain": "spacelift.io",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    },
+    {
+     "domain": "devopscube.com",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    },
+    {
+     "domain": "thenewstack.io",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    }
+   ],
+   "gap": [],
+   "top_assets": [],
+   "matrix_domains": [
+    "collabnix.com",
+    "kodekloud.com",
+    "spacelift.io",
+    "devopscube.com",
+    "thenewstack.io"
+   ],
+   "notes": [
+    "No competitor backlink data yet. Import competitor exports, e.g. `bis import backlinks FILE --vendor ahrefs --website collabnix --competitor kodekloud.com`."
+   ]
+  },
+  "healthanswerhub": {
+   "competitors": [
+    {
+     "domain": "medlineplus.gov",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    },
+    {
+     "domain": "healthline.com",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    },
+    {
+     "domain": "webmd.com",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    },
+    {
+     "domain": "mayoclinic.org",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    }
+   ],
+   "gap": [],
+   "top_assets": [],
+   "matrix_domains": [
+    "healthanswerhub.com",
+    "medlineplus.gov",
+    "healthline.com",
+    "webmd.com",
+    "mayoclinic.org"
+   ],
+   "notes": [
+    "No competitor backlink data yet. Import competitor exports, e.g. `bis import backlinks FILE --vendor ahrefs --website healthanswerhub --competitor medlineplus.gov`."
+   ]
+  },
+  "indiahealthinfo": {
+   "competitors": [
+    {
+     "domain": "medicaltourism.com",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    },
+    {
+     "domain": "placidway.com",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    },
+    {
+     "domain": "medigence.com",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    }
+   ],
+   "gap": [],
+   "top_assets": [],
+   "matrix_domains": [
+    "indiahealthinfo.com",
+    "medicaltourism.com",
+    "placidway.com",
+    "medigence.com"
+   ],
+   "notes": [
+    "No competitor backlink data yet. Import competitor exports, e.g. `bis import backlinks FILE --vendor ahrefs --website indiahealthinfo --competitor medicaltourism.com`."
+   ]
+  },
+  "wayhours": {
+   "competitors": [
+    {
+     "domain": "wikivoyage.org",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    },
+    {
+     "domain": "atlasobscura.com",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    },
+    {
+     "domain": "lonelyplanet.com",
+     "source": "configured",
+     "known_referring_domains": 0,
+     "overlap_with_site": 0
+    }
+   ],
+   "gap": [],
+   "top_assets": [],
+   "matrix_domains": [
+    "wayhours.com",
+    "wikivoyage.org",
+    "atlasobscura.com",
+    "lonelyplanet.com"
+   ],
+   "notes": [
+    "No competitor backlink data yet. Import competitor exports, e.g. `bis import backlinks FILE --vendor ahrefs --website wayhours --competitor wikivoyage.org`."
+   ]
+  }
+ }
+}
