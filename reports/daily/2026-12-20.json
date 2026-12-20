@@ -1,7 +1,7 @@
 {
  "kind": "daily",
  "period": "2026-12-20",
- "generated_at": "2026-12-20T09:41:29Z",
+ "generated_at": "2026-12-20T09:41:57Z",
  "data_mode": "live",
  "headline": "6 new / 0 lost backlinks across 4 websites",
  "highlights": [
@@ -457,6 +457,41 @@
   },
   {
    "agent": "link_quality",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 1,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_opportunity",
+   "status": "success",
+   "duration_s": 1.14,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 0.02,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "outreach",
    "status": "success",
    "duration_s": 0.0,
    "findings": 0,
