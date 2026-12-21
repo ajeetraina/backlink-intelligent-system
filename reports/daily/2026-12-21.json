@@ -1,7 +1,7 @@
 {
  "kind": "daily",
  "period": "2026-12-21",
- "generated_at": "2026-12-21T11:08:14Z",
+ "generated_at": "2026-12-21T11:09:12Z",
  "data_mode": "live",
  "headline": "0 new / 0 lost backlinks across 4 websites",
  "highlights": [
@@ -259,6 +259,41 @@
   },
   {
    "agent": "link_quality",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 1,
+   "errors": "[]"
+  },
+  {
+   "agent": "backlink_opportunity",
+   "status": "success",
+   "duration_s": 31.37,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "success",
+   "duration_s": 0.01,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "outreach",
    "status": "success",
    "duration_s": 0.0,
    "findings": 0,
