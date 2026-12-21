@@ -1,7 +1,7 @@
 {
  "kind": "weekly",
  "period": "2026-W52",
- "generated_at": "2026-12-21T12:40:37Z",
+ "generated_at": "2026-12-21T14:16:19Z",
  "data_mode": "live",
  "headline": "6 new / 0 lost backlinks across 4 websites",
  "highlights": [
@@ -627,6 +627,27 @@
    "agent": "domain_authority",
    "status": "success",
    "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "content_gap",
+   "status": "success",
+   "duration_s": 0.01,
+   "findings": 14,
+   "errors": "[]"
+  },
+  {
+   "agent": "domain_authority",
+   "status": "success",
+   "duration_s": 0.0,
+   "findings": 0,
+   "errors": "[]"
+  },
+  {
+   "agent": "reporting_validation",
+   "status": "running",
+   "duration_s": null,
    "findings": 0,
    "errors": "[]"
   }

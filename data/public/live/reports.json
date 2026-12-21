@@ -1,5 +1,18 @@
 [
  {
+  "id": "weekly-2026-W52",
+  "kind": "weekly",
+  "period": "2026-W52",
+  "generated_at": "2026-12-21T14:16:19Z",
+  "markdown_path": "weekly/2026-W52.md",
+  "json_path": "weekly/2026-W52.json",
+  "headline": "6 new / 0 lost backlinks across 4 websites",
+  "highlights": [
+   "Collabnix: 6 newly discovered backlink(s) [Observed]",
+   "Collabnix: 1 validated high-priority opportunit(ies) [Inferred]"
+  ]
+ },
+ {
   "id": "daily-2026-12-21",
   "kind": "daily",
   "period": "2026-12-21",
