@@ -3,7 +3,7 @@
   "agent": "backlink_discovery",
   "label": "Backlink Discovery Agent",
   "status": "success",
-  "last_run": "2026-12-23T10:46:20Z",
+  "last_run": "2026-12-24T10:52:56Z",
   "duration_s": 0.0,
   "data_sources": [],
   "findings": 0,
@@ -12,6 +12,18 @@
   "tokens": null,
   "estimated_cost_usd": null,
   "history": [
+   {
+    "started_at": "2026-12-24T10:52:56Z",
+    "status": "success",
+    "duration_s": 0.0,
+    "findings": 0
+   },
+   {
+    "started_at": "2026-12-24T10:50:24Z",
+    "status": "success",
+    "duration_s": 152.18,
+    "findings": 0
+   },
    {
     "started_at": "2026-12-23T10:46:20Z",
     "status": "success",
@@ -89,12 +101,6 @@
     "status": "success",
     "duration_s": 0.0,
     "findings": 0
-   },
-   {
-    "started_at": "2026-12-20T03:02:01Z",
-    "status": "success",
-    "duration_s": 120.18,
-    "findings": 0
    }
   ]
  },
@@ -129,7 +135,7 @@
   "agent": "domain_authority",
   "label": "Domain Authority Intelligence Agent",
   "status": "success",
-  "last_run": "2026-12-23T10:47:17Z",
+  "last_run": "2026-12-24T10:52:56Z",
   "duration_s": 0.0,
   "data_sources": [],
   "findings": 0,
@@ -138,6 +144,12 @@
   "tokens": null,
   "estimated_cost_usd": null,
   "history": [
+   {
+    "started_at": "2026-12-24T10:52:56Z",
+    "status": "success",
+    "duration_s": 0.0,
+    "findings": 0
+   },
    {
     "started_at": "2026-12-23T10:47:17Z",
     "status": "success",
@@ -221,12 +233,6 @@
     "status": "success",
     "duration_s": 0.0,
     "findings": 0
-   },
-   {
-    "started_at": "2026-12-20T03:05:05Z",
-    "status": "success",
-    "duration_s": 0.0,
-    "findings": 0
    }
   ]
  },
@@ -234,7 +240,7 @@
   "agent": "backlink_forensics",
   "label": "Backlink Forensics Agent",
   "status": "success",
-  "last_run": "2026-12-23T10:46:20Z",
+  "last_run": "2026-12-24T10:52:56Z",
   "duration_s": 0.01,
   "data_sources": [],
   "findings": 0,
@@ -243,6 +249,12 @@
   "tokens": null,
   "estimated_cost_usd": null,
   "history": [
+   {
+    "started_at": "2026-12-24T10:52:56Z",
+    "status": "success",
+    "duration_s": 0.01,
+    "findings": 0
+   },
    {
     "started_at": "2026-12-23T10:46:20Z",
     "status": "success",
@@ -297,7 +309,7 @@
   "agent": "link_quality",
   "label": "Link Quality & Spam Detection Agent",
   "status": "success",
-  "last_run": "2026-12-23T10:46:20Z",
+  "last_run": "2026-12-24T10:52:56Z",
   "duration_s": 0.0,
   "data_sources": [],
   "findings": 0,
@@ -306,6 +318,12 @@
   "tokens": null,
   "estimated_cost_usd": null,
   "history": [
+   {
+    "started_at": "2026-12-24T10:52:56Z",
+    "status": "success",
+    "duration_s": 0.0,
+    "findings": 0
+   },
    {
     "started_at": "2026-12-23T10:46:20Z",
     "status": "success",
@@ -473,17 +491,21 @@
   "agent": "reporting_validation",
   "label": "Reporting & Validation Agent",
   "status": "success",
-  "last_run": "2026-12-23T10:47:17Z",
-  "duration_s": 0.01,
-  "data_sources": [
-   "html"
-  ],
-  "findings": 0,
+  "last_run": "2026-12-24T10:52:56Z",
+  "duration_s": 0.0,
+  "data_sources": [],
+  "findings": 1,
   "errors": [],
   "model": null,
   "tokens": null,
   "estimated_cost_usd": null,
   "history": [
+   {
+    "started_at": "2026-12-24T10:52:56Z",
+    "status": "success",
+    "duration_s": 0.0,
+    "findings": 1
+   },
    {
     "started_at": "2026-12-23T10:47:17Z",
     "status": "success",
@@ -567,12 +589,6 @@
     "status": "success",
     "duration_s": 0.08,
     "findings": 0
-   },
-   {
-    "started_at": "2026-12-20T03:10:53Z",
-    "status": "success",
-    "duration_s": 0.0,
-    "findings": 1
    }
   ]
  }

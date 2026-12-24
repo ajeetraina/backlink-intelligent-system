@@ -39,6 +39,14 @@
    "new": 0,
    "lost": 0,
    "bis": 80.7
+  },
+  {
+   "date": "2026-12-24",
+   "backlinks": 6,
+   "referring_domains": 1,
+   "new": 0,
+   "lost": 0,
+   "bis": 80.7
   }
  ],
  "healthanswerhub": [
@@ -76,6 +84,14 @@
   },
   {
    "date": "2026-12-23",
+   "backlinks": 0,
+   "referring_domains": 0,
+   "new": 0,
+   "lost": 0,
+   "bis": null
+  },
+  {
+   "date": "2026-12-24",
    "backlinks": 0,
    "referring_domains": 0,
    "new": 0,
@@ -123,6 +139,14 @@
    "new": 0,
    "lost": 0,
    "bis": null
+  },
+  {
+   "date": "2026-12-24",
+   "backlinks": 0,
+   "referring_domains": 0,
+   "new": 0,
+   "lost": 0,
+   "bis": null
   }
  ],
  "wayhours": [
@@ -160,6 +184,14 @@
   },
   {
    "date": "2026-12-23",
+   "backlinks": 0,
+   "referring_domains": 0,
+   "new": 0,
+   "lost": 0,
+   "bis": null
+  },
+  {
+   "date": "2026-12-24",
    "backlinks": 0,
    "referring_domains": 0,
    "new": 0,
