@@ -4,7 +4,7 @@
    "id": "e08ae8f803ca872c",
    "subject_domain": "collabnix.com",
    "website_id": "collabnix",
-   "generated_at": "2026-12-24T10:52:56Z",
+   "generated_at": "2026-12-25T11:00:31Z",
    "assessment": "no_significant_indicators",
    "overall_confidence": "low",
    "summary": "No manipulation indicators found across 1 known referring domains.",
@@ -57,6 +57,11 @@
      },
      {
       "date": "2026-12-23",
+      "metric": "bis",
+      "value": 80.7
+     },
+     {
+      "date": "2026-12-24",
       "metric": "bis",
       "value": 80.7
      }
@@ -121,7 +126,7 @@
    "id": "9bc34ba7f973b73d",
    "subject_domain": "healthanswerhub.com",
    "website_id": "healthanswerhub",
-   "generated_at": "2026-12-24T10:52:56Z",
+   "generated_at": "2026-12-25T11:00:31Z",
    "assessment": "insufficient_evidence",
    "overall_confidence": "low",
    "summary": "Only 0 referring domain(s) known for healthanswerhub.com; import a backlink export (bis import backlinks --vendor ... --subject healthanswerhub.com) for a meaningful analysis.",
@@ -189,7 +194,7 @@
    "id": "ccd9239ccc34b45d",
    "subject_domain": "indiahealthinfo.com",
    "website_id": "indiahealthinfo",
-   "generated_at": "2026-12-24T10:52:56Z",
+   "generated_at": "2026-12-25T11:00:31Z",
    "assessment": "insufficient_evidence",
    "overall_confidence": "low",
    "summary": "Only 0 referring domain(s) known for indiahealthinfo.com; import a backlink export (bis import backlinks --vendor ... --subject indiahealthinfo.com) for a meaningful analysis.",
@@ -274,7 +279,7 @@
    "id": "a98fcf324e074bd5",
    "subject_domain": "wayhours.com",
    "website_id": "wayhours",
-   "generated_at": "2026-12-24T10:52:56Z",
+   "generated_at": "2026-12-25T11:00:31Z",
    "assessment": "insufficient_evidence",
    "overall_confidence": "low",
    "summary": "Only 0 referring domain(s) known for wayhours.com; import a backlink export (bis import backlinks --vendor ... --subject wayhours.com) for a meaningful analysis.",

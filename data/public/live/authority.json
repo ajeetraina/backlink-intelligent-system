@@ -59,6 +59,16 @@
    "source": "Backlink Intelligence Score (internal)",
    "provenance": "inferred",
    "is_demo": false
+  },
+  {
+   "domain": "collabnix.com",
+   "website_id": "collabnix",
+   "metric": "bis",
+   "value": 80.7,
+   "as_of": "2026-12-25",
+   "source": "Backlink Intelligence Score (internal)",
+   "provenance": "inferred",
+   "is_demo": false
   }
  ],
  "alerts": []
