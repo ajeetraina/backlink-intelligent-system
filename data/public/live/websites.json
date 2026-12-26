@@ -87,8 +87,8 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-25T11:00:31Z",
-   "last_verification": "2026-12-25T10:59:15Z",
+   "last_discovery": "2026-12-26T10:31:17Z",
+   "last_verification": "2026-12-26T10:31:17Z",
    "stale": false
   },
   "is_demo": false
@@ -180,7 +180,7 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-25T11:00:31Z",
+   "last_discovery": "2026-12-26T10:31:17Z",
    "last_verification": null,
    "stale": false
   },
@@ -271,7 +271,7 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-25T11:00:31Z",
+   "last_discovery": "2026-12-26T10:31:17Z",
    "last_verification": null,
    "stale": false
   },
@@ -363,7 +363,7 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-25T11:00:31Z",
+   "last_discovery": "2026-12-26T10:31:17Z",
    "last_verification": null,
    "stale": false
   },
