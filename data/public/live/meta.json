@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "data_mode": "live",
- "generated_at": "2026-12-26T10:31:17Z",
+ "generated_at": "2026-12-26T10:31:46Z",
  "app_version": "0.1.0",
  "disclaimer": "Backlink data comes from imported exports and public sources and is not a complete index of the web. Moz DA, Ahrefs DR and Semrush AS are shown only when legitimately imported; otherwise 'Not available'. The Backlink Intelligence Score (BIS) is an internal metric, not a Google, Moz or Ahrefs score.",
  "coverage": {
