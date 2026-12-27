@@ -22,7 +22,7 @@
   "stats": {
    "backlinks": 6,
    "referring_domains": 1,
-   "new_7d": 6,
+   "new_7d": 0,
    "lost_7d": 0,
    "potentially_lost": 0,
    "follow": 6,
@@ -87,8 +87,8 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-26T10:31:17Z",
-   "last_verification": "2026-12-26T10:31:17Z",
+   "last_discovery": "2026-12-27T10:40:32Z",
+   "last_verification": "2026-12-27T10:39:52Z",
    "stale": false
   },
   "is_demo": false
@@ -180,7 +180,7 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-26T10:31:17Z",
+   "last_discovery": "2026-12-27T10:40:32Z",
    "last_verification": null,
    "stale": false
   },
@@ -271,7 +271,7 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-26T10:31:17Z",
+   "last_discovery": "2026-12-27T10:40:32Z",
    "last_verification": null,
    "stale": false
   },
@@ -363,7 +363,7 @@
   },
   "suspicious_indicators": 0,
   "freshness": {
-   "last_discovery": "2026-12-26T10:31:17Z",
+   "last_discovery": "2026-12-27T10:40:32Z",
    "last_verification": null,
    "stale": false
   },
