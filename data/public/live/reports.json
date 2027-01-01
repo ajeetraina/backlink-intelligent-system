@@ -1,5 +1,17 @@
 [
  {
+  "id": "daily-2027-01-01",
+  "kind": "daily",
+  "period": "2027-01-01",
+  "generated_at": "2027-01-01T11:46:31Z",
+  "markdown_path": "daily/2027-01-01.md",
+  "json_path": "daily/2027-01-01.json",
+  "headline": "0 new / 0 lost backlinks across 4 websites",
+  "highlights": [
+   "Collabnix: 1 validated high-priority opportunit(ies) [Inferred]"
+  ]
+ },
+ {
   "id": "daily-2026-12-31",
   "kind": "daily",
   "period": "2026-12-31",
