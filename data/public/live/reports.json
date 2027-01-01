@@ -1,5 +1,18 @@
 [
  {
+  "id": "monthly-2027-01",
+  "kind": "monthly",
+  "period": "2027-01",
+  "generated_at": "2027-01-01T13:52:16Z",
+  "markdown_path": "monthly/2027-01.md",
+  "json_path": "monthly/2027-01.json",
+  "headline": "6 new / 0 lost backlinks across 4 websites",
+  "highlights": [
+   "Collabnix: 6 newly discovered backlink(s) [Observed]",
+   "Collabnix: 1 validated high-priority opportunit(ies) [Inferred]"
+  ]
+ },
+ {
   "id": "daily-2027-01-01",
   "kind": "daily",
   "period": "2027-01-01",
